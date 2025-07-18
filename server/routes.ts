@@ -33,11 +33,18 @@ export async function registerRoutes(app: Express): Promise<Server> {
   app.post('/api/validate', upload.fields([
     { name: 'sourceFile', maxCount: 1 },
     { name: 'extractFile', maxCount: 1 }
-  ]), async (req: Request & { files?: { [fieldname: string]: Express.Multer.File[] } }, res) => {
+  ]), async (req: any, res) => {
     try {
       const files = req.files;
       
+      console.log('Files received:', files);
+      
       if (!files || !files.sourceFile || !files.extractFile) {
+        console.log('Missing files:', { 
+          hasFiles: !!files, 
+          hasSourceFile: !!(files?.sourceFile), 
+          hasExtractFile: !!(files?.extractFile) 
+        });
         return res.status(400).json({ error: 'Both source file and extract file are required' });
       }
 
@@ -46,13 +53,25 @@ export async function registerRoutes(app: Express): Promise<Server> {
 
       // Validate file types
       const allowedSourceTypes = ['application/pdf', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'];
-      const allowedExtractTypes = ['application/json'];
+      const allowedExtractTypes = ['application/json', 'text/plain'];
 
-      if (!allowedSourceTypes.includes(sourceFile.mimetype)) {
+      console.log('Source file MIME type:', sourceFile.mimetype);
+      console.log('Extract file MIME type:', extractFile.mimetype);
+      
+      // Check by file extension as fallback
+      const sourceFileExt = sourceFile.originalname.toLowerCase().split('.').pop();
+      const extractFileExt = extractFile.originalname.toLowerCase().split('.').pop();
+      
+      const validSourceFile = allowedSourceTypes.includes(sourceFile.mimetype) || 
+                            ['pdf', 'docx'].includes(sourceFileExt || '');
+      const validExtractFile = allowedExtractTypes.includes(extractFile.mimetype) || 
+                             extractFileExt === 'json';
+
+      if (!validSourceFile) {
         return res.status(400).json({ error: 'Source file must be PDF or DOCX' });
       }
 
-      if (!allowedExtractTypes.includes(extractFile.mimetype)) {
+      if (!validExtractFile) {
         return res.status(400).json({ error: 'Extract file must be JSON' });
       }
 
