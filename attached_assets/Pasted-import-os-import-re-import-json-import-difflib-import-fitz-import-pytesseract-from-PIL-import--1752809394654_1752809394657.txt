@@ -1,0 +1,580 @@
+import os
+import re
+import json
+import difflib
+import fitz
+import pytesseract
+from PIL import Image
+from typing import List, Dict, Tuple, Optional
+from dataclasses import dataclass
+from pathlib import Path
+import hashlib
+from collections import defaultdict
+import logging
+
+from utils.extract_pdf import extract_pdf_sections
+from utils.extract_docx import extract_docx_sections
+from utils.extract_web import extract_web_sections
+
+logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger(__name__)
+
+@dataclass
+class OCRValidationResult:
+    """Result of OCR-based content validation"""
+    source_file: str
+    total_ocr_words: int
+    total_extracted_words: int
+    coverage_percentage: float
+    ocr_text: str
+    extracted_text: str
+    missing_content: List[str]
+    extra_content: List[str]
+    similarity_score: float
+    validation_score: float
+    recommendations: List[str]
+    ocr_quality_metrics: Dict
+
+
+class OCRContentValidator:
+    """Validates extracted content against OCR-extracted text"""
+    
+    def __init__(self, sources_dir: str = "source_files", extracts_dir: str = "extracts"):
+        self.sources_dir = Path(sources_dir)
+        self.extracts_dir = Path(extracts_dir)
+        self.sources_dir.mkdir(exist_ok=True)
+        self.extracts_dir.mkdir(exist_ok=True)
+    
+    def _clean_text_for_comparison(self, text: str) -> str:
+        """Clean text by removing headers, footers, page numbers, and aggressive normalization."""
+        import re
+        lines = text.splitlines()
+        cleaned = []
+        for line in lines:
+            l = line.strip()
+            # Remove lines that are just numbers (page numbers)
+            if l.isdigit():
+                continue
+            # Remove common header/footer patterns
+            if any(word in l.lower() for word in ["hexaware", "confidential", "page", "copyright", "all rights reserved"]):
+                continue
+            # Remove lines that are too short (likely noise)
+            if len(l) < 3:
+                continue
+            cleaned.append(l)
+        text = ' '.join(cleaned)
+        # Aggressive normalization: remove all non-alphanumeric except spaces and periods
+        text = re.sub(r'[^a-zA-Z0-9\. ]', ' ', text)
+        text = re.sub(r'\s+', ' ', text)
+        return text.strip().lower()
+
+    def _normalize_text(self, text: str) -> str:
+        """Normalize text for comparison by cleaning and removing extra whitespace."""
+        return self._clean_text_for_comparison(text)
+    
+    def _get_word_count(self, text: str) -> int:
+        """Get word count of text"""
+        return len(text.split())
+    
+    def _calculate_similarity(self, text1: str, text2: str) -> float:
+        """Calculate similarity between two texts using difflib"""
+        return difflib.SequenceMatcher(None, text1, text2).ratio()
+    
+    def _extract_ocr_from_pdf(self, file_path: str) -> Tuple[str, Dict]:
+        logger.info(f"Extracting OCR text from PDF: {file_path}")
+        try:
+            with fitz.open(file_path) as doc:
+                ocr_text = []
+                quality_metrics = {
+                    "total_pages": len(doc),
+                    "pages_with_text": 0,
+                    "average_words_per_page": 0,
+                    "ocr_confidence": 0.0
+                }
+                total_words = 0
+                pages_with_text = 0
+                for page_num in range(len(doc)):
+                    try:
+                        page = doc[page_num]
+                        # Use higher resolution for better OCR
+                        pix = page.get_pixmap(matrix=fitz.Matrix(4.0, 4.0))
+                        img = Image.frombytes("RGB", [pix.width, pix.height], pix.samples)
+                        # Convert to grayscale and apply thresholding
+                        img = img.convert("L")
+                        img = img.point(lambda x: 0 if x < 180 else 255, '1')
+                        # Try improved Tesseract config
+                        ocr_config = '--oem 3 --psm 3 -l eng'
+                        page_text = pytesseract.image_to_string(img, config=ocr_config).strip()
+                        if not page_text:
+                            # Fallback: try without config
+                            page_text = pytesseract.image_to_string(img).strip()
+                        if page_text:
+                            ocr_text.append(f"Page {page_num + 1}:\n{page_text}")
+                            total_words += self._get_word_count(page_text)
+                            pages_with_text += 1
+                            logger.info(f"OCR extracted {self._get_word_count(page_text)} words from page {page_num + 1}")
+                        else:
+                            logger.warning(f"No text extracted from page {page_num + 1}")
+                    except Exception as e:
+                        logger.error(f"OCR failed for page {page_num + 1} in {file_path}: {e}")
+                        continue
+                quality_metrics["pages_with_text"] = pages_with_text
+                quality_metrics["average_words_per_page"] = total_words / len(doc) if len(doc) > 0 else 0
+                quality_metrics["ocr_confidence"] = pages_with_text / len(doc) if len(doc) > 0 else 0
+                full_ocr_text = "\n\n".join(ocr_text)
+                logger.info(f"OCR extraction complete: {total_words} total words from {pages_with_text} pages")
+                return full_ocr_text, quality_metrics
+        except Exception as e:
+            logger.error(f"Could not open PDF {file_path} with PyMuPDF: {e}")
+            # Fallback: try pdfplumber for text extraction
+            try:
+                import pdfplumber
+                with pdfplumber.open(file_path) as pdf:
+                    text = "\n\n".join(page.extract_text() or "" for page in pdf.pages)
+                    word_count = self._get_word_count(text)
+                    logger.info(f"pdfplumber extracted {word_count} words from {file_path}")
+                    return text, {
+                        "total_pages": len(pdf.pages),
+                        "pages_with_text": sum(1 for page in pdf.pages if (page.extract_text() or "").strip()),
+                        "average_words_per_page": word_count / len(pdf.pages) if pdf.pages else 0,
+                        "ocr_confidence": 1.0 if word_count > 0 else 0.0
+                    }
+            except Exception as e2:
+                logger.error(f"pdfplumber also failed for {file_path}: {e2}")
+                return "", {"total_pages": 0, "pages_with_text": 0, "average_words_per_page": 0, "ocr_confidence": 0.0}
+    
+    def _extract_ocr_from_docx(self, file_path: str) -> Tuple[str, Dict]:
+        """Extract text from DOCX using OCR approach (convert to PDF first)"""
+        logger.info(f"Extracting OCR text from DOCX: {file_path}")
+        
+        # For DOCX, we'll need to convert to PDF first or use a different approach
+        # For now, we'll use the existing DOCX extraction as a fallback
+        try:
+            import docx2pdf
+            # Convert DOCX to PDF
+            pdf_path = str(file_path).replace('.docx', '_temp.pdf')
+            docx2pdf.convert(file_path, pdf_path)
+            
+            # Extract OCR from the converted PDF
+            ocr_text, quality_metrics = self._extract_ocr_from_pdf(pdf_path)
+            
+            # Clean up temporary PDF
+            if os.path.exists(pdf_path):
+                os.remove(pdf_path)
+                
+            return ocr_text, quality_metrics
+            
+        except ImportError:
+            logger.warning("docx2pdf not available, using fallback method")
+            # Fallback: use existing DOCX extraction
+            chunks, _, _ = extract_docx_sections(file_path, figures_dir="tmp")
+            ocr_text = "\n\n".join(chunk.get("content", "") for chunk in chunks)
+            
+            quality_metrics = {
+                "total_pages": 1,
+                "pages_with_text": 1,
+                "average_words_per_page": self._get_word_count(ocr_text),
+                "ocr_confidence": 1.0
+            }
+            
+            return ocr_text, quality_metrics
+    
+    def _extract_ocr_content(self, file_path: str) -> Tuple[str, Dict]:
+        """Extract original content using OCR from various file types"""
+        file_path = Path(file_path)
+        
+        if not file_path.exists():
+            raise FileNotFoundError(f"Source file not found: {file_path}")
+        
+        ext = file_path.suffix.lower()
+        
+        if ext == '.pdf':
+            return self._extract_ocr_from_pdf(str(file_path))
+        elif ext == '.docx':
+            return self._extract_ocr_from_docx(str(file_path))
+        elif ext == '.txt':
+            with open(file_path, 'r', encoding='utf-8') as f:
+                text = f.read()
+                quality_metrics = {
+                    "total_pages": 1,
+                    "pages_with_text": 1,
+                    "average_words_per_page": self._get_word_count(text),
+                    "ocr_confidence": 1.0
+                }
+                return text, quality_metrics
+        elif ext == '.html' or ext == '.htm':
+            # For HTML, we'll use the existing web extraction as fallback
+            chunks, _, _ = extract_web_sections(str(file_path), figures_dir="tmp")
+            text = "\n\n".join(chunk.get("content", "") for chunk in chunks)
+            quality_metrics = {
+                "total_pages": 1,
+                "pages_with_text": 1,
+                "average_words_per_page": self._get_word_count(text),
+                "ocr_confidence": 1.0
+            }
+            return text, quality_metrics
+        else:
+            raise ValueError(f"Unsupported file type: {ext}")
+    
+    def _load_extracted_content(self, source_file: str) -> list:
+        """Load extracted content from JSON file in extracts folder, matching the PDF name as best as possible."""
+        source_name = Path(source_file).stem
+        # Try to find the most likely extract file
+        candidates = list(self.extracts_dir.glob(f"*{source_name}*.json"))
+        if not candidates:
+            logger.error(f"No extract file found for {source_name}")
+            raise FileNotFoundError(f"No extract file found for {source_name}")
+        # Prefer files that are not .raw.json
+        candidates = sorted(candidates, key=lambda p: ('.raw.' in str(p), len(str(p))))
+        extract_path = candidates[0]
+        logger.info(f"Using extract file: {extract_path}")
+        
+        # Add debugging
+        logger.info(f"Found {len(candidates)} candidate files: {candidates}")
+        logger.info(f"Selected file: {extract_path}")
+        
+        with open(extract_path, 'r', encoding='utf-8') as f:
+            data = json.load(f)
+        
+        logger.info(f"Loaded JSON data type: {type(data)}")
+        if isinstance(data, dict):
+            logger.info(f"Dict keys: {list(data.keys())}")
+        elif isinstance(data, list):
+            logger.info(f"List length: {len(data)}")
+        
+        if isinstance(data, list):
+            return data
+        elif isinstance(data, dict):
+            if 'chunks' in data:
+                logger.info(f"Using 'chunks' key, found {len(data['chunks'])} chunks")
+                return data['chunks']
+            elif 'content' in data:
+                logger.info("Using 'content' key")
+                return [{'content': data['content']}]
+            else:
+                for key, value in data.items():
+                    if isinstance(value, list) and value:
+                        if isinstance(value[0], dict) and 'content' in value[0]:
+                            logger.info(f"Using key '{key}' with {len(value)} items")
+                            return value
+                        elif isinstance(value[0], str):
+                            logger.info(f"Using key '{key}' with string list")
+                            return [{'content': '\n'.join(value)}]
+                logger.info("No suitable structure found, converting to string")
+                return [{'content': str(data)}]
+        else:
+            raise ValueError(f"Invalid extract file format: {extract_path}")
+    
+    def _consolidate_extracted_content(self, chunks: list) -> str:
+        """Consolidate all extracted chunks into a single text"""
+        consolidated = []
+        for chunk in chunks:
+            if isinstance(chunk, dict) and 'content' in chunk:
+                consolidated.append(chunk['content'])
+            elif isinstance(chunk, str):
+                consolidated.append(chunk)
+            elif isinstance(chunk, dict):
+                # If dict but no 'content', join all string values
+                for v in chunk.values():
+                    if isinstance(v, str):
+                        consolidated.append(v)
+        return "\n\n".join(consolidated)
+    
+    def _identify_content_differences(self, ocr_text: str, extracted_text: str) -> Tuple[List[str], List[str]]:
+        """Identify missing and extra content between OCR and extracted text"""
+        # Normalize texts for comparison
+        ocr_normalized = self._normalize_text(ocr_text)
+        ext_normalized = self._normalize_text(extracted_text)
+        
+        # Use difflib to find differences
+        matcher = difflib.SequenceMatcher(None, ocr_normalized, ext_normalized)
+        
+        missing_content = []
+        extra_content = []
+        
+        for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+            if tag == 'delete':
+                # Content present in OCR but missing in extracted
+                deleted_text = ocr_normalized[i1:i2]
+                if len(deleted_text.strip()) > 30:  # Increased threshold from 20
+                    missing_content.append({
+                        'text': deleted_text,
+                        'position': f"OCR position {i1}-{i2}",
+                        'severity': 'high' if len(deleted_text) > 100 else 'medium'
+                    })
+            elif tag == 'insert':
+                # Content present in extracted but not in OCR
+                inserted_text = ext_normalized[j1:j2]
+                if len(inserted_text.strip()) > 30:  # Increased threshold from 20
+                    extra_content.append({
+                        'text': inserted_text,
+                        'position': f"Extracted position {j1}-{j2}",
+                        'severity': 'high' if len(inserted_text) > 100 else 'medium'
+                    })
+            elif tag == 'replace':
+                # Content was replaced/changed
+                ocr_part = ocr_normalized[i1:i2]
+                ext_part = ext_normalized[j1:j2]
+                if len(ocr_part.strip()) > 30:  # Increased threshold from 20
+                    missing_content.append({
+                        'text': ocr_part,
+                        'replaced_with': ext_part,
+                        'position': f"OCR {i1}-{i2}, Extracted {j1}-{j2}",
+                        'severity': 'medium'
+                    })
+        
+        return missing_content, extra_content
+    
+    def _calculate_validation_score(self, coverage: float, similarity: float, 
+                                  missing_content: List, extra_content: List,
+                                  ocr_quality: Dict) -> float:
+        """Calculate a robust, real-world validation score"""
+        # Normalize coverage (cap at 1.0)
+        norm_coverage = min(coverage / 100.0, 1.0)
+        ocr_confidence = ocr_quality.get('ocr_confidence', 0.0)
+
+        # Base score
+        score = 0.4 * similarity + 0.4 * norm_coverage + 0.2 * ocr_confidence
+
+        # Penalties: only for large missing/extra blocks (>200 chars)
+        large_missing = [c for c in missing_content if len(c.get('text', '')) > 200]
+        large_extra = [c for c in extra_content if len(c.get('text', '')) > 200]
+        penalty = 0.05 * len(large_missing) + 0.03 * len(large_extra)
+        penalty = min(penalty, 0.4)  # Cap total penalty
+        score -= penalty
+
+        # Bonus for high similarity and coverage
+        if similarity > 0.7 and norm_coverage > 0.7:
+            score += 0.1
+
+        # Clamp to [0, 1]
+        return max(0.0, min(1.0, score))
+    
+    def _generate_recommendations(self, result: OCRValidationResult) -> List[str]:
+        """Generate recommendations based on OCR validation results"""
+        recommendations = []
+        
+        if result.coverage_percentage < 80:
+            recommendations.append("Low content coverage detected. Consider improving extraction parameters.")
+        
+        if result.similarity_score < 0.7:
+            recommendations.append("Low similarity between OCR and extracted text. Review extraction accuracy.")
+        
+        if result.missing_content:
+            high_missing = len([c for c in result.missing_content if c['severity'] == 'high'])
+            if high_missing > 0:
+                recommendations.append(f"Found {high_missing} high-severity missing content sections.")
+        
+        if result.extra_content:
+            high_extra = len([c for c in result.extra_content if c['severity'] == 'high'])
+            if high_extra > 0:
+                recommendations.append(f"Found {high_extra} high-severity extra content sections.")
+        
+        ocr_confidence = result.ocr_quality_metrics.get('ocr_confidence', 0.0)
+        if ocr_confidence < 0.8:
+            recommendations.append("OCR confidence is low. Consider improving document quality or OCR settings.")
+        
+        if result.validation_score < 0.7:
+            recommendations.append("Overall validation score is low. Consider re-extracting content.")
+        elif result.validation_score < 0.9:
+            recommendations.append("Validation score is acceptable but could be improved.")
+        else:
+            recommendations.append("Excellent content extraction quality.")
+        
+        return recommendations
+    
+    def validate_single_source(self, source_file: str) -> OCRValidationResult:
+        """Validate a single source file using OCR comparison"""
+        try:
+            # Extract content using OCR
+            ocr_text, ocr_quality = self._extract_ocr_content(source_file)
+            ocr_words = self._get_word_count(ocr_text)
+            
+            # Load extracted content
+            chunks = self._load_extracted_content(source_file)
+            extracted_text = self._consolidate_extracted_content(chunks)
+            extracted_words = self._get_word_count(extracted_text)
+            
+            # Calculate coverage (OCR as baseline)
+            coverage_percentage = (extracted_words / ocr_words * 100) if ocr_words > 0 else 0
+            
+            # Calculate similarity
+            similarity_score = self._calculate_similarity(ocr_text, extracted_text)
+            
+            # Identify differences
+            missing_content, extra_content = self._identify_content_differences(ocr_text, extracted_text)
+            
+            # Calculate validation score
+            validation_score = self._calculate_validation_score(
+                coverage_percentage, similarity_score, missing_content, extra_content, ocr_quality
+            )
+            
+            # Create result
+            result = OCRValidationResult(
+                source_file=source_file,
+                total_ocr_words=ocr_words,
+                total_extracted_words=extracted_words,
+                coverage_percentage=coverage_percentage,
+                ocr_text=ocr_text,
+                extracted_text=extracted_text,
+                missing_content=missing_content,
+                extra_content=extra_content,
+                similarity_score=similarity_score,
+                validation_score=validation_score,
+                recommendations=[],
+                ocr_quality_metrics=ocr_quality
+            )
+            
+            # Generate recommendations
+            result.recommendations = self._generate_recommendations(result)
+            
+            return result
+            
+        except Exception as e:
+            logger.error(f"Error validating {source_file}: {str(e)}")
+            # Return error result
+            return OCRValidationResult(
+                source_file=source_file,
+                total_ocr_words=0,
+                total_extracted_words=0,
+                coverage_percentage=0.0,
+                ocr_text="",
+                extracted_text="",
+                missing_content=[{
+                    "text": f"Error: {str(e)}",
+                    "severity": "high"
+                }],
+                extra_content=[],
+                similarity_score=0.0,
+                validation_score=0.0,
+                recommendations=["Failed to validate content due to error"],
+                ocr_quality_metrics={}
+            )
+    
+    def validate_all_sources(self) -> dict:
+        """Validate all source files in the sources directory, skip files with errors, and log issues."""
+        results = {}
+        for source_file in self.sources_dir.glob("*"):
+            if source_file.is_file() and source_file.suffix.lower() in ['.pdf', '.docx', '.txt', '.html', '.htm']:
+                try:
+                    result = self.validate_single_source(str(source_file))
+                    results[str(source_file)] = result
+                except Exception as e:
+                    logger.error(f"Skipping {source_file}: {e}")
+                    continue
+        return results
+    
+    def generate_validation_report(self, results: Dict[str, OCRValidationResult],
+                                 output_file: str = "ocr_validation_report.json") -> str:
+        """Generate a comprehensive OCR validation report"""
+        report = {
+            "summary": {
+                "total_sources": len(results),
+                "average_coverage": sum(r.coverage_percentage for r in results.values()) / len(results) if results else 0,
+                "average_similarity": sum(r.similarity_score for r in results.values()) / len(results) if results else 0,
+                "average_validation_score": sum(r.validation_score for r in results.values()) / len(results) if results else 0,
+                "sources_with_issues": len([r for r in results.values() if r.validation_score < 0.8])
+            },
+            "detailed_results": {}
+        }
+        
+        for source_file, result in results.items():
+            report["detailed_results"][source_file] = {
+                "coverage_percentage": result.coverage_percentage,
+                "similarity_score": result.similarity_score,
+                "validation_score": result.validation_score,
+                "total_ocr_words": result.total_ocr_words,
+                "total_extracted_words": result.total_extracted_words,
+                "missing_content_count": len(result.missing_content),
+                "extra_content_count": len(result.extra_content),
+                "ocr_quality_metrics": result.ocr_quality_metrics,
+                "recommendations": result.recommendations,
+                "issues": {
+                    "missing_content": result.missing_content,
+                    "extra_content": result.extra_content
+                }
+            }
+        
+        # Save report
+        report_path = Path(output_file)
+        with open(report_path, 'w', encoding='utf-8') as f:
+            json.dump(report, f, indent=2, ensure_ascii=False)
+        
+        return str(report_path)
+    
+    def print_validation_summary(self, results: Dict[str, OCRValidationResult]):
+        """Print a summary of OCR validation results"""
+        print("\n" + "="*80)
+        print("OCR-BASED CONTENT VALIDATION SUMMARY")
+        print("="*80)
+        
+        if not results:
+            print("No sources found to validate.")
+            return
+        
+        total_sources = len(results)
+        avg_coverage = sum(r.coverage_percentage for r in results.values()) / total_sources
+        avg_similarity = sum(r.similarity_score for r in results.values()) / total_sources
+        avg_score = sum(r.validation_score for r in results.values()) / total_sources
+        issues_count = len([r for r in results.values() if r.validation_score < 0.8])
+        
+        print(f"Total Sources: {total_sources}")
+        print(f"Average Coverage: {avg_coverage:.1f}%")
+        print(f"Average Similarity: {avg_similarity:.3f}")
+        print(f"Average Validation Score: {avg_score:.3f}")
+        print(f"Sources with Issues: {issues_count}")
+        print()
+        
+        print("DETAILED RESULTS:")
+        print("-" * 80)
+        
+        for source_file, result in results.items():
+            status = "✅ GOOD" if result.validation_score >= 0.8 else "⚠️  ISSUES"
+            print(f"\n{Path(source_file).name} - {status}")
+            print(f"  Coverage: {result.coverage_percentage:.1f}% ({result.total_extracted_words}/{result.total_ocr_words} words)")
+            print(f"  Similarity: {result.similarity_score:.3f}")
+            print(f"  Validation Score: {result.validation_score:.3f}")
+            print(f"  OCR Confidence: {result.ocr_quality_metrics.get('ocr_confidence', 0.0):.2f}")
+            
+            if result.missing_content:
+                print(f"  Missing Content: {len(result.missing_content)}")
+            if result.extra_content:
+                print(f"  Extra Content: {len(result.extra_content)}")
+
+    def save_ocr_words_to_json(self, source_file: str, output_path: Optional[str] = None) -> str:
+        """Extract OCR words from a file and save them to a JSON file."""
+        ocr_text, ocr_quality = self._extract_ocr_content(source_file)
+        words = ocr_text.split()
+        source_name = Path(source_file).stem
+        if output_path is None:
+            output_path = self.extracts_dir / f"ocr_{source_name}.json"
+        else:
+            output_path = Path(output_path)
+        with open(output_path, 'w', encoding='utf-8') as f:
+            json.dump({
+                "source_file": str(source_file),
+                "ocr_words": words,
+                "ocr_text": ocr_text,
+                "ocr_quality_metrics": ocr_quality
+            }, f, ensure_ascii=False, indent=2)
+        logger.info(f"Saved OCR words to {output_path}")
+        return str(output_path)
+
+
+def main():
+    """Main function to run OCR validation"""
+    validator = OCRContentValidator()
+    
+    print("Starting OCR-based content validation...")
+    results = validator.validate_all_sources()
+    
+    if results:
+        validator.print_validation_summary(results)
+        report_path = validator.generate_validation_report(results)
+        print(f"\nDetailed report saved to: {report_path}")
+    else:
+        print("No source files found to validate.")
+
+
+if __name__ == "__main__":
+    main() 

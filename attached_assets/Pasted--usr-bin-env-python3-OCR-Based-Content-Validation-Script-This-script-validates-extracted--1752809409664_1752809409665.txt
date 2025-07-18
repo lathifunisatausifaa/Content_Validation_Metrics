@@ -1,0 +1,256 @@
+#!/usr/bin/env python3
+"""
+OCR-Based Content Validation Script
+
+This script validates extracted content against OCR-extracted text to check for:
+- Content coverage and completeness
+- Text similarity between OCR and extracted content
+- Missing or extra content
+- OCR quality metrics
+
+Usage:
+    python validate_ocr_content.py [options]
+
+Options:
+    --source-file FILE    Validate a specific source file
+    --all                Validate all source files (default)
+    --output FILE        Output report file (default: ocr_validation_report.json)
+    --verbose            Show detailed output
+    --threshold FLOAT    Minimum acceptable validation score (default: 0.8)
+    --compare-methods    Compare OCR vs unstructured.io extraction
+"""
+
+import argparse
+import sys
+import os
+from pathlib import Path
+
+# Add the src directory to Python path
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
+
+from utils.ocr_validator import OCRContentValidator, OCRValidationResult
+
+
+def main():
+    parser = argparse.ArgumentParser(
+        description="Validate extracted content against OCR-extracted text",
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+        epilog="""
+Examples:
+    python validate_ocr_content.py --all
+    python validate_ocr_content.py --source-file "source_files/document.pdf"
+    python validate_ocr_content.py --source-file "source_files/document.pdf" --output "my_ocr_report.json"
+    python validate_ocr_content.py --all --threshold 0.7 --verbose
+    python validate_ocr_content.py --compare-methods --source-file "source_files/document.pdf"
+        """
+    )
+    
+    parser.add_argument(
+        '--source-file',
+        type=str,
+        help='Validate a specific source file'
+    )
+    
+    parser.add_argument(
+        '--all',
+        action='store_true',
+        default=True,
+        help='Validate all source files (default)'
+    )
+    
+    parser.add_argument(
+        '--output',
+        type=str,
+        default='ocr_validation_report.json',
+        help='Output report file (default: ocr_validation_report.json)'
+    )
+    
+    parser.add_argument(
+        '--verbose',
+        action='store_true',
+        help='Show detailed output'
+    )
+    
+    parser.add_argument(
+        '--threshold',
+        type=float,
+        default=0.8,
+        help='Minimum acceptable validation score (default: 0.8)'
+    )
+    
+    parser.add_argument(
+        '--compare-methods',
+        action='store_true',
+        help='Compare OCR vs unstructured.io extraction methods'
+    )
+    
+    parser.add_argument(
+        '--save-ocr-words',
+        action='store_true',
+        help='Extract OCR words and save to JSON file(s) only, skip validation.'
+    )
+    
+    parser.add_argument(
+        '--metrics',
+        action='store_true',
+        help='Print coverage, validation score, similarity, word counts, OCR confidence, and recommendations for a single file.'
+    )
+    
+    args = parser.parse_args()
+    
+    # Initialize validator
+    validator = OCRContentValidator(
+        sources_dir="apps/server/source_files",
+        extracts_dir="apps/server/extracts"
+    )
+    
+    try:
+        if args.save_ocr_words:
+            # Save OCR words for a single file or all files
+            if args.source_file:
+                if not os.path.exists(args.source_file):
+                    print(f"Error: Source file not found: {args.source_file}")
+                    sys.exit(1)
+                output_path = validator.save_ocr_words_to_json(args.source_file)
+                print(f"OCR words saved to: {output_path}")
+            else:
+                print("Extracting and saving OCR words for all source files...")
+                for source_file in validator.sources_dir.glob("*"):
+                    if source_file.is_file() and source_file.suffix.lower() in ['.pdf', '.docx', '.txt', '.html', '.htm']:
+                        output_path = validator.save_ocr_words_to_json(str(source_file))
+                        print(f"OCR words saved to: {output_path}")
+            sys.exit(0)
+
+        if args.metrics:
+            if not args.source_file:
+                print("Error: --metrics requires --source-file to be specified.")
+                sys.exit(1)
+            if not os.path.exists(args.source_file):
+                print(f"Error: Source file not found: {args.source_file}")
+                sys.exit(1)
+            result = validator.validate_single_source(args.source_file)
+            print(f"File: {args.source_file}")
+            print(f"Coverage: {result.coverage_percentage:.1f}%")
+            print(f"Validation Score: {result.validation_score:.3f}")
+            print(f"Similarity: {result.similarity_score:.3f}")
+            print(f"OCR Words: {result.total_ocr_words}")
+            print(f"Extracted Words: {result.total_extracted_words}")
+            print(f"OCR Confidence: {result.ocr_quality_metrics.get('ocr_confidence', 0.0):.2f}")
+            print(f"Recommendations: {result.recommendations}")
+            sys.exit(0)
+
+        if args.source_file:
+            # Validate single file
+            if not os.path.exists(args.source_file):
+                print(f"Error: Source file not found: {args.source_file}")
+                sys.exit(1)
+            
+            print(f"Validating with OCR: {args.source_file}")
+            result = validator.validate_single_source(args.source_file)
+            
+            # Print results
+            print(f"\nOCR Validation Results for {Path(args.source_file).name}:")
+            print(f"Coverage: {result.coverage_percentage:.1f}%")
+            print(f"Similarity: {result.similarity_score:.3f}")
+            print(f"Validation Score: {result.validation_score:.3f}")
+            print(f"OCR Words: {result.total_ocr_words}")
+            print(f"Extracted Words: {result.total_extracted_words}")
+            print(f"OCR Confidence: {result.ocr_quality_metrics.get('ocr_confidence', 0.0):.2f}")
+            
+            if args.verbose:
+                print(f"\nOCR Quality Metrics:")
+                for key, value in result.ocr_quality_metrics.items():
+                    print(f"  {key}: {value}")
+            
+            if result.missing_content:
+                print(f"\nMissing Content ({len(result.missing_content)}):")
+                for content in result.missing_content[:3]:  # Show first 3
+                    print(f"  - {content['text'][:100]}...")
+                    print(f"    Severity: {content['severity']}")
+                if len(result.missing_content) > 3:
+                    print(f"  ... and {len(result.missing_content) - 3} more missing sections")
+            
+            if result.extra_content:
+                print(f"\nExtra Content ({len(result.extra_content)}):")
+                for content in result.extra_content[:3]:  # Show first 3
+                    print(f"  - {content['text'][:100]}...")
+                    print(f"    Severity: {content['severity']}")
+                if len(result.extra_content) > 3:
+                    print(f"  ... and {len(result.extra_content) - 3} more extra sections")
+            
+            if args.verbose and result.recommendations:
+                print(f"\nRecommendations:")
+                for rec in result.recommendations:
+                    print(f"  - {rec}")
+            
+            # Check if validation score meets threshold
+            if result.validation_score < args.threshold:
+                print(f"\n⚠️  WARNING: Validation score ({result.validation_score:.3f}) is below threshold ({args.threshold})")
+                sys.exit(1)
+            else:
+                print(f"\n✅ OCR validation passed (score: {result.validation_score:.3f})")
+            
+            # If compare methods is enabled, also run the original validation
+            if args.compare_methods:
+                print("\n" + "="*60)
+                print("COMPARING OCR vs UNSTRUCTURED.IO EXTRACTION")
+                print("="*60)
+                
+                from utils.content_validator import ContentValidator
+                original_validator = ContentValidator()
+                original_result = original_validator.validate_single_source(args.source_file)
+                
+                print(f"\nOriginal Validation Results:")
+                print(f"Coverage: {original_result.coverage_percentage:.1f}%")
+                print(f"Validation Score: {original_result.validation_score:.3f}")
+                print(f"Original Words: {original_result.total_original_words}")
+                print(f"Extracted Words: {original_result.total_extracted_words}")
+                
+                print(f"\nComparison Summary:")
+                print(f"OCR Coverage: {result.coverage_percentage:.1f}% vs Original: {original_result.coverage_percentage:.1f}%")
+                print(f"OCR Score: {result.validation_score:.3f} vs Original: {original_result.validation_score:.3f}")
+                
+                if result.validation_score > original_result.validation_score:
+                    print("✅ OCR method shows better validation score")
+                elif result.validation_score < original_result.validation_score:
+                    print("⚠️  Original method shows better validation score")
+                else:
+                    print("➖ Both methods show similar validation scores")
+        
+        else:
+            # Validate all files
+            print("Validating all source files with OCR...")
+            results = validator.validate_all_sources()
+            
+            if not results:
+                print("No source files found to validate.")
+                sys.exit(0)
+            
+            # Print summary
+            validator.print_validation_summary(results)
+            
+            # Generate report
+            report_path = validator.generate_validation_report(results, args.output)
+            print(f"\nDetailed report saved to: {report_path}")
+            
+            # Check for files below threshold
+            below_threshold = [f for f, r in results.items() if r.validation_score < args.threshold]
+            if below_threshold:
+                print(f"\n⚠️  WARNING: {len(below_threshold)} files below threshold ({args.threshold}):")
+                for file_path in below_threshold:
+                    result = results[file_path]
+                    print(f"  - {Path(file_path).name}: {result.validation_score:.3f}")
+                sys.exit(1)
+            else:
+                print(f"\n✅ All files passed OCR validation (threshold: {args.threshold})")
+        
+    except KeyboardInterrupt:
+        print("\nValidation interrupted by user.")
+        sys.exit(1)
+    except Exception as e:
+        print(f"Error during validation: {e}")
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main() 
