@@ -24,6 +24,13 @@ except ImportError:
     DOCX_AVAILABLE = False
     logging.warning("python-docx not available. DOCX processing will be limited.")
 
+try:
+    import pdfplumber
+    PDF_AVAILABLE = True
+except ImportError:
+    PDF_AVAILABLE = False
+    logging.warning("pdfplumber not available. PDF processing will be limited.")
+
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
@@ -62,32 +69,49 @@ class SimpleOCRValidator:
         return difflib.SequenceMatcher(None, text1, text2).ratio()
     
     def _extract_text_from_pdf_simple(self, file_path: str) -> Tuple[str, Dict]:
-        """Simple PDF text extraction without PyMuPDF"""
-        logger.info(f"Extracting text from PDF (simple method): {file_path}")
+        """Extract text from PDF using pdfplumber"""
+        logger.info(f"Extracting text from PDF: {file_path}")
         
-        # For demonstration, we'll create a basic text extraction
-        # In a production environment, you might use pdfplumber or similar
+        if not PDF_AVAILABLE:
+            logger.error("pdfplumber not available for PDF processing")
+            return "", {"total_pages": 0, "pages_with_text": 0, "average_words_per_page": 0, "ocr_confidence": 0.0}
+        
         try:
-            # Try to read the file and extract basic info
-            with open(file_path, 'rb') as f:
-                content = f.read()
+            with pdfplumber.open(file_path) as pdf:
+                text_content = []
+                total_words = 0
+                pages_with_text = 0
                 
-            # Simple heuristic: look for text patterns in PDF
-            text_content = f"PDF content from {Path(file_path).name}"
-            
-            # Create some sample metrics
-            quality_metrics = {
-                "total_pages": 1,
-                "pages_with_text": 1,
-                "average_words_per_page": 100,
-                "ocr_confidence": 0.8
-            }
-            
-            # For now, return a placeholder that indicates PDF was processed
-            extracted_text = f"Text extracted from PDF: {Path(file_path).name}\n\nThis is a simplified PDF extraction. In production, this would contain the actual OCR text from the PDF pages."
-            
-            return extracted_text, quality_metrics
-            
+                quality_metrics = {
+                    "total_pages": len(pdf.pages),
+                    "pages_with_text": 0,
+                    "average_words_per_page": 0,
+                    "ocr_confidence": 0.9  # High confidence for direct text extraction
+                }
+                
+                for page_num, page in enumerate(pdf.pages):
+                    try:
+                        page_text = page.extract_text()
+                        if page_text and page_text.strip():
+                            text_content.append(f"Page {page_num + 1}:\n{page_text}")
+                            page_words = self._get_word_count(page_text)
+                            total_words += page_words
+                            pages_with_text += 1
+                            logger.info(f"Extracted {page_words} words from page {page_num + 1}")
+                        else:
+                            logger.warning(f"No text found on page {page_num + 1}")
+                    except Exception as e:
+                        logger.error(f"Error extracting text from page {page_num + 1}: {e}")
+                        continue
+                
+                quality_metrics["pages_with_text"] = pages_with_text
+                quality_metrics["average_words_per_page"] = total_words / len(pdf.pages) if pdf.pages else 0
+                
+                full_text = "\n\n".join(text_content)
+                logger.info(f"PDF extraction complete: {total_words} total words from {pages_with_text} pages")
+                
+                return full_text, quality_metrics
+                
         except Exception as e:
             logger.error(f"Could not process PDF {file_path}: {e}")
             return "", {"total_pages": 0, "pages_with_text": 0, "average_words_per_page": 0, "ocr_confidence": 0.0}
@@ -341,7 +365,7 @@ class SimpleOCRValidator:
             extracted_words = self._get_word_count(extracted_text)
             
             # Calculate metrics
-            coverage = (extracted_words / ocr_words * 100) if ocr_words > 0 else 0
+            coverage = min((extracted_words / ocr_words * 100) if ocr_words > 0 else 0, 100.0)
             similarity = self._calculate_similarity(ocr_text, extracted_text)
             
             # Identify differences

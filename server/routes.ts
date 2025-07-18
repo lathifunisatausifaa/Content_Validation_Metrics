@@ -171,7 +171,7 @@ async function processValidation(validationId: string, sourceFilePath: string, e
     // Update status to processing
     await storage.updateValidationStatus(validationId, {
       status: 'processing',
-      progress: 0,
+      progress: 10,
       currentStep: 'Starting OCR extraction',
     });
 
@@ -191,11 +191,55 @@ async function processValidation(validationId: string, sourceFilePath: string, e
     pythonProcess.stdout.on('data', (data) => {
       output += data.toString();
       console.log(`Python output: ${data}`);
+      
+      // Update progress based on log messages
+      const dataStr = data.toString();
+      if (dataStr.includes('Extracting text from PDF')) {
+        storage.updateValidationStatus(validationId, {
+          status: 'processing',
+          progress: 30,
+          currentStep: 'Extracting text from PDF',
+        });
+      } else if (dataStr.includes('Extracting text from DOCX')) {
+        storage.updateValidationStatus(validationId, {
+          status: 'processing',
+          progress: 30,
+          currentStep: 'Extracting text from DOCX',
+        });
+      } else if (dataStr.includes('PDF extraction complete')) {
+        storage.updateValidationStatus(validationId, {
+          status: 'processing',
+          progress: 60,
+          currentStep: 'Analyzing content differences',
+        });
+      } else if (dataStr.includes('validation_score')) {
+        storage.updateValidationStatus(validationId, {
+          status: 'processing',
+          progress: 90,
+          currentStep: 'Generating validation report',
+        });
+      }
     });
 
     pythonProcess.stderr.on('data', (data) => {
       error += data.toString();
       console.error(`Python error: ${data}`);
+      
+      // Update progress for log messages in stderr
+      const dataStr = data.toString();
+      if (dataStr.includes('Extracting text from PDF')) {
+        storage.updateValidationStatus(validationId, {
+          status: 'processing',
+          progress: 30,
+          currentStep: 'Extracting text from PDF',
+        });
+      } else if (dataStr.includes('words from page')) {
+        storage.updateValidationStatus(validationId, {
+          status: 'processing',
+          progress: 50,
+          currentStep: 'Processing PDF pages',
+        });
+      }
     });
 
     pythonProcess.on('close', async (code) => {
