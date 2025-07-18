@@ -10,14 +10,14 @@ import { nanoid } from "nanoid";
 
 const upload = multer({
   storage: multer.diskStorage({
-    destination: (req: Request, file: Express.Multer.File, cb: (error: Error | null, destination: string) => void) => {
+    destination: (req: any, file: any, cb: any) => {
       const uploadDir = path.join(process.cwd(), 'uploads');
       if (!fs.existsSync(uploadDir)) {
         fs.mkdirSync(uploadDir, { recursive: true });
       }
       cb(null, uploadDir);
     },
-    filename: (req: Request, file: Express.Multer.File, cb: (error: Error | null, filename: string) => void) => {
+    filename: (req: any, file: any, cb: any) => {
       const uniqueName = `${nanoid()}-${file.originalname}`;
       cb(null, uniqueName);
     }
