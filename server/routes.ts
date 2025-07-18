@@ -178,7 +178,7 @@ async function processValidation(validationId: string, sourceFilePath: string, e
     // Run Python OCR validation script
     const pythonScript = path.join(process.cwd(), 'server', 'services', 'simple_ocr_validator.py');
     
-    const pythonProcess = spawn('python3', [
+    const pythonProcess = spawn(process.platform === 'win32' ? 'python' : 'python3', [
       pythonScript,
       sourceFilePath,
       extractFilePath,

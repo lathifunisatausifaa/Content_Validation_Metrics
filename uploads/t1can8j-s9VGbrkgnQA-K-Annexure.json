@@ -1,0 +1,1621 @@
+{
+  "chunks": [
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Introduction",
+      "content": "1"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Response to Section 3 (ICG) Presented To: Citi Version: 1.3 | Date: April 15, 2010 Table of Contents",
+      "content": "1. INSTITUTIONAL CLIENT GROUP (ICG) ........................................................................................................... 3 CASE STUDY 1: ONSITE-OFFSHORE ENGAGEMENT WITH LEADING GLOBAL CUSTODIAN .............................................................. 23 CASE STUDY 2: ENGAGEMENT WITH AN OLDEST & LARGEST PARTNERSHIP BANK ................................................................... 26 CASE STUDY 3: EAGLE SUITE IMPLEMENTATION – ARM / SRM / PRICING / PACE ................................................................ 28 2. CLIENT REFERENCE .................................................................................................................................... 33 3. RESOURCE COUNT BASED ON DOMAIN SKILLS .......................................................................................... 33 4. SAMPLE RESUMES ..................................................................................................................................... 34 5. THIRD PARTY PRODUCT CAPABILITIES ....................................................................................................... 35 6. PROPRIETARY PRODUCTS .......................................................................................................................... 53 1."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Institutional Client Group (ICG)",
+      "content": "1.1.1 DS-1. Provide a brief description (including your knowledge of interface systems/functional"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "areas, upstream and downstream). Response:",
+      "content": "Hexaware is industry leader in asset management and capital market IT service space. Our core expertise is development, implementation, integration, re-engineering and upgrades, production support and maintenance of financials products catering to asset management products. We strongly believe that with our experience with various global customers we can repeat the same success with Citi Group. The below diagram highlights our understanding of key business areas which supports the Institutional Client Group (ICG`s). The following sections highlight how Hexaware is placed to service these business processes and the key differentiators in terms of specific domain knowledge relevant to the business units, expertise in related products, tools and technologies."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Domain Experience",
+      "content": "Our experience in the business domain areas is described below."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Front Office",
+      "content": "Experience in Handling different Asset Classes including equities, Fixed Income, ABS, CMBS, CMO,"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "OTC Derivatives etc",
+      "content": "Expertise with market data feeds (Security Master, Corporate Actions, Prices, FX rates, Variable Rates, Ratings, Yield/Duration/Analytics, Benchmark etc) from different vendors across the globe"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Corporate Action Processing areas like",
+      "content": "▪ Events Update / Entitlements creations ▪ Notifications for Voluntary Corporate Actions ▪ Corporate Action Accounting & Interest Accruals / Tax Reclaims ▪ Reconciliation and Valuation of ▪ Cash / Stock Reconciliation ▪ Accounting Vs Custody System ▪ ▪ ▪ Pricing & Valuation, PnL & NAV Calculation"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Investment Manager Vs Custodians Ledger / Sub Ledger Reconciliation Clearing & Settlements",
+      "content": "Hexaware has expertise in providing comprehensive investment back-office services to global investment managers. The service scope covers all back-office operations and accounting from trade reconciliation, Trade settlements, Holding maintenance, Income and Corporate actions Accruals, Fees Accruals, Valuations to Performance Measurements. The services also include custodian and bank reconciliation. Our area of expertise in the Settlement & Clearing includes:"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Domain Areas Process",
+      "content": "Trade Capture • Trade Validation between Investment Manager Vs Broker Trade Posting • Trade Confirmations • Failed Trade Analysis • Partially Settled Trades • Update Trade Status • Failed Trade exception processing • Claim Processing DTC • Crest • Euroclear • SWIFT • FED"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Reconciliation Capabilities Reconciliation Tools",
+      "content": "TLM • Verzoenen"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Product Expertise Front Office Back Office TLM",
+      "content": "Hexaware has worked with Leading Reconciliation application for one of our leading Investment Management Firm for supporting the migration of Data from Smart stream SSR to Smart stream TLM. It was deployed in US and supported from across the geographies. It replaced Smart stream’s older reconciliation system – SSR (Smart stream Reconciliation). It achieves better match rates as compared to erstwhile SSR by empowering greater flexibility and match quality. The client to reconcile internal accounts with custodian accounts and automatically pair off matching items uses TLM. For unmatched items, a case is automatically raised and assigned to the respective reconciler for investigation. Hexaware participated and worked in liaison with client’s migration team by deputing its resources at the client location. With our Domain and Technical Capabilities in the Recon Space Hexaware could co- venture with the clients Team to complete the migration. Hexaware Resources has experience in working with the following modules in TLM web connect."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Positions –Matched, Unmatched, Position Exception, Casing Management Summary",
+      "content": "Summarize Cash, Position exception, Unmatched Items with Casing Break up, Age Wise Analysis Sign off status"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Message Maintenance Allows for Manual entry , Addition and Deletion",
+      "content": "Message Tools -Option for Users to review and Maintenance of Loaded SWIFT Messages"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Execution Expertise",
+      "content": "The following table highlights the niche domain areas relevant to the Citi ICG business and key information about the reference projects executed in this space. Out of these projects, 3 major projects are expanded in detail in subsequent paragraphs."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Client Project Scope Value Additions / Benefits",
+      "content": "Account Reference Management/ Security Reference Management/ Pricing Centre Large Advisory & Investment Management Firm & Largest German Investment Bank Leading Asset Management Company in North America Hexaware Implemented and provided support for Reference Manager viz. Account Reference Management/Security Reference Management/Pricing Centre Hexaware provides production support and maintenance for Reference Manager modules of Eagle"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Front Office System Largest Financial Institution Hexaware Team supported the Client",
+      "content": "Team in Murex Implementation as Front-Office System. The task Includes, Deals migration and Position Transfers from Kondor+ to Murex, Static Data and Market Data Setup and configuration, Functional Testing and Reconciliation of deals between Kondor+ and Murex, PnL Attribution Analysis as well as VaR during migration and Reporting Implementation of Murex as Front-Office System Deals migration from Kondor+ PnL reconciliation for Product Control Unit and VaR MRM department Generation of PnL & VaR Reports in single platform"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Under Derivatives (Futures, Swaps, Options) Leading Investment Bank in Germany",
+      "content": "The client had 5 different applications for managing their current business requirements and with the implementation of Listed derivatives project, the number is reduced to 1 application. Hexaware implemented the testing of Listed Derivatives moving from ‘Waterfall Development Mythology*’ to ‘Agile Mythology*’. To ensure that store and maintain information related to Reusable test data is collected which can be used across all the environments Used ‘Jira’ tool to manage MIS / Defect & Issue tracking • Used ‘Alfresco and"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Under Spread Trading Financial Spread Betting Company",
+      "content": "A highly competitive market in Online Trading Platform 24 Hours support required for the trading Platform Non existence of QA process. The customer base for the organization consisted of retail customers served through a web client and mobile client. Hexaware provided its comprehensive Testing services to help the client attain growth. The scope of work included: • Establishing QA set-up comprising of QA team, methodologies, processes and testing tools in place for the organization’s spread betting system Developing Functional"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Specifications and Test Pack comprising of test cases, lookups and checklist",
+      "content": "Developing a Testing strategy • Conducting Test Management and Execution activities"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "FIX / ECN Connectivity Europe's Largest Asset Manager",
+      "content": "Hexaware to provide end-to-end FIX / ECN Connectivity Automation Testing for their Order Management System for the following asset classes: Fixed Income/ Equity & FX"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Trade Management Leading Asset Management Company in North America",
+      "content": "Hexaware has provide ASM support to the In-House Applications • Involved in the full life cycle from"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Requirement gathering to Management",
+      "content": "Improve market value and revenue by providing Testing services and strengthening the QA process Ensure accurate"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "documentation of all business requirements and current application functionalities",
+      "content": "Capture and"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "document functional requirements for the entire application in scope",
+      "content": "Hexaware Identified the Gaps in FIX Trading & ECN Connectivity workflows – which were unique and created the test suite for the same Cost effective Onsite Offshore model • Certified Technical and Functional"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Order Management (Equities, Fixed Income, Derivatives, FX) Large Custodian Bank",
+      "content": "Hexaware provided the production support for Asia Pacific users of Charles River. It included analyzing application issues, user access issues and analysis of business issues reported by the business users. It also included connecting and disconnecting brokers using FIX connectivity before and after the trading hours."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Large Custodian Bank",
+      "content": "Hexaware carried out the analysis of entire trade work flow of equities, fixed income and derivatives performed in Charles River. Hexaware also worked on the feeds imported and exported out of Charles River."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Leading Money Manager of an Insurance Company Large Advisory &",
+      "content": "A typical implementation to define the dataflow between Aladdin (A Trade Order Management & Compliance System, which is a part resources Hexaware provided the support starting early morning to the traders and application users. This helped client resolve any issues before the start of the trading hours. All the production issues were resolved in quick time adhering to client specified SLAs. Access to outside brokers was restricted to trading hours. • Hexaware gained the end to end understanding of various features offered by Charles River while trading; that helped in faster resolution of business issues. Various interfaces were built to move data in and out of Charles River after removing data redundancy and applying business rules and validations. Defining an overall picture about the dataflow between multiple systems -"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Investment Management Firm Largest German Investment Bank",
+      "content": "of Blackrock suite), Accounting systems and Data warehouse to help the performance management group to identify how the assets are performing when compared to it’s benchmarks Key Activities were: • The extract the output file from Aladdin in XML format and use Microsoft SSIS ETL to process and transform the file to SQL data and staged. Convert SQL Data to flat files (which will be the source for Eagle PACE Uploaders)."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "A Large Institutional and Sub-Advisory Leading Canadian-based Financial Services Group",
+      "content": "Data to be Cleansed, Standardized and Stored in the warehouse based on the Business user’s requirements Client has upgraded both the applications – Proprietary PMS & Charles River IMS and wanted to ensure that both the applications have been integrated seamlessly and also the functionality of the applications is in line with Business Requirements Hexaware was instrumental in handling Bloomberg inbound feeds which involves Consolidated Message Feeds, Positions upload, Counterparties, Cash, Price, Corporate Actions and Custom Sectors uploads Along with developing interfaces for inbound files, Hexaware has also worked with Bloomberg outbound feeds with respect to Bloomberg feed generation and delivery process as well as to identify the data elements requirements and to customize feeds for client use"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Aladdin, Accounting System and Eagle Data warehouse",
+      "content": "Macro level study of CRD implementation & testing services for Buy Side Hexaware has executed end to end testing of Charles River IMS (OMS) which involves great interaction its in-house PMS application and other SWAP WRAP applications of brokers Hexaware’s team coordinated the upgrade of Bloomberg Gateway application, which is a middleware application that takes Bloomberg feeds and populates downstream application with Bloomberg data. Hexaware has provided assistance with Gateway issues including updating brokers, accounts and general troubleshooting, has designed workflow for Hexaware has also worked on the core application w.r.t. the following activities: Granting User Permissions, Setting up accounts, Setting up Brokers, Compliance and Backend Processing. Hexaware now also understand the ticketing process and could handle the process of entering a ticket and other scenarios of cancels and corrections i.e., trade date and post trade date license issue and stored procedure and has done analysis for Maximis security feed additions as well as Trade Feed upgrade. Hexaware has also assisted in installing, testing and training users on Gateway 3.0"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Market Data Integration and Management Global Financial Data Provider",
+      "content": "Client providing investment data such as: pricing, reference data, portfolio valuations and trade processing was looking to enhance their operational efficiency with a long term objective to be cost effective to their end customers. The process scope includes, Scrubbing of data points from 424B5 reports filed on SEC, Viz. Home Equity deals ,Alt A deals ,CMBS deals, CDO Development of Interface with Bloomberg, Custodian etc"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "State Oil Fund",
+      "content": "Hexaware Improved efficiency by utilizing the differences in time zones and also leveraged on cost arbitrage, Hexaware’s global delivery model and resultant savings by off shoring Automation of critical market data such as price, Libor, FX rate, credit rating etc. Back up of daily market data to reconcile with custodian database and confirm trade. Interface with Bloomberg for automation of Securities Pricing and FX rates Interfacing with Bloomberg for LIBOR rates and Credit Ratings Risk Analytics Largest Financial Institution Hexaware Team Supported the Client • One single"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Large Custodian Bank",
+      "content": "Team in Murex Implementation for VaR by replacing KVaR+. The Task includes Mapping between Kondor+ and Murex, Static Data and Market Data Setup and configuration, Functional Testing and Reconciliation of deals between Kondor+ and Murex. Trend Analysis during parallel run for VaR and Reporting Hexaware Team Supported the Client Team in Risk Data Warehouse (with Basel II implementation) Hexaware developed 314 ETL components for Release 1 and development is in progress for 165 Release Hexaware performed development and unit Testing. Also assisted client in Installation /Troubleshooting/ Maintenance of DataStage Warehouse in multiple environment i.e. DEV, SIT, UAT and PROD"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Data Warehousing Leading Financial Institution",
+      "content": "Development of Uploaders, Exporters, Web Panels in Eagle PACE. Data received from Multiple Sources like CAMRA, D&D, Strategy, BlackRock, Barclays Point etc. Scope includes Functional Spec, Analysis, Development, SIT and Data Validation."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Large Custodian Bank",
+      "content": "Hexaware provided support in development of Financial Data Warehouse and ETL Enhancements Hexaware implemented nFORM Multidimensional Security. Also performed ETL development of Client Profitability reporting"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "consolidated number for VaR",
+      "content": "Report delivery before the trading hours VaR Analysis • Single view reporting of VaR and VaR Analysis Customized adhoc reporting module which allows end users to generate reports. Client will rely upon single source for Data instead of receiving Multiple Sources. This data is used by the Client by Portfolio Management Team and Risk Management Group for Report Generation Also Proactively helped the nFORM Data team in data correction. Hexaware helped client Reduced Firecall resolution time by equipping resources with techno functional skills. Also Hexaware cross trained team"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Large Advisory & Investment Management Firm Implementation of Eagle Pace (Data Warehouse) Leading Asset Management Company in North America",
+      "content": "Eagle Systems,"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Largest German Investment Bank",
+      "content": "Leading Financial Institution Accounting Eagle Systems,"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Hexaware Implemented Portfolio Accounting solution - Eagle Star for the clients mentioned Largest Partnership Custodial Bank",
+      "content": "Hexaware has worked in liaison with the product company - Eagle Systems on Eagle STAR"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Largest Mutual Fund Company Leading Asset Management Company in North America",
+      "content": "Data Migration of Reference, Security, Account, Position, Lots, Trades and Cash Activity from multiple portfolio accounting /management systems such as PACE (US Securities), PMS (International securities) and CAMRA (Insurance accounting)"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Portfolio Accounting Large Custodian Bank",
+      "content": "Hexaware provided the production support and maintenance for Dataload Domestic and Dataload Global System that records and stores Transaction and Valuation based data for Domestic and Global Clients in and outside U.S. Upstream members to achieve higher % of Multi skilled resources within the team. • Implementation of"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Eagle Pace 8.0",
+      "content": "Multiple upgrades of PACE Product development and support of Portfolio Management products – Eagle PACE Data upload from In- house apps & External sources to Eagle Pace Product development and support of Portfolio Management products – Eagle PACE and Eagle STAR Eagle STAR upgrade Hexaware migrated investment data from multiple applications AS/400 requests for Dataload Global now being successfully executed from offshore as well. Critical jobs identified that were missing Application provides information for various securities and Transactions that take place daily. Using this information it maintains valuation and Account information, which is used by various downstream applications for Reporting, analysis and future investments."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Large Custodian Bank",
+      "content": "Hexaware handled the maintenance work for Fundmaster which is the multi-currency information system the client utilizes to maintain the investment and banking activity associated with its global clients’ portfolios. Fundmaster is middle office application and is the heart of business process."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Large Custodian Bank",
+      "content": "Hexaware was responsible for Production support, maintenance of existing programs, enhancements and new development, Cycle support for Capitol projects for Fee & shouts and incorporated shouts accordingly. • Mentoring of resources undertaken to ensure that communication is always clear and precise. Client defined SLAs for System Availability, On Time Delivery, First Time Right, Response Time and Resolution Time were met throughout the project. Received appreciation from client for the excellent work done by the Dataload Global team. Client defined SLAs for System Availability, On Time Delivery, First Time Right, Response Time and Resolution Time were met throughout the project. Successfully able to provide support on Boxing Day. Successfully implemented a generic solution for migration of FundMaster report to XACT UAT environment set- up and cycle running, has reduced overheads on the SMEs. Profitability system that deals with the calculation of various fees to be charged to the clients"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Portfolio Management Leading Asset Management Company in North America",
+      "content": "Hexaware has provide ASM support to the In-House Applications • Involved in the full life cycle from"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Requirement gathering to Implementation",
+      "content": "Involved in providing 24*7 Production support Sun setting of Legacy applications"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Corporate Actions Reporting Largest Partnership Custodial Bank World's Leading Financial Management and Advisory",
+      "content": "Report Development (Reporting Tool : Hyperion). No. of Reports Developed : 25, Sample Reports like Projected Payments, Past Due Report, Reversal Report Hexaware carried out the task of validating Corporate Action processing on Eagle STAR and CRD"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Reconciliation Leading Asset Management Company in North America",
+      "content": "Hexaware supported the Business Team in Implementation of TLM application. Client chose to migrate Documentation of jobs & programs on major systems like FEP, FEM, FAC. Received appreciation from client for providing value adds due to enormous reduction in batch run time. Entire team has been appreciated by Application managers during weekly conference calls for their dedication and responsibility in day- to-day work. Cost effective Onsite Offshore model • 24*7 Production Support Certified Technical and Functional resources Improved Batch cycle and CPU optimization Fixing existing Production Bugs Independent"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "validation of a large scale product implementation",
+      "content": "Improved Productivity from work flow and Exception Handling from Smart Stream SSR into TLM. The Scope includes • Preparation of Test Cases and Test Scenarios Preparation of User Guides and Job Guides Performed Regression Testing and Performance Testing"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Investment Management Firm & Lead Advisor",
+      "content": "Performed test scenarios listed in Functional Test Tracker by login as different users into TLM Web connect Hexaware supported Business Users from Migrating Data the Legacy Trading System (DATS) into a more sophisticated system (MUREX). The migration would ensure a complete integration of front office, middle office and back office systems. Scope includes • Data validation – comparing DATS and Murex data for consistency, • Guiding client to identify critical fields that cause mismatches in the portfolios"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Large Custodian Bank",
+      "content": "Provide suggestions on mapping issues in Murex such as strike or fixed rate, notional amount, foreign notional amount, receive notional amount and pay notional amount. Hexaware implemented their Proprietary Reconciliation tool. This tool helps to provide an automated solution for Corporate Transitions, Conversions, TBA and Valuation Reporting of Fund Accounting Team for the reconciliation of data for various events Improved Risk"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Management through Daily Sign off Process for Cash and Asset Aging",
+      "content": "Replaced all prior recon macros with Verzoenen tool. Results in a"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "substantial time savings for the coordinators.",
+      "content": "Improves data quality • Improves reconciliation turnaround time • Provides additional time to Valuation"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Hexaware Technologies with our Domain Experience Developed proprietary Tool called \"Verzonen\" Auditing Large Custodian Bank",
+      "content": "Hexaware has provided production support and maintenance for Web Focus SLA which is an auditing application. Its one of the core & critical systems. This system authenticates the data available for its clients"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "MIS and Reporting Largest Custodian Bank Large Custodian Bank",
+      "content": "Hexaware provided support in Maintenance and support for Enterprise Information Management system (on Business Objects and Oracle).Hexaware provided Physical data model / data mart / OSA support also helped in carrying out maintenance of Business Object Reporting Universe Hexaware carried out the Production Support and Maintenance of three reporting applications: CST - Corporate Statement / PSM - Personal Statement /Probate - reports for Probate court that generate performance report statements that will be provided to Personal and Corporate clients. These systems provides complete information regarding client trust accounts in the form of trust statements which contain detailed listings of both activity and assets in the client accounts Reporting team to focus on client reporting need Standardization of the reconciliation process across partner areas Extended support for report migration - DEV/ UAT/ Production. Cost effective Onsite Offshore model. Successfully provided to the most critical stream during the PSM Year end. No availability missed. All the installs were with 0 defect Hexaware initiated the process to discontinue INSTALL 1 architecture from CST/PSM progressively Relocation of Divert Process in the stream to"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Leading Financial Group",
+      "content": "Hexaware delivered several Client reports on Eagle PACE"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Leading Asset Management Company in North America",
+      "content": "Hexaware has provide ASM support to the In-House Applications v Involved in the full life cycle from Requirement gathering to Implementation Involved in providing 24*7 Production support v Migration of Legacy applications to Newer Technologies"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Large Custodian Bank",
+      "content": "Hexaware carried out the Maintenance work for Performance optimization for Legacy Trust and Dataload applications"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Trust System Large Custodian Bank",
+      "content": "Hexaware has provided support and maintenance for Legacy Trust System which is used for - Setup Customer and Account profiles Process “Operator Initiated Transactions” such as payment of dividends, stock merger, stock splits etc.. The key “validation system” that has make it more effective. Appreciation mail received from client on the work done on installing first module in the process of discontinuation of Install 1 and on resolving critical request for CST stream. Hexaware helped in demand based ramp up of MIS reporting team Cost effective Onsite Offshore model • 24*7 Production Support Certified Technical and Functional resources Improved Batch cycle and CPU optimization Fixing existing Production Bugs PL1 upgrade from Version 2.3 to 3.4 underway at offshore. Prepared “PL1 Upgrade Handbook” and delivered to the client. the ability to process each Trust/Bank Transaction “Trust Information and Accounting System” that maintains assets and holdings The “Final Repository System” that posts all trust/bank transaction. “Automated Cash Management” that maintains client invested cash balances, loans and overdrafts “Scheduled Income Receipt”, that captures positions of each paying security and its holder on a record date. This system makes advices and pays advices PROXY Voting System Pre-Loaded and Free Receipts and Delivery, that is used to preprocess securities for transfers Limited Partnership System – A system that manages assets and securities for Limited Partnership firms"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Billing Management Hexaware Technologies",
+      "content": "Hexaware Technologies with our Domain Experience Developed proprietary Tool called Billing Management System."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Compliance Largest Custodian Bank",
+      "content": "Provide Application Maintenance Services for Compliance in Charles River. Also, assist to implement Compliance Module in new business units"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Hedge Funds Leading Asset Management Company in North America PORTIA (Module",
+      "content": "Hexaware has provide ASM support to the In-House Applications Involved in the full life cycle from Requirement gathering to Implementation Involved in providing 24*7 Production support Hexaware has developed \"Hedge Interact with Business Users to draft new Compliance Rules or update existing ones Cost effective Onsite Offshore model • 24*7 Production Support Certified Technical and Functional resources Complete Business"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Development)",
+      "content": "Module in Portia. As part of this assignment, Exclusive hedge feature were introduced in Portia as separate Module"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Wealth Management Hexaware Technologies Large Custodian Bank",
+      "content": "Hexaware Technologies with our Domain Experience Developed proprietary Tool called WealthDirector. Hexaware Technologies worked on the development work for Wealth Passport (WP) which is a part of the Passport suite of web-based applications for Personal Financial Services. It is designed as a financial management portal for managing and calculating the net worth of wealthy individuals and families. It caters to the financial management needs of wealthy individuals and their families. Overall a tool that will facilitate the management of our client’s wealth, by our client’s"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Transfer Agency Reporting Large Advisory & Investment Management Firm",
+      "content": "Report Analysis and Bug Fixing for the Data received from MultiFonds (Reporting Tool : Hyperion) No.of Reports Developed : 12"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Cash Management Largest Custodian Bank",
+      "content": "Hexaware provided the UAT test environment and Production Support for Polaris Intellect which is a liquidity management application and uses data of various application interfaces like GCM and FM systems, processes input, and passes information to systems like GCM, FM, eGATE and TLM. It uses OBLIX as the user authentication software and ARMOR as the user authorization/entitlement software. Spec and Technical Spec Delivered Documents with Highest Quality Reuse test cases and test artifacts PIN Production migration from version- 1.4.02.4 to version-1.4.06.7 to fix issues. PIN Production Support for Phase I was carried out smoothly while progressing notably to implement Phase II in UAT. Hexaware received highest available rating (5) for overall working experience, product/service quality and delivery commitment."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Commercial and Retail Loans EDM Implementation for Large Custodian Bank",
+      "content": "Hexaware carried out development work for BSS-Loans (after completion of its analysis phase) and all other EDM projects during 2009. This also included testing activities. Hexaware also worked on implementation of FileNet based content management system. It also consist of migrating of some application from legacy application into FileNet based solution. Following application are already being migrated from SIT to UAT and are scheduled to be migrated to PROD by DEC end:- • ACH Reclamations • Derivative Operations Following are two other application for which high level discussion are under process: • Commercial Loan • Retail Loan Implemented the pilot solutions for 2 Business Units in an aggressive time of 3 months with development time of just 2 months. Hexaware recommended many technical designs to enable Northern meet their deadline. Standardized project plans and business requirements gathering process. • Appreciation received from Client for delivering the Account Ownership tool through Lotus Notes to spec and to deadline in spite of late changes requested by them."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Case Study 1: Onsite-Offshore Engagement with Leading Global Custodian Customer Profile",
+      "content": "A leading global custodian bank which known for providing world-class investment management products and services to personal and institutional clients. It provides a full array of investment management products, including active, quantitative and Manager of Managers (MoM) programs including comprehensive portfolio services."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Business Need • Production support of 74 client applications",
+      "content": "32 are highly critical applications 19 are less critical applications 23 are non-critical applications A Predictable, Reliable and Stable environment to cater to global IM operations • An operational model with high level cost efficiencies • Implement a single point of ownership for Development, Maintenance and Support needs for the Eagle application platform Background Hexaware has been working with this client since 2005. During this period Hexaware has gained knowledge of client’s standards, guidelines and processes and also built lasting relationships with customer stakeholders by managing individual and organizational expectations. Hexaware has capitalized on this knowledge & experience to develop a successful engagement model to support the client leveraging on its offshore delivery capabilities."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Hexaware – Client Relationship",
+      "content": "In addition to normal operations Hexaware has delivered value additions in each area, some of which are mentioned below:"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Legacy Trust •",
+      "content": "Identified & presented Batch Cycle pain areas. • Suggested phased approach for batch optimization. • Estimated CPU gain was 35 % & around 50 CPU hours’ savings. Eagle • Various exporter performance improvements, say SNC for example Various trade rebalance activities, say MSCI Rebalance for example Suggested & implemented automatic tag population in PVCS Converting jobs, which were based on system date, to process center"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Performance improvement of various OLAP reports",
+      "content": "Value Proposition • Unique Global Delivery Model executed from locations in North America, UK and India • End to end support for the Eagle Product suite (STAR & PACE) • A dedicated 24 x 5.5 production support with standby “Fire-call” support on weekends Provide level 1/2/3 support that includes monitoring of Scheduled Jobs, Business User Request"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "support, Enhancements and Development assignment",
+      "content": "Also supporting a part of the downstream applications, for example CRD’s jobs schedule, FIX server"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "support (for broker connectivity)",
+      "content": "Hexaware’s Responsibilities: • Development and Maintenance of Interfaces for uploading and exporting of data to upstream (Bloomberg, Citigroup, Extel Telekurs, Factset, BarCap, etc) and downstream systems (Charles River, Proprietary PMS and IAM, BarCap, etc.) Development and Production Support • Bullet Proofing / Prototype • Modernization of existing applications Domain Supported- CRM, Trading, Custody, Trade settlement, Tax reclamation, Income collection, Client Services, Cash Management, Regulatory Reporting, etc. Technologies Covered- PL1, IMS, DB/DC, COBOL, DB2, JCL, ADF, DATAVAN, EAGLE 8.x, FOCUS, WEBFOCUS, SCLM, AS/400, RPG, COBOL, XML, PB, Sybase, Unix, C++, PL/SQL, PVCS, .NET, Crystal Report, PeopleSoft, Business Object, Oracle SPs, J2EE, Shell Scripting, Ascential Data Stage7.5, Oracle 10g, etc."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Onsite – Off Shore Engagement",
+      "content": "Hexaware supports the global operations in US, Europe and Asia Pacific; and operates on follow the sun approach."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Support Operating Model",
+      "content": "Following are the timelines for weekly coverage in all three (3) shifts including the location and resource loading Value Additions: • Merging of Control-M Schedules: Helped in reducing number of Schedules • Changing jobs to run from Process Centre date instead of system date: 13 jobs changed • S&P, Russell and MSCI rebalance handled smoothly • Addition of more Debug messages to frequently failing Unix Job shells"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "CASE STUDY 2: Engagement with an Oldest & Largest Partnership Bank Customer Profile",
+      "content": "One of the oldest and largest partnership banks in America, it develops and manages a family of alternative investment funds that enable high net worth individuals smaller to institutional participate along with it and its large institutional clients in a investment series of unique opportunities."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "and clients Background",
+      "content": "The initial engagement with the client was commenced in year 2004 and project scope included services customization (development and/or maintenance services) for its investment portfolio management application (Eagle PACE). Each customization request was treated as an independent RFS (Request for Service). Subsequently, the scope extended to other technologies and verticals like JAVA & Mainframe. Hexaware has accepted this engagement to be executed based on an Onsite-Offshore Model with Time & Material as costing basis. The assignment started with strength of 4 onsite resources to understand the business needs and technological environment at client location and gradually it was expanded to offshore with a peak team size of 12 resources for Eagle PACE Customization and Client Reporting assignment. Based on the quality of deliverables by Hexaware, the client started sending in more request in areas of Reporting, JAVA and Mainframe technologies. Activities include: Hexaware provided solutions addressing client’s need in multiple engagements as mentioned below: Implement and enhance the centralized Data Hub solution for all the investment portfolio accounting and mgmt. data Developing of various interfaces in Eagle PACE with Downstream (DTC, TCS (Custody Positions), Bloomberg, S&P, FactSet, etc.) and upstream systems (Security APL, Charles River, Portia, SS&C (Transactions and Positions), etc.) to cater to data requirements. Development of client reporting using OLAP and Advance reporting to cater to reporting"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "requirements",
+      "content": "Process optimization to accommodate more events in ‘intraday’, ‘start of day’ and ‘end of day’ batches Product Engineering and Implementation (Sun-setting of Eagle Investment Management Systems and"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Implementation of SunGard)",
+      "content": "Enhance Fund Accounting and Administration • Development of New Pricing Structure • Application Development and Support •"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Independent Testing – Transfer Agency / Corporate Actions",
+      "content": "HR – IT Services • Enterprise Packages • Business Analytics and BI / DW Domain Supported- CRM, Trading, Custody Services, Trade settlement, Transfer Agency, Wealth Management, Reconciliation, etc. Technologies Covered- Eagle PACE / STAR, MS 2000 Server, VSS & Client 6.0, CISCO VPN Client 3.6, Oracle 9i, PERL 5, Hyperion / Brio, Java / J2EE / JHTML, Mainframe (Cobol / CICS / DB2), PeopleSoft, etc. CASE STUDY 3: Eagle Suite Implementation – ARM / SRM / Pricing / PACE"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Customer Profile",
+      "content": "A Large Investment firm located in the US having multi-manager strategies with approx. US$ 171 billion worth of assets under its management for over 2900 clients. Background Hexaware has implemented all the modules of Eagle (ARM, SRM, Pricing and PACE) and further provides Maintenance Services of the same. This implementation would bring improvement by allowing the organization to validate and store data in a more consistent way. The implementation was done for the following asset classes FI (Bonds, TBA, Mortgage, Government Bonds, T-Bills, Municipals Bonds, TIPS), Commodities, Equities, Preferred, Index, Derivatives – SWAPS / Options."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Business Challenge",
+      "content": "The customer has a number of homegrown applications for different business lines with their own individual disjoint reference and transaction data. Some of the challenges due to multiple disparate applications were: Lack of data transparency • Duplication of work • Data integrity issues • Inadequate reporting Solution The Eagle application receives reference data from different vendors like Bloomberg, IDC, WM, Vestek and Upstream, then processes and stores it, before publishing it to downstream Portfolio Management, CRD and Finance Applications. Transaction and position data is received from Fund Accountants, the outsourced Investment Accounting vendor, CRD & through manual certified positions. This is stored and published to downstream Portfolio Management Sys. & CRD. Scope Scope of Hexaware’s services is to customize, develop and implement Eagle Pace, ARM, SRM and Pricing Center products to meet the business specific needs of the customer. This being a green field project, Hexaware has been involved in and is fully responsible for Planning, Requirements Gathering, Envisioning, Design, Construction, System Integration Testing, User Acceptance Testing Support, Go Live Support and Warranty Support. Activities include: •"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Implementation of Eagle PACE / ARM / SRM and Pricing",
+      "content": "Uploaders for accepting the feeds from data sources such as: Bloomberg, IDC, WM & Vestek • Publishing the processed data it to downstream systems such as: in-house Portfolio Management Systems, CRD and other Finance Applications Application Support and Maintenance • Assessment Study of Front Office applications Domain Supported- The implementation was done for the following asset classes FI (Bonds, TBA, Mortgage, Government Bonds, T-Bills, Municipals Bonds, TIPS), Commodities, Equities, Preferred, Index, Derivatives – SWAPS / Options, etc. Technologies Covered- Eagle PACE / STAR, MS 2000 Server, CISCO VPN Client 4.8, PERL 5, TFS (Team Foundation Server)"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "ARM Implementation • Building",
+      "content": "to support the account opening process, including workflow processes."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "custom panels",
+      "content": "End-to-end solution including data scrubbing, translation and validation for uploading. Various to downstream systems processing as End of the Day (Batch) process. exporters ARM establishes and maintains the below generic structure or Fund structure for funds across all business lines and product offerings."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "SRM Implementation • Accept and process security from multiple Security feeds Data Vendors",
+      "content": "Processing of securities of all asset Income, Equities, Derivatives – SWAPS, Index, Currency, Preferred, etc.). types SRM implementation w.r.t. Uploaders, Composite Security Engine, Validation Engine, Panels (for maintenance of asset classes), Exporters, Message Centre and Data Exchanger. • Composite Security Engine is triggered after each upload of Bloomberg Back Office files for a region. Composite Security Engine is triggered every 15 minutes for Bloomberg front office security request and securities created manually using Message Centre. Pricing Implementation • Region based data from Bloomberg back office • Historical data through per security request • NAV data from Fund site • Manual Data • Uploaders for Bloomberg data • Message Center/Panels for Manual Data • Create Security List • Validations of price data • Best Price record generated for downstream systems 1.1.2 DS-3. Who owns the Intellectual Property to the end product of the engagement, you or"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "your client? Response:",
+      "content": "Hexaware has been working with Global Investment management firms and Intellectual Property (IP) Developed in this area can be categorized as follows."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Custom Development IP",
+      "content": "Development of IP during the implementation of the product for the customized solution and these Intellectual Property rights will be with Clients."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Joint Development IP ( Nitor, Verzoenen)",
+      "content": "Hexaware also jointly worked with Investment Management Firms by bringing their Domain Experience and jointly with Hexaware Technology experience. Through this we developed Intellectual property which helps for joint marketing and the source code will be with client and the framework and IP will be with Hexaware"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Propreitary IP ( Wealth Director, Profra, BMS, Belva)",
+      "content": "Hexaware also developed Framework based on the experience in working with Multiple engagements and developed Intellectual Property and the source code and IP will be with Hexaware When Hexaware use this IP, Hexaware will share the source code with client on the base framework and customize this product to specific client. 1.1.3 DS-4. Please provide duration and total actual size in person months and date (mm/yyyy) when the engagement was completed. Response: Hexaware has been working with Global Investment management firms and below 3 are Key clients in this are as follows."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Duration Start Date Person Months Current Status Engagement with Leading Global Custodian",
+      "content": "May, 2005"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "7500 Person Months Active",
+      "content": "and Client multiple projects are in progress."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Oldest & Largest Partnership Bank",
+      "content": "May, 2004"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "335 Person Months",
+      "content": "Active and Client multiple projects are in progress. A Large Investment firm located in the US"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "October, 2006 300 Person Months",
+      "content": "Active and Client multiple projects are in progress. 2. Client Reference 2.1.1 DS -5. Provide up to THREE (3) Client or Industry References whom Citi may call, at its"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "discretion. Response:",
+      "content": "#"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Client Contact Designation Email",
+      "content": "1"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Alliance Bernstein Investments O'Suilleabhain, Cian J VP – Operations MIS",
+      "content": "cian.osuilleabhain@alliancebernstein.com 2"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Northern Trust Jay Desai VP - Global Sourcing jsd4@ntrs.com",
+      "content": "3"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "ING Investment Management Suresh Krishnamoorthy Chief Risk Officer – Fixed Income",
+      "content": "Suresh.Krishnamoorthy@inginvestmen t.com 3. Resource Count based on Domain Skills 3.1.1 DS-6. How many people within your organization currently possess such domain skills? List"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "number of people by:",
+      "content": "i. ii. Management – project managers and team leads or ii. Staff – programmers and analysts, and average years of experience for said people."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Response: # Role Avg. Years of Experience Resource Count 1 Manager",
+      "content": "10 50"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "2 Team Lead",
+      "content": "7 85"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "3 Business Analyst",
+      "content": "5 62"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "4 Programmers / Test Analyst",
+      "content": "4 248 #"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Certification Details Resource Count Avg. Years of Domain Experience",
+      "content": "1"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "NSE (National Stock Exchange of India) Certification on various financial modules",
+      "content": "85 4 2"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Hexaware internal Asset Management Certification",
+      "content": "63 4 4. Sample Resumes 4.1.1 DS-7. Include up to THREE (3) resumes that represent skills and expertise in this area from current employees – (you need not give us the name and contact details, but resumes must allow you to identify such resource should we have a need to interview them individually prior to work assignments due to subsequent engagements)."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "3 Business Analyst Hexaware_Resume_Business Analyst_3.docx",
+      "content": "5. Third Party Product Capabilities 5.1.1 DS-8. Have you worked with any third party tools in this area? If so, please list tools and"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "providers. Response:",
+      "content": "Hexaware offers a complete range of Asset Management Solutions for global financial institutions, Fund Managers, Investment Managers, Institutional Asset Managers, Mutual fund Managers and Trade Associations. We deliver end-to-end solutions combining technology and a deep understanding of the business and our expertise in Portfolio Accounting, Wealth Management, Mutual Fund Accounting, Securities Reference Data and Hedge Fund Accounting. Our solutions are precisely aligned to our clients’ specific context and requirements to ensure an integrated experience presented from a common front that addresses the business need."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "The Asset Management Focus Areas are",
+      "content": "❑Asset Management❑Securities Reference Data❑Portfolio Accounting ❑Wealth Management❑Mutual Fund Accounting❑Billing Management System™❑ProFra™❑Wealth Director™❑Belva™❑Verzoenen™❑Nitor™❑Security Reference❑Trade Processing❑Clearing & Settlement❑Reconciliation❑Pricing and Valuation❑PORTIA❑Eagle ❑Charles River IMS❑Murex❑Calypso"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Product Implementation IT –BPO Service Offerings Product Development Key Domain Areas End-to-End Solution in Capital Markets",
+      "content": "Hexaware offers a complete range of Asset Management Solutions for Global Financial Institutions, Fund Managers, Investment Institutional Asset Managers, Managers, Mutual Trade Associations. Hexaware has deep and extensive understanding of various Business Lines in Front Office / Middle Office and Back Office in Financial space We deliver end-to-end solutions combining technology and a deep understanding of the business and our expertise in Portfolio Accounting, Wealth Management, Mutual Fund Accounting, Securities Reference Data and Hedge Fund Accounting. Our solutions are precisely aligned to our clients’ specific context and requirements to ensure an integrated experience presented from a common front that addresses the business need."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Fund Managers and",
+      "content": "Hexaware has expertise across all security types including Equity, Fixed Income, Derivatives, Mutual Funds and Cash Instruments in supporting the front-office, middle office and back office operations."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Hexaware provide solutions in the following areas:",
+      "content": "Reference Data Management • Market Data Solutions • Portfolio accounting • Settlement confirmation • Wealth Management • Client Reporting • Performance Measurement Attribution • Compliance • Fund Accounting • Billing Management • Risk Management The business areas covered under the various domains are as follows: Pre-Trade: Pre-Trade mainly covers the business areas related to Pricing and Analytics, Static Data"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "and Limit Monitoring.",
+      "content": "Front Office: Front-Office concentrates on Trade Capture, Day count"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Permissions, Product definition, Trade Details Amendment.",
+      "content": "Middle Office: Middle-Office covers the areas of Risk Management, Position Management and"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Portfolio Analytics.",
+      "content": "Back-Office: Back-Office focuses on Reconciliation, Settlement Issues, Reconciliation Issues,"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Charles River – Investment Management System (IMS)",
+      "content": "Hexaware’s capabilities in Trading Applications are as follows:"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Trade / Compliance workflow",
+      "content": "Reference Data Setup • Trade workflow for Equity, FI, Derivatives, FX, Money Market Instruments • Compliance Rule Setup (Pre/Post) Alerts/Warnings/Data Exceptions • Trouble Shooting on Compliance Breach"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Blotter / Manager Work Bench",
+      "content": "Blotter creation / Configuration • Manager Workbench Configuration • Modeling / Rebalancing / Targeting / Swap for Order Generation • What-if Analysis / Charting"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Configuration / Parameterization",
+      "content": "System Parameters Configuration • User / Engines / Import Configuration • Trade / Compliance Engine Setup / Maintenance • Job Creation / Scheduling / Import Feed Generation • Engine / Job Monitoring"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Queries / Reports / FIX",
+      "content": "Creation/Customization of Stored Queries / Web Reports • FIX Framework, FIX Messaging, Broker Configuration • Server / Connections Monitoring • Trade/Compliance database structure, data dependencies"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Murex Capabilities",
+      "content": "Our resources are trained in Murex implemented / supported the Application for Global Clients."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Application Knowledge",
+      "content": "Trading • Confirmation • Accounting • Payments • Pricing • MxML • VaR analysis • Reporting (M-Report/Actuate/Webfocus)"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Domain Knowledge on the Product",
+      "content": "Static data setup • Deal capture • User administration • VaR setup and investigation • Rate Fixing • Trade/Payment Netting • Workflow configuration • Trade life cycle events (Exercise, Termination, Market Operations) • STP • P&L"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Murex Functional Landscape Calypso Capabilities",
+      "content": "Calypso COE unit in Hexaware has the dedicated pool of Resources Trained in Functional and Technical areas of Calypso. Domain Knowledge • Derivative Operations (IRD & CRD) • Reconciliations & BO Processing • Front, Middle and Back Office Operations • Technology • Java • Java Swing • J2EE • JAXB • XML • Database(Sybase/Oracle)"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Calypso Competency",
+      "content": "Technical FunctionalIntroductoryTraining Introduction✓✓Technical& Functional Over view✓✓ReferenceData✓✓FunctionalAsset ClassFOIRD Front Office✓CRD Front Office✓FX Front Office✓Commodities Front Office✓Asset Class BO✓IRD Back Office✓CRD Back Office✓FX Back Office✓TechnicalIntroduction to Calypso API✓Quotes, Curves and SurfacesAPI✓Pricing API✓Product API✓OthersCollateral management✓Cash Management✓"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Calypso Functional Landscape Eagle STAR / PACE Implementation Services",
+      "content": "Data Migration: Mapping legacy data, ETL processes using tools such as Data Junction and Informatica, and writing up-loaders."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Integration with Enterprise tools for scheduling, monitoring, administration and application distribution.",
+      "content": "Interfacing to satellite applications such as client reporting systems, AUM systems, etc, via exporters."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Customization Services",
+      "content": "Account Reference Master (ARM): Building custom panels to support the account opening process, including workflow processes. Security Reference Master (SRM): Loading global security master information from market data feeds, including Security cross-reference and indicative data, factors, ratings, prices, corporate actions, security compositing and best pricing • Customization of STAR-To-PACE procedures. • Customization of STAR panels"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Reporting Services - STAR",
+      "content": "Standard Reports, Grid Reports, and Advanced Reports Developing panels to support user selection and entry • Developing Active reports Designer code for basic and advanced reporting functions"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Reporting Services - PACE",
+      "content": "Building Inventory of fields • Building Field Attributes - Database, rollup, derived, advanced etc • Developing component rules – Source rule, Field rule, Grouping rule & Date rule • Developing PACE Report rules and Profiles • Visual Basic DLL designer for report presentation"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Support and QA Services",
+      "content": "Migration of components through development, QA & production environments. • QA & Release Management: Testing new releases of the product, as per the following methodology • Upgrading existing version of Eagle to latest versions (both application and data)"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Product Support",
+      "content": "24 x 7 production support to Eagle STAR & PACE"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "PORTIA Capabilities PORTIA Expertise",
+      "content": "Pool of Dot Net Development Resources • Understand PORTIA Architecture • Capability to support the Product both in New and Old Version • Expertise in development of various interfaces with PORTIA • Resource pool who has expertise in • PORTIA Functional Understanding • Implementation • Report Development • QA • Resources trained in eReports"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "PORTIA Services Implementation Services • Static Data Creation •",
+      "content": "Interfacing with external systems / Data vendors • Migration of data from external source through AIM Functional Support Setting up of Chart of Accounts • Security Master setup Customization Services • User Defined Data creation • Customization of reports Testing Services • Test Strategy Creation • Scenario Building • Data Migration testing Using proprietary tools • SIT / UAT testing • Parallel run data compare using RECON tools PORTIA – Perform Expertise Functional and Technical understanding of the Product • Perform operations • Product Support and Implementation • QA Hexaware has got rich experience in Portia in the areas of Development, Functional Understanding, Testing, Implementation and Reporting. Hexaware’s expertise can be summed up as follows: Hexaware offers following suite of Portia services to its clients:"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Implementation Services",
+      "content": "Static Data Creation • Interfacing with external systems / Data vendors • Migration of data from external source through AIM"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Functional Support",
+      "content": "Setting up of Chart of Accounts • Security Master setup"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Customization Services",
+      "content": "User Defined Data creation • Customization of reports"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Testing Services",
+      "content": "Test Strategy Creation Scenario Building • Data Migration testing Using proprietary tools • SIT / UAT testing • Parallel run data compare using RECON tools"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Data Management Capabilities",
+      "content": "We have implemented solutions for consolidation, enrichment and creation of gold copy for security and price data, and managing account and client reference data. Our solution involves implementing validations and hierarchical rules that helps client for portfolio valuations and trade processing."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Security Data Management Landscape: Data Management Expertise Investment Data Management Capabilities ARM (Account Reference Management) Capabilities:",
+      "content": "Building customized solution to support the account opening process, including workflow processes. • Provide End-to-end uploading/feeds. for Managing workflow and account approval process • Integrating with downstream systems for accounts data"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "SRM (Security Reference Management) Capabilities:",
+      "content": "Accept and process security feeds from multiple Security Data Vendors like Bloomberg, Vestek, Reuters etc. Processing of securities of all asset types (Fixed Income, Equities, Derivatives – SWAPS, Index,"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Currency, Preferred, etc.).",
+      "content": "Handling of Intraday and EOD security feeds. • Security Validation and Hierarchical decisions. • Creation of Gold Copy for different Target Systems."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Pricing Capabilities:",
+      "content": "Expertise with pricing data feeds from different vendors including Bloomberg, IDC, WM/Reuters,"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "IDL, IDSI, Muller, Scotia, Lehman and MarkIT.",
+      "content": "Handling pricing information for different Asset Classes including equities, Fixed Income, ABS, CMBS,"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "CMO, OTC Derivatives etc",
+      "content": "Creation of securities of interest list based on multiple scenarios holdings, watch-lists, new"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "securities, manual price list etc",
+      "content": "Creation of demand for pricing feeds from vendors full set , delta / incremental / individual • Price Rule validation and Hierarchical decisions • Creation of Best Price /Gold Copy for different Target Systems"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Data Quality",
+      "content": "Why Data Quality? Irrelevant or unneeded information decreases operational efficiency and leads to dire drills, rework and bad business decisions. A data warehouse may fail if users do not trust the quality of the information it contains. The integrity of the information in most data warehouse projects today is often unclear, ill- defined and suspicious. 7 Underlying Technology factors that result in DQ pains Incorrect Data, Insufficient Data, Invalid Data, Duplicate customer data, Lack of validation routines, Mismatch of Syntax and Formats, Source system changes"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "The Hexaware Advantage",
+      "content": "Proven methodology for Data Quality Improvement using Six Sigma Techniques • More than 30 person years of Hexaware experience on data quality products • Business level partnership with SAS; Data Flux (A SAS DQ tool) used extensively in many client projects More than 25 Six Sigma projects executed across diverse functional areas • Use of proprietary tools such as Data Certifier and Data Profiler • Data Certifier: Certifies the data in tables and can validate the Business Rules specified by the users Data Profiler: A tool that profiles all the three aspects of data viz. Content, Structure and"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Relationship Hexaware’s Methodology",
+      "content": "Hexaware’s Six Sigma Data Quality (SSDQ) methodology is a comprehensive approach based upon the Six Sigma framework, which ensures that client requirements / processes are fully understood, defined, mapped and implemented as per the requirements. The framework is a collaborative one with BI landscape and Six Sigma Methodology. This SSDQ Methodology developed based on both Six Sigma’s Define Measure Analyze Improve Control (DMAIC) and Define Measure Analyze Design & Validate (DMADV) frameworks to accommodate new and existing BI systems and will be implemented based on client’s requirements. At every stage of the framework, structured tollgate reviews with clients/ business users are conducted to ensure that the existing process is understood clearly and the deliverables / output of each phase are targeted towards the final objective. This approach ensures that the project moves forward at the intended pace, while avoiding any ‘surprises’ or unexpected obstacles, and keeps the management team of apprised of the progress."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "4 Ds of Hexaware Data Quality",
+      "content": "Data Certifier (Hexaware’s Proprietary tool) - for certifying incoming data • Data Profiler (Hexaware’s Proprietary tool) - for profiling incoming data • DART (Hexaware’s Proprietary tool) - For code review and sanitizing Data Integration • Data Flux - Experience in executing projects on SAS Data Flux 5 ways Hexaware helps improve data Data Profiling, Data Quality improvement, Data Integration, Data Enrichment (Cleansing, Parsing, Clustering, Merging, Deduplication, Householding, Data Monitoring)"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "6 Hexaware Success stories on Data Quality",
+      "content": "1. A Microfinance organization (on SAS Data Flux)– negative duplicate customer, non performing assets, integration of existing systems 2. A Global Telecom major ( on SAS Data Flux)–identify fraud, blacklist default customers and integration of billing and POS systems 3. A Global Insurance major ( on Informatica custom built)– identify data perspective on risk and customer aspects 4. A Banking product company– Structural ( column & Table profiling)/ Data Discovery (standardization/Frequency/ & DQ rules) and Relational Discovery( Relation between disparate data) 5. World’s largest mining company – Extensive usage of Tools for sanitizing ETL and Data Integration using XMen 6. An eminent security custodian - Credit Risk data quality project"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Wealth Management Capabilities",
+      "content": "The Wealth Management practice offers accelerated, end-to-end solutions to support the key transformation imperatives at today’s wealth advisory firm. Hexaware has experts rich in industry experience and expertise who work with wealth management firms to address these challenges. Ability to offer a range of investment products including Deposits, Funds, Fixed Income, Equity & Equity linked products, Forex, Derivatives and Structured Products. Our solution domain ranges from Pre-trade to Post-Trade covering front office, middle office and back office operations. We aim at effectively improve Order Routing Systems, providing high-speed connectivity and managing operational risks. Hexaware has over a decade of experience in providing re-engineering services thereby transforming the legacy systems into high-performance based solutions. Our solutions are developed in latest architecture and build with modern and proven tools and technologies. Hexaware has experienced Domain Specialists, Consultants and Project Managers in Asset Management Practice and worked with Leading Global Wealth Managers. Hexaware overall Strong domain focus on the wealth management competency is as follows:"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Wealth Management Services Domain Expertise Operational Experience Client Relationship Management Financial Planning Asset Allocation Models Account Aggregation Portfolio Management Portfolio Performance Measurement & Reporting Risk & Attribution Analytics Client Statements Expert Beginner Average",
+      "content": "Hexaware’s comprehensive Wealth Management product “Wealth Director” helps financial advisor to manage lifetime assets of High Net worth clients. The details are provided in the next section 6.1.1."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Wealth Management Experience Multi Bank Holding Company Based in North America",
+      "content": "The Multi Bank Holding Company provides services in the following areas: ‘Investment Management’, ‘Asset & Fund Administration’ and ‘Fiduciary & Banking Solutions’. Their clients include corporations, institutions and affluent individuals worldwide. It has 85 offices in 18 US states and12 locations in North America, Europe and the Asia-Pacific region."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Business Need",
+      "content": "Provide one stop solution for the Wealth Management clients. The main purpose of this application is to calculate the individual`s Net worth and provide access to both Internal and External Users."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Service Offerings",
+      "content": "Developed and Customized Wealth Management Portal for the Client to address the Business Need"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Portal Key Statistics",
+      "content": "No. of Clients / Families using WP – 5000 + • No. of Portfolios / Accounts – 30,000+ • Average Hits per day – 7000+ • Data sourced thru 12 systems; nightly batch process • Highly optimized loaders / interfaces to complete a short batch window in time for start of Business day"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Portal Details",
+      "content": "Online Data Access ▪ Designed as a financial management application for meeting the unique custody, reporting, investment, and financing needs of wealthy individuals and families ▪ Core purpose of the this application is to calculate an individual’s net worth ▪ WP collects data through Aggregation and Transaction ▪ Can be accessed by both internal and external users Key Features"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "▪ Net Worth Summary ▪ Downloading Capabilities ▪ Data Aggregation",
+      "content": "6. Proprietary Products 6.1.1 DS-9. Do you have any packaged product or service offerings in this domain area?"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Response: Proprietary Tools",
+      "content": "Hexaware has leveraged its AM capabilities and experience to build tools for helping asset managers to address technological challenges. VERZOENEN– (Reconciliation Tool for pre-defined business rules): “Verzoenen” is a reconciliation tool. It reconciles two given files on pre-defined business rules. BELVA – (Data Governance Tool): Is a Meta Data summit for Investment Business Information & comes with precise definition of Business Elements spanning across Investment Management domain space & across enterprise wide systems. BMS – (Billing Management Tool): The key features are Hierarchic Model, Flexible Fee Definition & Presentment, Account Aggregation, Billing Segments and Cash Flow Upload from Portfolio Accounting System, Custodian Balances, and Audit & Security. Wealth Director – (Solution for Wealth Management): “Wealth Director” comprehensive wealth management product helps Financial Advisors manage lifetime assets of High Net worth Clients in the proprietary or ASP model. The features include contact management, profile capture, proposal submission, financial planning encompassing Investments, Insurance, Education, Retirement, Estate and Tax Planning. NITOR – (PSM Tracking Tool): Is a tracking tool for Support & Maintenance projects. ProFra (Proprietary Framework for Rapid Product Development): ProFra is developed by Hexaware has a workable framework towards creating an instant base for building any product. Verzoenen Reconciliation plays a major role in the areas of Pre and Post Trade Validations, Position Management, Confirmations, Cash Management, Payment Processing, GL Accounting, and Back Office Settlements. As the businesses grow, organizations frequently migrate to newer systems or integrate multiple legacy systems into newer applications. This initiates a complex scheme of data validation and certification of complete business data transformation into the new system. Added to this complexity are industry process changes and regulatory compliance changes that end up in product upgrades of existing implemented systems."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Verzoenen – Key Features Source Data Management",
+      "content": "Multiple input file format definition with options for manual entry or bulk upload. • Pre-process such as data cleaning and sub-totaling can be done prior to upload."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Data Pairing Definition",
+      "content": "Ability to do manual entry / upload metadata definitions for new file formats for comparison. • ▪ Ready to use transformation rules with options for custom rules. ▪ X Ref tables for cross validation."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Recon Definition",
+      "content": "Define flexible parameters for recon key formation and field level matching. • Capable of defining sequence of recursive recon. • Options for matching tolerances by amount, %, or range."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Reconciliation Process",
+      "content": "Online / offline scheduled recon process for identifying matches, mismatches, and discrepant data. • Multiple level of recursive reconciliations based on earlier level mismatch data. • Ability to refine the results by changing recon parameters and rerun reconciliations. Reporting Flexible Report Builder with predefined set of Mismatch Analysis, Recon Performance & MIS. • Options for the user to customize standard reports or create custom reports. • Ability to save report filter data profile for rerun of report at later time."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Verzoenen - Case Study About Client",
+      "content": "Client is a leading provider of investment management, asset and fund administration, fiduciary and banking solutions for corporations, institutions and affluent individuals worldwide. A financial holding company based in North America, has a network of 85 offices in 18 U.S. states, and has international offices in North America, Europe, the Middle East and the Asia-Pacific region."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Execution Model: Onsite and Offshore. Project Objectives",
+      "content": "The objective of this project is to provide an automated solution for Corporate Transitions, Conversions, TBA and Valuation Reporting of Fund Accounting Team for the reconciliation of data based upon defined business rules for various events. Reconciliation tool must eliminates dependencies on excel macros and standardizes the reconciliation process across both partner groups."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Key Project Requirements",
+      "content": "The client specific project requirements for Verzoenen implementation are as below: The reconciliation tool should reconcile data between prior custodian and internal system data using a pair and compare methodology. The tool must have the capability to remove special characters from asset identifiers fields such as SEDOL/ISIN/CUSIP prior to running Reconciliation. The tool should have the capability to do calculations for missing data using a unit price, a market"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "price, or an FX rate.",
+      "content": "When there is more than one entry posted into Internal system that adds up to one entry from the prior custodian, there needs to be ability to subtotal the same assets for each account. The tool should perform at least a two level (but not limited to two) matching process between prior custodian and Internal System data based on identifier. The unmatched data should appear on a screen where they can be matched from the prior"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "custodian to internal system data manually.",
+      "content": "The tool should have the ability to customize the output as reported."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Existing Systems and Processes Prior Custodian Data",
+      "content": "Prior custodian data are custodial system data for Transitions, Conversions, TBA and Valuation Reporting modules."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Internal System Data",
+      "content": "These are data for Transitions, Conversions, TBA and Valuation Reporting coming from Client’s Internal System. Currently, client performs reconciliation between prior custodian data and internal system data using the following methods: An Excel pivot table with a True/False methodology, or • Manually auditing client records using a tic and tie methodology or • Excel Macros."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Challenges in the Current Process",
+      "content": "The challenges faced by the client during current reconciliation process are given below: Manual reconciliation leads to huge human errors and consumes more time. • There is no uniformity of reconciliation process followed between different business partners. • Excel pivot table or Excel Macros are not flexible to handle changes in reconciliation parameters. • Due to varying settlement time zones across location throughout the calendar month, the coordinator needs to continually reformat the pivot table to include new settlements. • Excel macros are not completely reliable, and it is not technically supported by bank. • Excel macros can be easily tampered which results in its functional failure. • The business user performs repeated reconciliation to ensure the accuracy of data which is also"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "time-consuming. Hexaware’s Contribution",
+      "content": "With Technical and Business expertise in the Reconciliation space, Hexaware had been part of implementing the Tool in several ways such as, Requirement gathering from various Business Users. • Evaluation and identification of available options to meet Clients business need. • Recommendation of suitable reconciliation solution. • Customization of Verzoenen tool as per client business requirements."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Project Work Flow",
+      "content": "The reconciliation process consists of the following levels:"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Uploading Data",
+      "content": "Prior custodian Data and Internal system data are uploaded into Verzoenen through excel."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Data Cleaning & Validation",
+      "content": "Prior custodian and internal system data are uploaded into Verzoenen Verzoenen performs data cleaning and validation activities such as Special Characters removal • Missing data calculations • Subtotalling of multiple records of same account Sometimes Prior custodian and internal system data come with special characters/junk characters in key fields, such as SEDOL/ISIN/CUSIP, while extracting from their respective systems. The Verzoenen tool removes such special characters while uploading into the system and keeps clean data ready for actual reconciliation. Conversions, Transitions and TBA team’s prior custodian/internal system data also contain missing data in columns such as Total Market Value • Local Net Income • Local Gross Income Verzoenen perform calculations if this column data are missing using formulas such as MARKET VALUE + ACCRUALS = TOTAL MARKET VALUE and calculated values are entered. That is, the MARKET VALUE column data will be added to ACCRUALS column data and will be filled in TOTAL MARKET VALUE column. The internal system data will also contain more than one record for the same account that can add up to single record. The Verzoenen tool will identify the records based on defined subtotaling keys and add all similar records of same account into one record which is then used for reconciliation with prior custodian data. All the above data cleaning and validation process are done as part of uploading process and cleaned and validated records are kept ready for reconciliation."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Multi-Level Matching (Auto Recon)",
+      "content": "Once the user initiates the reconciliation process, the system automatically tries to match records. First, recon keys are generated based keys defined in the system. This is called level 1 recon key. If recon keys of prior custodian data are matching with internal system data, then it is treated as Matched Records. If recon keys are not matching, the system creates level 2 recon keys which are defined. If this recon key matches for prior custodian data & internal system data, then it is treated as Matched Records. Similarly, this reconciliation process is repeated by the system based on number of level of recon keys defined. At every level of reconciliation process, the records for which recon keys are matching but other column data are not matching based on parameters such as tolerance check, compare check, round off check, etc., then it is treated as Unmatched Records. The user correct these data and upload once again and run the reconciliation process to move this records from unmatched to matched status. Those records for which recon keys are not matching, they are treated as Orphan Records. The records which are having similar recon keys are treated as Duplicate Records."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Generation of Matched, Unmatched, Orphans and Duplicate Records",
+      "content": "Once reconciliation process is completed, the system creates Matched, Unmatched, Orphans and Duplicate Records."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Orphan Matching (Manual Recon)",
+      "content": "The Orphan and Duplicate records of prior custodian and internal system data are manually matched using ad hoc recon keys which are specified by the users. During this process, the system creates the recon keys based on keys defined for internal system record and overwrite the recon keys of prior custodian record. Now, on rerunning the reconciliation process, the recon keys of prior custodian and internal system data matches and all this orphan records move to Matched status."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Reports Generation (Standard and Custom Reports)",
+      "content": "Once the reconciliation process is over, the user generates reports for Matched, Unmatched and Orphan Records. These are Standard Reports that are available to the users instantly. The users also have the option to generate reports based on various column parameters of prior custodian and internal system records that are used for their analysis purpose using expression builder, Filter and Sort configuration. These are called Custom Reports. All reports can be exported to excel files and can be; directed to any client’s local printers. Belva As an Investment Management enterprise grows rapidly or expands across multiple business lines or companies, the number of disparate systems, sub-units & interfaces multiply. This leads to the same business data existing in different state/ format/ consistency across systems. This needs a central repository to track and trace business data across multiple systems and identify the transformations and links. Such a system forces the organization to specify and delineate the data flow between various systems thru a centralized data store. Overview Belva is a Meta data summit for investment business. • Belva captures how the business elements are represented in multiple systems across the enterprise. Belva also visualizes the end-to-end flow of an investment data during the lifecycle of the"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "transaction across system. Belva Highlights",
+      "content": "Data Dictionary • Mapping of Data Elements across multiple systems • Data Elements linked by a common Business Element Preloaded Repository of • Business Element Definitions applicable to Investment Management Industry • Data Elements of standard products Repository for • Specification for Data Migration • Specification for Data Uploading Features • Upload/Download capabilities – For data definitions of products, spreadsheets, etc. • Comprehensive Cross-referencing against multiple systems. Detailed Reporting Capabilities & Ad-hoc Querying."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Individual/block level data upload.",
+      "content": "Ability to link system elements based on their business definitions. • A view on end-to-end mapping of business data across systems. • Ability to define Extract, transformation load rules. • Ability to add transformation tables for mapping. • Handling of multiple versions / upgrades of a system and its mappings. • Definition of central repository and its inflows and outflows can be setup inherently."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Framework Features",
+      "content": "Flexible user access definition. • Framework on data and GUI screens. • Structured report generation. • Generic search/lookup/print. • User access allows creation of roles/ groups for a business user. • Provides an ‘Export data’ high speed utility that enables the user to quickly extract the data from the tables in the system either for processing or for future usage of the data."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Reporting Features Analysis Reports",
+      "content": "Detailed view of Business Elements and its mapped report elements • Detailed view of used and unused system data for reporting • Detailed view of critical Business Elements in terms of report usage • Matrix view of end-to-end mapping a report generation from multiple systems • Detailed and Graphical representation of BE mapping status"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Mapping Transformation",
+      "content": "Detailed view of ETL and XReference tables used in Report Elements mapping"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Tree view of BE and end-to-end mapping between source and target Report Catalog",
+      "content": "Displays the total number of available reports in systems • Tree view of the reports and the categorization Detailed view of the report and the field mappings"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Benefits Business Managers",
+      "content": "Unified view of business data across multiple systems. • Clear definition of possible values and transitions for an element. • Load of educating technical users reduced"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Technology Managers",
+      "content": "Single repository for all the migration and import specifications. • Dependency on Persons with in-depth knowledge reduced due to creation of repository of transitions. Handling of version updates made very easy and transparent."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Billing Management System (BMS) Environment",
+      "content": "BMS is designed to obtain basic account and balances information from one or more underlying portfolio accounting systems. BMS will provide for maintenance of additional billing related information, and for doing all the processing required to perform accruals, calculate invoices, review and release invoices, and to create extracts to accounting and AUM type of systems."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Operating Cycle",
+      "content": "BMS uploads new account information on a daily basis. All account balances are month-end balances. Account balances for any given month can be uploaded many times – initially at the month-end itself, and subsequently if there are any changes to the balance. BMS also provides for uploading balances as “provisional” balances, and then subsequently uploading a “final” balance that has been reviewed and approved. Once the basic account information has been uploaded to BMS, additional billing parameters can be entered directly into BMS in the form of billing rules. These rules define the calculation and billing frequency, in-advance or in-arrears billing, the asset bases (e.g. billing based on period starting assets, ending assets, or different flavors of average asset balance), minimum and maximum billing limits, discounts, and various other parameters that define the billing requirements. BMS then provides functionalities to manage both the monthly accruals process as well as the billing process. It provides for auto generation and release of invoices at scheduled periods, selectively “holding” accounts for review prior to releasing the bills, as well as adding adjustments to the bill. Numerous work-flow notifications are also included to facilitate operations."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Functional Architecture",
+      "content": "The following schematic provides a high-level overview of the BMS design:"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Key Features",
+      "content": "BMS has the following key features:"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Hierarchic Model",
+      "content": "BMS supports definition of an ACCOUNT, PORTFOLIO, PORTFOLIO-SEGMENT, CUSIP, and TAX-LOT. All balances are stored at the portfolio-segment level, and lower level balances at the cusip or tax-lot level are only uploaded if they are needed for the billing calculations. (Common cases are where certain cusips must be excluded because they are not actively managed, or where mutual funds sponsored by the investment manager have to be backed out to avoid double- billing the clients). Billing rules can be defined at the client, account, or the portfolio level. The rule applies to all entities that roll up to that level."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Flexible Fee Definition and Presentment",
+      "content": "BMS allows definition of any number of rules for an account, and therefore, any number of fee types for its own calculation and billing frequency, asset basis, an account. Each rule can specify minimum/maximums, discounts, and so on. Each fee can be charged to the clients in multiple ways such as direct deduct, hard-copy invoice, etc. In addition, each fee can be presented in a separate invoice, or multiple fees may be combined into one invoice for presentment to the customer. Any number of formats can be defined for an invoice, and BMS can be configured to automatically send additional copies of invoices to other addresses."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Account Aggregation",
+      "content": "BMS provides supports definition of a RELATIONSHIP that links multiple accounts. Billing rules can be defined at the relationship level also, and BMS will aggregate assets across accounts for the purposes of determining the appropriate billing rate. This allows customers, whether institutional or private client, to pool their assets to obtain a more beneficial billing rate."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Billing Segments",
+      "content": "BMS allows upload of portfolio balances by segment. Therefore, BMS provides flexibilities such as excluding CASH from the billable assets, or in applying certain functions only to the EQUITIES portion of the portfolio, and so on. Cash Flows BMS allows upload of cash flow information (contributions and withdrawals) from the underlying portfolio accounting system. Portfolios can be marked to reflect the impact of these cash flows on the invoice in multiple ways. An account can be marked to always adjust for cash flows, to never adjust for cash flows, or to selectively adjust only if the cash flows exceed a defined threshold. All system adjustments are notified via work-flow to the concerned account owner for review and approval prior to release of the invoice."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Custodial Balances",
+      "content": "BMS allows data entry of account balances as reported by the custodian. The account can be set up to calculate bills based on these balances rather than on the balances uploaded from the portfolio accounting system."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Audit and Security",
+      "content": "BMS provides for a flexible setup of users and groups, and allows different access levels to each group for all functions provided. In addition, an audit trail is maintained of all maintenance activity as well as any adjustments done to billing parameters or invoices, for audit control purposes."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Technology Architecture Wealth Director Overview",
+      "content": "Wealth DirectorTM helps Financial Advisors manage lifetime assets of high net worth Clients with ease. WD provides accessibility to both Financial Advisors and Individual Investors across offices worldwide. Wealth DirectorTM gathers information of all assets, liabilities and products of the client and applies this information to the customer's lifestyle and events to create positive and profitable experiences for the clients. In addition to the above, with the aim of better serving high net worth clients, it enables definitions of sophisticated asset allocation models and risk management technologies used by the big financial houses. WealthDirector was developed in association with HnetWorth Inc,New Jersey, US based financial solutions company. Hexaware is the technical development partner and owns the right for implementing the software and doing client customizations."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Key Features",
+      "content": "Captures prospective client details, portfolio and risk profile • Recommends market segment specific and risk specific asset allocation • Recommends relevant Equity, Mutual Funds, Bonds etc. based on the predefined algorithms • Executes financial plan on approval by client • Gateways with banks, portfolio management systems, pricing vendors and other agencies. Tracks holdings against model portfolios for deviations and returns • Allows client to review risk profile and re-align financial plan at frequent intervals • Has CRM capabilities - tasks, reminders, meetings etc for better planned customer interactions • Dynamic User Access Controls • Generic Risk Questionnaire • Document Management • Enables single point contact for client • Supports client with specialists for each sector • Supports in-house/external Financial Advisors/Specialists"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Asset Classes Covered",
+      "content": "Wealth DirectorTM proposes to capture of information and advisory agencies for the following segments. Stocks • Bonds • Funds • Other Assets & Liabilities • Cash Flows (income & expenses) • Insurance Benefits Wealth DirectorTM offers numerous benefits for global deployment of a centralized asset management solution. Some of the salient benefits include:"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "For Clients",
+      "content": "Multiple revisions of risk profile is possible • Consolidated view of all their assets/cash flows • Umbrella services covering major products addition to tradable portfolio planning available. • Online access to returns, risks and recommendations for the entire spectrum of assets. • Safe, Reliable and Scalable"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "For Business Users",
+      "content": "Online proposal generation • Multiple investment scenario analysis • Availability of advisory services and advisors to provide recommendations Asset allocation and manager selection tailoring • Strategic investment planning as client needs evolve • Monitoring significant changes in client's portfolio"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Functional Architecture",
+      "content": "Wealth Director is powered by (Hexaware’s ProFra for proprietary rapid product development), which makes it more robust structured for and open upgrades. framework ProFra dynamic supports menu formation, user access control, and generic tablets in home pages, flexible sort and specific filter lookup searches etc. ProFra provides email, document management, error handling cache management services in an integrated manner. conditions, print, and The product has the following major components:"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Core Engine",
+      "content": "Core engine contains customizable modules which can work independently or work together to suit needs."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Contact Tracker:",
+      "content": "This module handles the capture of contact info either manually or uploads from host systems and assigning, tracking and conversion of contact into a prospect by the FA. The system automatically generates a new user ID and password for the prospects."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Profile Collator:",
+      "content": "This module enables either the prospect or FA to enter the investments, goals and personal information of client / dependants. It also has a dynamic risk profile questionnaire. This will build the client profile which is the base for asset allocation."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Proposal Generator:",
+      "content": "This module generated the asset allocation proposal based on the profile of the client and on approval generates the individual product recommendation for the asset classes. It enables the individual specialists for each asset class to make / refine the recommendations. It enables the FA to co-ordinates the proposal and send the final plan to client for approval."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Performance Tracker:",
+      "content": "This module tracks the assets of the client as per the approved asset allocation / product recommendation Benchmark. It tracks the deviation in terms of allocation or risk or return on the investment on a periodic basis. This gives a web based holistic view of the investment to the client at all times."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Import / Export Gateways",
+      "content": "Wealth Director™ uses its own default gateways for interactions with external system. This insulates the system from changes influenced by external systems and impacts on multiple customizations. The defined Gateways for imports and exports are listed below."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Import Gateways",
+      "content": "Banking Systems – Day end balances of Savings / Money market accounts • Mutual funds – Net Asset Values • Pricing Vendors – Forex Rates, Equity / Bond Pricing • Portfolio Trading Systems – Trade Confirmations • Portfolio Accounting Systems – New accounts, Client Holdings , client transactions"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Export Gateways",
+      "content": "Banking Systems – Funds Transfer between accounts • Portfolio Trading Systems – Orders arising out of portfolio tracking / mismatch • Portfolio Accounting System – Client Cash flows When interacting with Clients systems, WD expects the local system to deliver the data to the gateway in the CSV format for the specific gateway. If the Local system delivers the data in other format, the same need to be customized at additional cost."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "CRM Support Services",
+      "content": "Interactions between clients, prospects and advisors are managed by sending Alerts / Meeting requests / Reminders"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Task creation",
+      "content": "To track and complete activities including profile submission"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Information Delivery Channels",
+      "content": "File services • Uploading documents in a secured location in the company servers • Uploading documents types such as .xls – MS Excel files, .doc – MS Word files, .pdf – Adobe Portable Document format, .jpg – Images, .txt – Generic text files Storing the uploaded files under a directory specific to the prospect / client • Restricting unauthorized users to access / open the documents • Dynamic linking of documents to a related transaction for ease of reference"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Email Services",
+      "content": "The mails follow specified email patterns stored as templates. • Generation Options - Online or Batch • Option to specify ▪ ▪ Sensitivity – Personal / Private / Confidential ▪ Bcc to a specified email –id ▪ Reply to for the FA for system generated mails Nitor Nitor framework developed by Hexaware captures and maintains production support data, so that SLAs can be calculated, analysis done and reports can be derived out of the data captured. Nitor is web- based and intuitive. Customized reports/ graphs are useful for support analysis and system enhancements."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Key Features of Nitor",
+      "content": "Ability to define multiple entities of same enterprise and track the performance / support"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "separately.",
+      "content": "Ability to handle multiple projects under different environment maintained by different support groups spread across global locations working in different shifts / time zones – In short Global Batch Support Monitor. Ability to display online across the globe the current batch job status and projected Up-time for"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "business start.",
+      "content": "Ability to collate data for day-to-day batch execution and support analysis of jobs based on"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "threshold limits and job history over a period.",
+      "content": "This is achieved by the slickly designed modules, which are covered in detail in the following"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "sections. User Access",
+      "content": "User Maintenance • User Application"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Capture Master Data",
+      "content": "Company details, like name, location, contacts. • Projects details, like project name, billing type and company. • System details, like environment, version, project • Location details, like name and type of location i.e. maintenance/ development • Shifts details of all the locations • Feeds details to the System • Environment details like software and versions • common Issue of the project • SLA Maintenance details • The list value details for the system. Like List Value Master Code, List Value Details Code, List Value Details Description. Job Setup In Job Setup, the details captured are job name, description, Start time, End time, dependency details and also the criticality of the Job. Job Run Time will always be the difference between the Start Time and the End time of the job."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Upload Production Data",
+      "content": "The upload feature of Nitor handles upload of production batch log, system up time and user feedback. This module does not allow the entry of invalid data/ faulty through the upload excel file / Job Setup"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Reports Product Log Data",
+      "content": "User can view the Failed Job Status details for the given company, Project, Start date, End Date. User can view the report of failure jobs count in monthly wise, Monthly user requests, Severity Based open and closed requests for a given company, project, application and the date range."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Critical Reports",
+      "content": "The Critical job Reports is used to identify all the Completed, In Process and In Queue Jobs which are Critical in a particular Process Center."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "System Availability",
+      "content": "User can track and view the details of missed systems like Stream, Start Time, End Time, Cut off Time, Delayed, Delay reason, etc."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "SLA Maintenance",
+      "content": "User can view the SLA details for the failed jobs in an Application like Availability, Response time and Resolution Time. Feedback The feedback for the resources can be uploaded through data upload option. The feedback details can be viewed through a report."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Job Runtime History",
+      "content": "The job status details monitoring can be done on daily basis can add and view through this report."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Batch Job Status Monitor",
+      "content": "The batch job status populates a Tree View report, used to identify all the Completed, In Process and In Queue Jobs, irrespective of their Criticality, for a particular Process Center. This Tree View also represents the Dependencies (if any) of the Jobs. Benefits Nitor framework is primarily used for application support, where status tracking of jobs running in the scheduler needs to be done. Analysis of the current batch jobs can be done to generate reports on job status for a specific period. The graphical representation of the reports helps in understanding which category of jobs fail or do not meet tolerance limits. Tracking of job dependencies and reasons for delay can be done through the rich reports of Nitor. Job failures based on feeds can also be tracked. One of the advantages of Nitor is the ability to store historical job status details. Nitor’s Value-add All job details can be fetched from the database, and every job has a unique identification, which enables tracking. Failure job details can be tracked which can provide an insight into the reason of job failure • With Nitor the critical users can be given access to Job status, which can facilitate corrective action without time delay Jobs that have crossed the threshold/tolerance limits are reported separately • Jobs that have been successful according to the status will be checked for validity based on size/no. of records Analysis of the frequently failing critical and non critical jobs for a specified duration, pro-actively, giving the users the advantage Reports on failed critical and non critical jobs • Graphical reports ensure quick analysis • Reports can be exported to excel or as pdf files"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "ProFra About ProFra",
+      "content": "ProFra (Proprietary Framework for Rapid Product Development) - is developed by Hexaware has a workable framework towards creating an instant base for building any product. ProFra supports dynamic menu formation, user access control, flexible sort and filter conditions, generic lookup searches and hosts print, email, document management, error handling and cache management services. With ProFra, any product development can save more than 25% of their effort while the team needs to focus only on the business components development. Using ProFra definitely adds economic value of the product and enables to ramp up for quick deliverables."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Framework Services",
+      "content": "The basic services that are common across the major products are depicted in the schematic diagram. ProFra future enhancements too. Most services can be configured by changes to the table data instead of changing the code or configuration files. In case of Projects, specific components such as questionnaire, email services can also be plugged in. The functionality of ProFra includes: is"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "flexible to handle",
+      "content": "Framework Services •"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Import/Export Gateways • User Management Services Services Available in ProFra",
+      "content": "Private Branding to customize the screens. • User Access Control. • Menu Creation and formation according to user/roles. Predefined Home pages with multiple Tables. User Interface – Overview/Details Pane. • Reports/Graph Definition, Generation & View. Document Upload/View/Linking Screens. • Hierarchical Questionnaire Definition & Scoring Screens. Email Templates and Generation process. • Error Message Definitions and Display screens. • Context Sensitive Help for each Screen/Field."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Technical Architecture",
+      "content": "Thin Client •"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Internet Explorer 5.5+",
+      "content": "Mozilla Fire Fox 1.0+ • Web Layer/Application Layer • JBOSS 4.0.2 • Data Store • MySql 4.1 • Support Applications • Jasper 1.1 • JFree Charts 1.0 • Struts Framework 1.1 Key Technical Features • The base web–frame work is implemented using struts/tiles and custom tags. • Validation and error handing has been customized to take care of functional requirements. • All business logic is hosted in applications server making it Database-independent. • Most of the code is generic so that it can be ported to other Application servers with manageable effort. MBean services are created through JBoss Mbean services. • Services like Caching are implemented using MBeans. This enables online refreshing of the cache incase of changed without shut down of the server. Messaging is implemented using “Java Message Service” API and Message Driven Enterprise Beans. • Process intensive jobs like report generation, sending emails is implemented using Messaging. • The job once done is communicated to application users by task/messages in the application. • Reports Framework is implemented using Jasper reports. • General reports use Jasper 1.1 reports for creating the reports in various formats. • List printing used i-Text to generate reports in PDF format. • Graph Framework. • Graph framework is based on JFreecharts 1.0. This framework allows drill down images, display of 3D graphs, save options in JPG and PNG formats. Custom Framework. Single point data access and manipulation. • Custom Error handling mechanism, screen validation mechanism. • Screen rendering mechanisms. • Context Sensitive Help. Benefits • Generic application to be used as Regular or ASP model. • Implementation of product features using open source technologies and free ware tools for cost- effective deployment. Online updation of cache without restarting the server. • Ability to customize the screen content with minimal change in code. • Ability to implement in multiple databases and application servers."
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Accomplishments",
+      "content": "Creation of proprietary products using ProFra Using this base framework Hexaware has already built two of its key products, catering to Wealth Management (Wealth Director) and Client Fee Billing (BMS)"
+    },
+    {
+      "file_source": "source_files/Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+      "label": "Wealth Director",
+      "content": "The WealthDirector (WD) product serves needs of banking, brokerage and financial planning companies. The platform is a turnkey asset management program, to provide technology and business- process outsourcing for sponsors who wish to offer managed accounts to retail investors. It provides a wide range of services to wealth managers, financial advisors, financial planners, retirement planners, asset & fund managers, trust managers and most importantly individual investors directly. WD provides a user friendly web interface encompassing client’s lifetime investments. It helps financial planners and managers analyze their investor-clients' need and keep track of their goals and investments. BMS The Billing Management System (BMS) addresses common problems faced by asset managers in the area of billing. It is designed keeping in mind the needs of asset managers whose clients are institutional (e.g. separately managed accounts such as pension funds, corporations, etc.) as well as private clients (e.g. high net worth individuals, families, trust and endowment funds, etc.). BMS is designed to obtain basic account and balances information from one or more underlying portfolio accounting systems. BMS provides for maintenance of additional billing-related information, and for performing all the processing required to perform accruals, calculate invoices, review and release invoices, and to create extracts to accounting and UM type of systems."
+    }
+  ],
+  "images": [
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page1_img1.jpeg",
+      "page_number": 1,
+      "caption": "Image 1 from page 1",
+      "ocr_text": "v a .\nEXPERIE\nBUSINESS"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page3_img8.png",
+      "page_number": 3,
+      "caption": "Image 8 from page 3",
+      "ocr_text": "* Client Account Details\n\nInstitutional Clients} | Hedge Funds |\n\nSecurities Lending * Trade Data\n\nClients\n\nFixed Income\nClients\n\n* Cash Margin\n\n* Collaterals\n\n* Income Accruals\n\n* Security Master\n\nEquities Fixed Income\n* Trade Processing\nOTC Derivatives Futures * Tax Lots\nment Confirmations / Notifications\n* Corporate Actions Gateway Systems\nPrivate Equity Commodities\n\nAccounting\n\n* Tax Reclaims\n\n* Portfolio Balance\n\n* Cash Balances\n\n| Cash Txns | Collaterals Txns |\n+ Pricing & Valuations\n| Margin Funding | Securities Loan |\nReporting & ll\n| Foreign Exchange | | Brokerage | q q dfe use |__ Servicing +\nTxns Payments\n\nClients / Institutional Investors / Hedge\nFunds, etc."
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page4_img6.png",
+      "page_number": 4,
+      "caption": "Image 6 from page 4",
+      "ocr_text": "o Order Initiation\nOrder Execution\nOrder Confirmation\nOrder Matching\nOrder allocation\n\no Trade Capture\nTrade Affirmation and Trade Matching"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page5_img6.png",
+      "page_number": 5,
+      "caption": "Image 6 from page 5",
+      "ocr_text": "+Migration of transactions from Legacy\nsystem to New Accounting system\n\n*High Value Transactions\n\n*Voluminous\n\n+ Day-to-Day Reconciliation\n\nPosition Balance\n\n*Cash Balance\n\n*Tracking of Aged Accounts\n\nInvestigate and Resolve unidentified\nbreaks\n\n*PnL Creation\n\n+Generate Statement of Accounts Position/\nTransaction\n\nBusiness\nProcesses\n\n+Investment Accounting\n+Investment Ledger\n*Cash Management\n-Income Process\n\n*Corporate Actions and\nReorganizations\n\n*Security Cost Accounting\n\n-Proceeds and Realized Gain/Loss\n\n+Receivable and Payable Tracking\n\n+ Securities Lending\n\nGL Recon"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page6_img6.png",
+      "page_number": 6,
+      "caption": "Image 6 from page 6",
+      "ocr_text": "Front Office\nComponents\n\nBusiness Coverage Products Asset Classes\n\nPre Trade Risk & Com\n\nTrade Execution\n\nMurex\n\nBloomberg POMS\nBlackrock Fixed Income\n\nTrade Matching\n\nTrade Enrichment\nException Processing\nData Management\n\nImportant Service Offerings =\n\ntime Limit Monitoring, Pre Trade\nCompliance, FIX, Reporting\n\nPre-Trade\n\ne Routing\n\nFront Office dat\n\na for trade an\nExchange Connectivity, DMA Products"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page7_img6.png",
+      "page_number": 7,
+      "caption": "Image 6 from page 7",
+      "ocr_text": "Projects\n\nLeading global multi-manager investment advisory\n\n* Macro Level Study to analyze business & systems\n\n* Recommended accounting function outsourcing\n\n* Suggested reliable central repository of clean reference data\n\nLargest Mutual Fund Company\n\n* Functional/Technical evaluation and Gap Analysis Document\n\n* POC and customization of interfaces, schedulers, reports, GUI and\nvaluation configurations\n\n* Execution of Business Test Cases and Preparation of BRDs\n\n* Designed Data Mart to store converted fund data and legacy fund data\n\nInvestment Management Banking Firm\n* Customization of environment parameters and processes to enable\nMultitasking capabilities of Accounting Engine\n* Configuration:\n*Automating the Corporate Action Processing\nBest Data setup for Assets, Prices and Corporate actions.\nConfiguration of Asset Setup Process\n* Integration of both Inbound and Outbound SWIFT messages.\n* Third party reporting tool\n\nBack Office - Expertise\n\nOur Experience"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page25_img6.jpeg",
+      "page_number": 25,
+      "caption": "Image 6 from page 25",
+      "ocr_text": "Business Users\n\n‘Adherence to SLA, Measuring & Reporting of Metrics d\n\n24 X 7 Global Support\n\nIncident Closure\n\n‘ASM and ASP Knowledge Management Portal d\n\nLevel 1\n\nHelpdesk\nIncident Recording\nMonitoring Activities\nInvestigation\n& Diagnosis\n\nLevel 2 Level 3\n\nTech Services\nProduction Bug Fix\nBreak Fix\n\nOperation Support\n\nDevelopment\nEnhancement Development\nEnhancement Release Mgmt\nConfiguation Management\n\nProduction Support Investigation\nInvestigation B Diagnosis\n& Diagnosis\n\nInfrastructure Support,\nH/W Support\nDBA Support\nSystem Admin\n\nNetwork Support"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page26_img1.jpeg",
+      "page_number": 26,
+      "caption": "Image 1 from page 26",
+      "ocr_text": "Eagle Pace\nImplementation &\nClient Reporting\n\n‘Year 2004 ‘Year 2006 Year 2007\nOnsite 4* Onsite 4* Onsite 1° |\n\nOffshore Offshore” Offshore =”\n\nKick off\n\n‘Onsite 2* onsite +N ‘Onsite 2*\nOffshore Offshore Offshore 77\n\nOnsite 3*\nOffshore 5°\n\nKick off\n\n‘Year 2005 ‘Year 2006\n\nNote: * indicates the number ofresources.\n‘Years mentioned above are the project commencement year and all engagements are currently ongoing.\n\ndyysuoneyey\n\npipers"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page26_img7.jpeg",
+      "page_number": 26,
+      "caption": "Image 7 from page 26",
+      "ocr_text": "‘Support Coverage for Weekday (Monday to Friday (CT)\n3:00] 4:00 [5:00 [6:00 [7:00 [8:00 ][9:00] 10:00] 11:00 [12:00] 1:00] 2:00 [3:00 [4:00 [5:00 [6:00] 7:00 [8-00]9:00\n\ncst,\nShift\n\n(offshore)\n\n[Chicago\n~ Analyst\n= PM/Onsite Coordinator\n\n10:00] 11:00] 12:00] 1-00] 2:00]\n\nShift = India (offshore)\n\nTimel\n\n8\n5 [ux\n& [Analyst as EA | |e | P| | ||\n[Ind\nAnalyst 7 EE 27 [7 ||\n~PL qit+{1t4 tt Ib oIceca\nAM\n\nPM"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page29_img6.png",
+      "page_number": 29,
+      "caption": "Image 6 from page 29",
+      "ocr_text": ""
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page30_img6.png",
+      "page_number": 30,
+      "caption": "Image 6 from page 30",
+      "ocr_text": "Bloomberg back\noffice and per\nsecurity data\n\nSecurity datafrom J Vestek Index\nSMF file Security Data\n\nPre processing data files using\nPerl scripts\n\nPACE Uploader uses\nPre processed file\n\nEagle PACE\nDatabase\n\nBest of Breed\nEngine\n\nValidation\nEngine process"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page31_img6.png",
+      "page_number": 31,
+      "caption": "Image 6 from page 31",
+      "ocr_text": "eon)\n\nManual\n\n* Party\nA/c Vendor\n\nPer Security\nRequest\n\nNAV\n\nSecurity wise\n\nPotential Source\n\nEagle\n\nPACE Warehouse\n\nPricing Center\n\nCreate Security List\n\n+\n\nValidations\n\n1\n\nBest Price"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page35_img1.png",
+      "page_number": 35,
+      "caption": "Image 1 from page 35",
+      "ocr_text": ""
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page35_img2.png",
+      "page_number": 35,
+      "caption": "Image 2 from page 35",
+      "ocr_text": ""
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page35_img3.png",
+      "page_number": 35,
+      "caption": "Image 3 from page 35",
+      "ocr_text": ""
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page35_img4.png",
+      "page_number": 35,
+      "caption": "Image 4 from page 35",
+      "ocr_text": ""
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page36_img1.png",
+      "page_number": 36,
+      "caption": "Image 1 from page 36",
+      "ocr_text": "000\naN\n\nHexaware’s Asset\nManagement\nPractice Overview\n\nCharles\nRiver IMS."
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page37_img1.png",
+      "page_number": 37,
+      "caption": "Image 1 from page 37",
+      "ocr_text": "Equities\n\n° 4 «Risk Migmt * Portfolio Accounting einem\n* Pricingani .\n\no e * P&LAllocation Reconciliation\n\nBw analytics * Product Definition * Settlement\n\n3 Position\n\n2S | «Staticdata + Trade Capture * Confirmation\n\nee Management\n\nSe | euimit «Trade amendments + Payments, Fx\n3 * Portfolio\n\na isteminT * Performance\n\nAnalytics attribution\n\nOTC Derivatives\n\nInvestment Reference Data Management }\n\nDerivatives,\n\nMoney Market\n\nELLE E [i fr\n\nStructured\n\nProducts\n\nCALYPSO } MUREX } PORTIA J EAGLE }\n\ncRD ] Bloomberg } Blackrock } CAMRA } Hybrids"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page38_img1.png",
+      "page_number": 38,
+      "caption": "Image 1 from page 38",
+      "ocr_text": "Competitive Edge\n\nCompetency in Charles River in understanding\nManager Workbench, Compliance Processor\nand different Trade Workflows\n\nDomain Expertise in various Asset Classes\n‘e Equities, Derivatives, Fl, FX\n\nLeveraging Best practices, Methodologies, Plug-in for Batch processing, Trade workflow,\nFrameworks. Continuous Monitoring and Reference Data, Reporting\nQuality Improvement\n\n( Charles River Team Composition\n\nVa\n\nProduct Experts\n\n, Tools/ ,\nDomain Testing\nExperts Technology Experts Implementation/ —\nExperts Customization ASM\n\nUpgrade"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page39_img1.png",
+      "page_number": 39,
+      "caption": "Image 1 from page 39",
+      "ocr_text": "Interfacing ( foe) ( Compute (\\lé tse\nEngine Grid 8\n7 - &\n| Pricing\nEngine yj | Engine —\n__ Workflow fp\nes Lt N|] Risk Management\nrT cI\n6\n. E|| 3 P&L Accounting\nMx Engine n|| 2\nF Collateral Management\nGL Interfacing a\n:\n. — ete\nal ’ 1 8 g 8 Settlement\nge 5 Q q expanate\nInterfacing = & A? Zz ie Reconciliation\nStatie Data s/s\n\nConsulting Implementation Testing Maintenance & Support"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page41_img1.png",
+      "page_number": 41,
+      "caption": "Image 1 from page 41",
+      "ocr_text": "Global banks Financial Institutions Brokerage Firms Hedge Funds Asset Management Co.\n\nz.\n\nDataServer_ _; Event Server\n\n>\n$\nos\n2\nSB\nOo ss\n8 2\nas\npe\no\noO\n\n. Java\nLive Feed int <—l JDBC@™  RoBMs\n\nFunctional Areas\n\nTRADING SK PROCESSING\n\nConfigurable Workflow\nException Management\nBee eS Position Management Settlements\nTrade Capture 9 P&L Analysis Messages\nLimit Management Corporate Actions\nEositon|Menesement Hedge Recommendation Accounting\nCollateral Management\nReporting"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page43_img1.png",
+      "page_number": 43,
+      "caption": "Image 1 from page 43",
+      "ocr_text": "* DevelopmentPartnerfor PORTIA + Involvedin the Functional Requirements phase and\n\n+ Invovedin development of new modulesfortne interactedwith PORTIA clientsto understandthe\nPORTIA v9.0 release clientrequirements\n\n+ DevelopmentofnewreportsforPORTIA clients + Interacted with the Technicalteamto understand the\n\n* Interface developmertusing DotNet currentarchitecture and fit the newrequirements\n* Involved in development of new interfaceswith data\nvendors"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page44_img1.png",
+      "page_number": 44,
+      "caption": "Image 1 from page 44",
+      "ocr_text": "Implementation\n\n+ Provided version upgrade testing for Data tails: * Implementation Partnerfor PORTIA\n+ Handled Version Upgrade testing for AIM * Prepared Client-specific Reports accordingtothe\n* Createdtest strategy and scenatiosfor Hedge clientsrequirements\n\nmodule * Migration of data from external source into PORTIA\n+ Execution oftest scenariosand cases forHedge and | | through AIM\n\nCollateral modulesfor PORTIA V 9.0 release * Batch Task and Scheduling"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page44_img2.jpeg",
+      "page_number": 44,
+      "caption": "Image 2 from page 44",
+      "ocr_text": "Valuation Reports\nHoldings Reports\nReconciliation Reports,\n\n‘Breakdown Analysis Reports\n\n‘© Report Design Exporter + eReports\n\nDotNET-based application\n+ Batch Task Creation\nExtracts Portia Report Weer Definition\n\nRestores extracted defition in + Scheduling Reports,\n‘another database"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page45_img1.png",
+      "page_number": 45,
+      "caption": "Image 1 from page 45",
+      "ocr_text": "Static Data Market Data Derived Data Reference Data Trade Data\nSea XN \\\n\nTrade Entry\n\nMiddle Office (Market\nRisk, Credit Risk\nAnalysis)\n\nBack Office (Clearing, Post - Trade\nSettlement, Custody, Analytics (Sales,\nTrade, Risk, etc.)\n\nPre-Trade\nAnalytics\n(Sales and Trading)\n\nFront Office (Sales\nand Trading)\n\nFixed Money\n\nFX Cash Commodities Derivatives MBS / ABS\n\nsaiyiqedesy aiemexay"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page46_img1.jpeg",
+      "page_number": 46,
+      "caption": "Image 1 from page 46",
+      "ocr_text": "Bloomberg, Thomson\n\nReuters,\n\n, WM, S&P, Moody, Fitch,\nScotia, Muller, IDC, IDSI\n\nReporting, Reference Data\nStore, Data Hub, Historic\n\nData Store, Analytical\n-_ Marts\n\nStatic Data Capture,\nExternal linkage, data\nstructure, data dictionary\ntables and views\n\nData\nManagement\n\nExpertise\n\nDatabase System,\nReporting, Pricing,\nAnalytics, Data\nConsolidation/ Validation\n\nTrade Capture, STP,FIX\nData Consolidation/\nValidation\n\n| \" | | Research | | Productimplementation || DataAnalytics | | Reporting | | Testing\nReconciliation — CR acct iach ttc eh a SSL ae\n\n| Support & Maintenance } } Datawarehouse } Interface"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page47_img1.png",
+      "page_number": 47,
+      "caption": "Image 1 from page 47",
+      "ocr_text": "Reference\nData\nStatic Data\nPerformance\nData\n\nServices\n\nArchitecture\n\nTechnology\n\nData Integration\nHub and\nWarehousing\nData Mining\nData Marts\nReporting\n\nInformatica\nData stage\nBusiness object\nCrystal Report\nHyperion\n\nWeb Focus\n\nData Validation\nData Cleansing/\nScrubbing\nReconciliation\nResearch\n\nProprietary Tools / Framework\n\nSecurity Master\n\nCorporate\nActions\nVariable Rates"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page49_img1.jpeg",
+      "page_number": 49,
+      "caption": "Image 1 from page 49",
+      "ocr_text": ""
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page53_img1.png",
+      "page_number": 53,
+      "caption": "Image 1 from page 53",
+      "ocr_text": "CESS ceva\n\n(Data Governance)\n\nBusiness BMS\")\n\nMetaData Elements\nso\noe\n\nyer\n\nWEALTH DIRECTOR\n\nRoyen Lifetime PMS)\n\n(Billing Management)\n\nAccounting\nSystems\nNei,\n\nVERZOENEN\n\n(Transaction ES (Appin support\nReconciliation)\n\nment Frame\\"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page59_img1.jpeg",
+      "page_number": 59,
+      "caption": "Image 1 from page 59",
+      "ocr_text": "Business\n\nDestination"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page62_img1.jpeg",
+      "page_number": 62,
+      "caption": "Image 1 from page 62",
+      "ocr_text": "Maintain\n\n‘pecounts ¢ —— Beeount Portfolio Accounting Systems\nPareles\n—;\nMonth End Daily Deltas Irwoioes _.\n‘Aut creat update SePELUE patna bi\nCent resign\nMohan Cent Data Brae tse\nAsount —\net scar\nBalances AR\nMainsn cfacufer ——ecrviw Meta Postings Revers\nRepestory\nwis\nUpiaie Mis ala\nStas\nReview &\nNoaiy Bit\n\n4\n\nBiling Database\n\nPayment\n\nReceipts | create bit cetais\n\nBilling Engine\n> Biting Master"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page63_img1.png",
+      "page_number": 63,
+      "caption": "Image 1 from page 63",
+      "ocr_text": "User Access\n\nMenu Data\n. | Access\ncontrol\nls Billing Rule\nPrice feeds/ Accounts\nCop actions | Market Data Invoices Receivable\nSystems 4 System\nAccounts / — “\nMasters tT Accounts\n—— [Transactiong\ny ~ _ ~ Fee\n‘Account Portfolio Calculation =»\nOrigination = Accounting =\n= . oo ns\n. Revenue\nf ‘ Data\nAccounts / Trading = Mls System\nMarket Reports\nValues ‘System a"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page65_img1.jpeg",
+      "page_number": 65,
+      "caption": "Image 1 from page 65",
+      "ocr_text": "Action\nClasses\n\niE\nWw\n\nBusiness Persistenence Tier\nData Tier\n\n—\n\n4\n\n‘Authentication /\n‘Authorisation Realm"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page66_img1.jpeg",
+      "page_number": 66,
+      "caption": "Image 1 from page 66",
+      "ocr_text": "Asset Management\nInvestment Nanage-\nment\n\nInsurance Coverage\nSingle / Muttipte [J Educational Planning\nGoal Plan Retirement Planning\nNeed Analysis Tax Planning\n\nGap Analysis Client Reporting\nA Asset Allocation Alerts / Task\n\nQuestionnaire Portfolio Recom-\nRisk Tolerance mendation\nBench Marketing\nAge & Time\n\nPersonal Details Control Cash Flows\n\nEmployment Investment Goals\n\nAddresses Educational Goals\n\nContact Retirement Goals\n\nAsset / Liability Estate Goals\nIncome / Expertis Control Investor\n\nFinancial\nPlan\n\nPortfolio Details —\nCoverage Details aes\n—\n——\n\nrm\nES\n\nFinancial\n\nInvestment Tex\nAdvisor ‘Advisor\nInsurance Estate\nAdvisor Advisor\nEducational Retirement.\n\nAvior ‘Keiser"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page68_img1.jpeg",
+      "page_number": 68,
+      "caption": "Image 1 from page 68",
+      "ocr_text": "Emuailsevice ) Weelessseniee) { rlesevce"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page74_img1.jpeg",
+      "page_number": 74,
+      "caption": "Image 1 from page 74",
+      "ocr_text": "Email"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page74_img2.jpeg",
+      "page_number": 74,
+      "caption": "Image 2 from page 74",
+      "ocr_text": "Business Components"
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page75_img1.jpeg",
+      "page_number": 75,
+      "caption": "Image 1 from page 75",
+      "ocr_text": ""
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page76_img1.jpeg",
+      "page_number": 76,
+      "caption": "Image 1 from page 76",
+      "ocr_text": ""
+    },
+    {
+      "path": "tmp/images/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_page76_img2.png",
+      "page_number": 76,
+      "caption": "Image 2 from page 76",
+      "ocr_text": "BMS"
+    }
+  ],
+  "tables": [
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table1_page2.png",
+      "page_number": 2,
+      "caption": "Table 1 from page 2",
+      "data": "INSTITUTIONAL CLIENT GROUP (ICG) ........................................................................................................... 3 CASE STUDY 1: ONSITE-OFFSHORE ENGAGEMENT WITH LEADING GLOBAL CUSTODIAN .............................................................. 23 CASE STUDY 2: ENGAGEMENT WITH AN OLDEST & LARGEST PARTNERSHIP BANK ................................................................... 26 CASE STUDY 3: EAGLE SUITE IMPLEMENTATION – ARM / SRM / PRICING / PACE ................................................................ 28 CLIENT REFERENCE .................................................................................................................................... 33 RESOURCE COUNT BASED ON DOMAIN SKILLS .......................................................................................... 33 SAMPLE RESUMES ..................................................................................................................................... 34 THIRD PARTY PRODUCT CAPABILITIES ....................................................................................................... 35 PROPRIETARY PRODUCTS .......................................................................................................................... 53",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table2_page5.png",
+      "page_number": 5,
+      "caption": "Table 2 from page 5",
+      "data": "Domain Areas Process Reconciliation Tools • Trade Capture • DTC • TLM • Trade Validation between • Crest • Verzoenen Investment Manager Vs Broker • Euroclear • Trade Posting • SWIFT • Trade Confirmations • FED • Failed Trade Analysis • Partially Settled Trades • Update Trade Status • Failed Trade exception processing • Claim Processing",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table3_page9.png",
+      "page_number": 9,
+      "caption": "Table 3 from page 9",
+      "data": "Client Project Scope Value Additions / Benefits Account Reference Management/ Security Reference Management/ Pricing Centre Large Advisory & Hexaware Implemented and Investment Management provided support for Reference Firm Manager viz. Account Reference & Management/Security Reference Largest German Investment Bank Management/Pricing Centre Leading Asset Management Hexaware provides production Company in North America support and maintenance for Reference Manager modules of Eagle Front Office System Largest Financial Institution Hexaware Team supported the Client • Implementation of Team in Murex Implementation as Murex as Front-Office Front-Office System. The task System Includes, Deals migration and Position Transfers from Kondor+ to Murex, Static Data and Market Data Setup Deals migration from Kondor+ • PnL reconciliation for Product Control Unit and configuration, Functional Testing and VaR MRM and Reconciliation of deals between department Kondor+ and Murex, PnL Attribution • Generation of PnL & Analysis as well as VaR during VaR Reports in single migration and Reporting platform Under Derivatives (Futures, Swaps, Options) Leading Investment Bank in Germany The client had 5 different applications for managing their current business requirements and • Reusable test data is collected which can be used across all the with the implementation of Listed environments derivatives project, the number is • Used ‘Jira’ tool to reduced to 1 application. Hexaware manage MIS / Defect implemented the testing of Listed & Issue tracking Derivatives moving from ‘Waterfall • Used ‘Alfresco and Development Mythology*’ to ‘Agile Mythology*’. To ensure that store and maintain information related to Wiki’ tool to manage Documentation Repository / Content",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table4_page10.png",
+      "page_number": 10,
+      "caption": "Table 4 from page 10",
+      "data": "Under Spread Trading Financial Spread Betting A highly competitive market in Online Company Trading Platform 24 Hours support required for the trading Platform Non existence of QA process. The customer base for the organization consisted of retail customers served through a web client and mobile client. Hexaware provided its comprehensive Testing services to help the client attain growth. The scope of work included: • Establishing QA set-up comprising of QA team, methodologies, processes and testing tools in place for the organization’s spread betting system • Developing Functional Specifications and Test Pack comprising of test cases, lookups and checklist • Developing a Testing strategy • Conducting Test Management and FIX / ECN Connectivity Execution activities Europe's Largest Asset Hexaware to provide end-to-end FIX Manager / ECN Connectivity Automation Testing for their Order Management System for the following asset classes: Fixed Income/ Equity & FX Trade Management Leading Asset Management Company in North America Hexaware has provide ASM support to the In-House Applications • Involved in the full life cycle from • Improve market value and revenue by providing Testing services and strengthening the QA process • Ensure accurate documentation of all business requirements and current application functionalities • Capture and document functional requirements for the entire application in scope Hexaware Identified the Gaps in FIX Trading & ECN Connectivity workflows – which were unique and created the test suite for the same • Cost effective Onsite Offshore model • Certified Technical",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table5_page11.png",
+      "page_number": 11,
+      "caption": "Table 5 from page 11",
+      "data": "Implementation Order Management (Equities, Fixed Income, Derivatives, FX) Large Custodian Bank Hexaware provided the production support for Asia Pacific users of Charles River. It included analyzing application issues, user access issues and analysis of business issues reported by the business users. It also included connecting and disconnecting brokers using FIX connectivity before and after the trading hours. Large Custodian Bank Hexaware carried out the analysis of entire trade work flow of equities, fixed income and derivatives performed in Charles River. Hexaware also worked on the feeds imported and exported out of Charles River. Leading Money Manager of A typical implementation to define an Insurance Company the dataflow between Aladdin (A resources • Hexaware provided the support starting early morning to the traders and application users. This helped client resolve any issues before the start of the trading hours. • All the production issues were resolved in quick time adhering to client specified SLAs. • Access to outside brokers was restricted to trading hours. • Hexaware gained the end to end understanding of various features offered by Charles River while trading; that helped in faster resolution of business issues. • Various interfaces were built to move data in and out of Charles River after removing data redundancy and applying business rules and validations. • Defining an overall picture about the",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table6_page12.png",
+      "page_number": 12,
+      "caption": "Table 6 from page 12",
+      "data": "Investment of Blackrock suite), Accounting Management Firm systems and Data warehouse to help Largest German Investment Bank the performance management group to identify how the assets are performing when compared to it’s benchmarks Key Activities were: • The extract the output file from Aladdin in XML format and use Microsoft SSIS ETL to process and transform the file to SQL data and staged. • Convert SQL Data to flat files (which will be the source for Eagle PACE Uploaders). • Data to be Cleansed, Standardized and Stored in the warehouse based on the Business user’s requirements A Large Institutional and Client has upgraded both the Sub-Advisory applications – Proprietary PMS & Charles River IMS and wanted to ensure that both the applications have been integrated seamlessly and also the functionality of the applications is in line with Business Requirements Leading Canadian-based Financial Services Group Hexaware was instrumental in handling Bloomberg inbound feeds which involves Consolidated Message Feeds, Positions upload, Counterparties, Cash, Price, Corporate Actions and Custom Sectors uploads Along with developing interfaces for inbound files, Hexaware has also worked with Bloomberg outbound feeds with respect to Bloomberg feed Aladdin, Accounting System and Eagle Data warehouse • Macro level study of CRD implementation & testing services for Buy Side Hexaware has executed end to end testing of Charles River IMS (OMS) which involves great interaction its in-house PMS application and other SWAP WRAP applications of brokers Hexaware’s team coordinated the upgrade of Bloomberg Gateway application, which is a middleware application that takes Bloomberg feeds and populates downstream application with Bloomberg data. Hexaware has provided assistance with Gateway",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table7_page13.png",
+      "page_number": 13,
+      "caption": "Table 7 from page 13",
+      "data": "core application w.r.t. the following procedure and has done activities: Granting User Permissions, Setting up accounts, Setting up Brokers, analysis for Maximis security feed additions as well as Trade Feed Compliance and Backend Processing. upgrade. Hexaware now also understand the ticketing process and could handle Hexaware has also the process of entering a ticket and assisted in installing, other scenarios of cancels and testing and training corrections i.e., trade date and post trade date users on Gateway 3.0 Market Data Integration and Management Global Financial Data Client providing investment data Hexaware Improved Provider such as: pricing, reference data, efficiency by utilizing the portfolio valuations and trade differences in time processing was looking to enhance zones and also their operational efficiency with a leveraged on cost long term objective to be cost effective to their end customers. The process scope includes, Scrubbing of arbitrage, Hexaware’s global delivery model and resultant savings by data points from 424B5 reports filed off shoring on SEC, Viz. Home Equity deals ,Alt A deals ,CMBS deals, CDO State Oil Fund Development of Interface with • Automation of critical Bloomberg, Custodian etc market data such as price, Libor, FX rate, credit rating etc. Back up of daily market data to reconcile with custodian database and confirm trade. Interface with Bloomberg for automation of Securities Pricing and FX rates Interfacing with Bloomberg for LIBOR rates and Credit Ratings",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table8_page14.png",
+      "page_number": 14,
+      "caption": "Table 8 from page 14",
+      "data": "Team in Murex Implementation for VaR by replacing KVaR+. The Task includes Mapping between Kondor+ and Murex, Static Data and Market Data Setup and configuration, Functional Testing and Reconciliation of deals between Kondor+ and Murex. Trend Analysis during parallel run for VaR and Reporting Large Custodian Bank Hexaware Team Supported the Client Team in Risk Data Warehouse (with Basel II implementation) Hexaware developed 314 ETL components for Release 1 and development is in progress for 165 Release Hexaware performed development and unit Testing. Also assisted client in Installation /Troubleshooting/ Maintenance of DataStage Warehouse in multiple environment i.e. DEV, SIT, UAT and PROD Data Warehousing Leading Financial Development of Uploaders, Institution Exporters, Web Panels in Eagle PACE. Data received from Multiple Sources like CAMRA, D&D, Strategy, BlackRock, Barclays Point etc. Scope includes Functional Spec, Analysis, Development, SIT and Data Validation. Large Custodian Bank Hexaware provided support in development of Financial Data Warehouse and ETL Enhancements Hexaware implemented nFORM Multidimensional Security. Also consolidated number for VaR • Report delivery before the trading hours • VaR Analysis • Single view reporting of VaR and VaR Analysis • Customized adhoc reporting module which allows end users to generate reports. • Client will rely upon single source for Data instead of receiving Multiple Sources. This data is used by the Client by Portfolio Management Team and Risk Management Group for Report Generation • Also Proactively helped the nFORM Data team in data correction. Hexaware helped client Reduced",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table9_page15.png",
+      "page_number": 15,
+      "caption": "Table 9 from page 15",
+      "data": "Large Advisory & Implementation of Eagle Pace (Data Investment Warehouse) Management Firm Leading Asset Management Company in North America Eagle Systems, Largest German Investment Bank Leading Financial Institution Accounting Eagle Systems, Hexaware Implemented Portfolio Accounting solution - Eagle Star for Largest Custodian Bank the clients mentioned Largest Partnership Hexaware has worked in liaison with Custodial Bank the product company - Eagle Systems on Eagle STAR Largest Mutual Fund Company Leading Asset Management Data Migration of Reference, Company in North America Security, Account, Position, Lots, Trades and Cash Activity from multiple portfolio accounting /management systems such as PACE (US Securities), PMS (International securities) and CAMRA (Insurance accounting) Portfolio Accounting higher % of Multi skilled resources within the team. • Implementation of Eagle Pace 8.0 • Multiple upgrades of PACE • Product development and support of Portfolio Management products – Eagle PACE • Data upload from In- house apps & External sources to Eagle Pace Product development and support of Portfolio Management products – Eagle PACE and Eagle STAR Eagle STAR upgrade Hexaware migrated investment data from multiple applications",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table10_page16.png",
+      "page_number": 16,
+      "caption": "Table 10 from page 16",
+      "data": "Application provides information for various securities and Transactions that take place daily. Using this information it maintains valuation and Account information, which is used by various downstream applications for Reporting, analysis and future investments. Large Custodian Bank Hexaware handled the maintenance work for Fundmaster which is the multi-currency information system the client utilizes to maintain the investment and banking activity associated with its global clients’ portfolios. Fundmaster is middle office application and is the heart of business process. Large Custodian Bank Hexaware was responsible for Production support, maintenance of shouts and incorporated shouts accordingly. • Mentoring of resources undertaken to ensure that communication is always clear and precise. • Client defined SLAs for System Availability, On Time Delivery, First Time Right, Response Time and Resolution Time were met throughout the project. • Received appreciation from client for the excellent work done by the Dataload Global team. • Client defined SLAs for System Availability, On Time Delivery, First Time Right, Response Time and Resolution Time were met throughout the project. • Successfully able to provide support on Boxing Day. Successfully implemented a generic solution for migration of FundMaster report to XACT • UAT environment set- up and cycle running,",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table11_page17.png",
+      "page_number": 17,
+      "caption": "Table 11 from page 17",
+      "data": "the calculation of various fees to be charged to the clients Portfolio Management Leading Asset Management Hexaware has provide ASM support Company in North America to the In-House Applications • Involved in the full life cycle from Requirement gathering to Implementation • Involved in providing 24*7 Production support • Sun setting of Legacy applications Corporate Actions Reporting Largest Partnership Report Development (Reporting Tool Custodial Bank : Hyperion). No. of Reports Developed : 25, Sample Reports like Projected Payments, Past Due Report, Reversal Report World's Leading Financial Hexaware carried out the task of Management and Advisory validating Corporate Action processing on Eagle STAR and CRD Reconciliation Leading Asset Management Hexaware supported the Business & programs on major systems like FEP, FEM, FAC. • Received appreciation from client for providing value adds due to enormous reduction in batch run time. Entire team has been appreciated by Application managers during weekly conference calls for their dedication and responsibility in day- to-day work. • Cost effective Onsite Offshore model • 24*7 Production Support • Certified Technical and Functional resources • Improved Batch cycle and CPU optimization • Fixing existing Production Bugs • Independent validation of a large scale product implementation • Improved Productivity",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table12_page18.png",
+      "page_number": 18,
+      "caption": "Table 12 from page 18",
+      "data": "The Scope includes • Preparation of Test Cases and Test Scenarios • Preparation of User Guides and Job Guides • Performed Regression Testing and Performance Testing • Performed test scenarios listed in Functional Test Tracker by login as different users into TLM Web connect Investment Management Hexaware supported Business Users Firm & Lead Advisor from Migrating Data the Legacy Trading System (DATS) into a more sophisticated system (MUREX). The migration would ensure a complete integration of front office, middle office and back office systems. Scope includes • Data validation – comparing DATS and Murex data for consistency, • Guiding client to identify critical fields that cause mismatches in the portfolios • Provide suggestions on mapping issues in Murex such as strike or fixed rate, notional amount, foreign notional amount, receive notional amount and pay notional amount. Large Custodian Bank Hexaware implemented their Proprietary Reconciliation tool. This tool helps to provide an automated solution for Corporate Transitions, Conversions, TBA and Valuation Reporting of Fund Accounting Team for the reconciliation of data for various events Management through Daily Sign off Process for Cash and Asset Aging • Replaced all prior recon macros with Verzoenen tool. • Results in a substantial time savings for the coordinators. • Improves data quality • Improves reconciliation turnaround time",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table13_page19.png",
+      "page_number": 19,
+      "caption": "Table 13 from page 19",
+      "data": "Hexaware Technologies Hexaware Technologies with our Domain Experience Developed proprietary Tool called \"Verzonen\" Auditing Large Custodian Bank Hexaware has provided production support and maintenance for Web Focus SLA which is an auditing application. Its one of the core & critical systems. This system authenticates the data available for its clients MIS and Reporting Largest Custodian Bank Hexaware provided support in Maintenance and support for Enterprise Information Management system (on Business Objects and Oracle).Hexaware provided Physical data model / data mart / OSA support also helped in carrying out maintenance of Business Object Reporting Universe Large Custodian Bank Hexaware carried out the Production Support and Maintenance of three reporting applications: CST - Corporate Statement / PSM - Personal Statement /Probate - reports for Probate court that generate performance report statements that will be provided to Personal and Corporate clients. These systems provides complete information regarding client trust accounts in the form of trust statements which contain detailed listings of both activity and assets in focus on client reporting need • Standardization of the reconciliation process across partner areas • Extended support for report migration - DEV/ UAT/ Production. Cost effective Onsite Offshore model. • Successfully provided to the most critical stream during the PSM Year end. • No availability missed. All the installs were with 0 defect • Hexaware initiated the process to discontinue INSTALL 1 architecture from CST/PSM progressively • Relocation of Divert",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table14_page20.png",
+      "page_number": 20,
+      "caption": "Table 14 from page 20",
+      "data": "Leading Financial Group Hexaware delivered several Client reports on Eagle PACE Leading Asset Management Hexaware has provide ASM support Company in North America to the In-House Applications v Involved in the full life cycle from Requirement gathering to Implementation Involved in providing 24*7 Production support v Migration of Legacy applications to Newer Technologies Large Custodian Bank Hexaware carried out the Maintenance work for Performance optimization for Legacy Trust and Dataload applications Trust System Large Custodian Bank Hexaware has provided support and maintenance for Legacy Trust System which is used for - Setup Customer and Account profiles Process “Operator Initiated make it more effective. • Appreciation mail received from client on the work done on installing first module in the process of discontinuation of Install 1 and on resolving critical request for CST stream. • Hexaware helped in demand based ramp up of MIS reporting team • Cost effective Onsite Offshore model • 24*7 Production Support • Certified Technical and Functional resources • Improved Batch cycle and CPU optimization • Fixing existing Production Bugs • PL1 upgrade from Version 2.3 to 3.4 underway at offshore. • Prepared “PL1 Upgrade Handbook”",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table15_page21.png",
+      "page_number": 21,
+      "caption": "Table 15 from page 21",
+      "data": "the ability to process each Trust/Bank Transaction “Trust Information and Accounting System” that maintains assets and holdings The “Final Repository System” that posts all trust/bank transaction. “Automated Cash Management” that maintains client invested cash balances, loans and overdrafts “Scheduled Income Receipt”, that captures positions of each paying security and its holder on a record date. This system makes advices and pays advices PROXY Voting System Pre-Loaded and Free Receipts and Delivery, that is used to preprocess securities for transfers Limited Partnership System – A system that manages assets and securities for Limited Partnership firms Billing Management Hexaware Technologies Hexaware Technologies with our Domain Experience Developed proprietary Tool called Billing Management System. Compliance Largest Custodian Bank Provide Application Maintenance Services for Compliance in Charles River. Also, assist to implement Compliance Module in new business units Hedge Funds Leading Asset Management Company in North America Hexaware has provide ASM support to the In-House Applications Involved in the full life cycle from Requirement gathering to Implementation Involved in providing 24*7 Production support Interact with Business Users to draft new Compliance Rules or update existing ones • Cost effective Onsite Offshore model • 24*7 Production Support • Certified Technical and Functional resources",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table16_page22.png",
+      "page_number": 22,
+      "caption": "Table 16 from page 22",
+      "data": "Development) Module in Portia. As part of this assignment, Exclusive hedge feature were introduced in Portia as separate Module Wealth Management Hexaware Technologies Hexaware Technologies with our Domain Experience Developed proprietary Tool called WealthDirector. Large Custodian Bank Hexaware Technologies worked on the development work for Wealth Passport (WP) which is a part of the Passport suite of web-based applications for Personal Financial Services. It is designed as a financial management portal for managing and calculating the net worth of wealthy individuals and families. It caters to the financial management needs of wealthy individuals and their families. Overall a tool that will facilitate the management of our client’s wealth, by our client’s Transfer Agency Reporting Large Advisory & Report Analysis and Bug Fixing for Investment Management Firm the Data received from MultiFonds (Reporting Tool : Hyperion) No.of Reports Developed : 12 Cash Management Largest Custodian Bank Hexaware provided the UAT test environment and Production Support for Polaris Intellect which is a liquidity management application and uses data of various application interfaces like GCM and FM systems, processes input, and passes information to systems like GCM, FM, Spec and Technical Spec Delivered Documents with Highest Quality Reuse test cases and test artifacts • PIN Production migration from version- 1.4.02.4 to version-1.4.06.7 to fix issues. • PIN Production Support for Phase I was carried out",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table17_page23.png",
+      "page_number": 23,
+      "caption": "Table 17 from page 23",
+      "data": "• Hexaware received highest available rating (5) for overall working experience, product/service quality and delivery commitment. Commercial and Retail Loans EDM Implementation for Hexaware carried out development • Implemented the pilot Large Custodian Bank work for BSS-Loans (after completion solutions for 2 of its analysis phase) and all other Business EDM projects during 2009. This also included testing activities. Hexaware also worked on Units in an aggressive time of 3 months with development time of implementation of FileNet based just 2 months. content management system. It also • Hexaware consist of migrating of some application from legacy application recommended many technical designs to into FileNet based solution. enable Northern meet Following application are already being migrated from SIT to UAT and are scheduled to be migrated to their deadline. Standardized project plans and business PROD by DEC end:- requirements • ACH Reclamations gathering process. • Derivative Operations Following are two other application • Appreciation received from Client for for which high level discussion are under process: • Commercial Loan • Retail Loan delivering the Account Ownership tool through Lotus Notes to spec and to deadline in spite of late changes requested by them.",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table18_page32.png",
+      "page_number": 32,
+      "caption": "Table 18 from page 32",
+      "data": "Duration Start Date Person Months Current Status Engagement with May, 2005 7500 Person Months Active Client and Leading Global multiple projects are in Custodian progress. Oldest & Largest May, 2004 335 Person Months Active Client and Partnership Bank multiple projects are in progress. A Large Investment firm October, 2006 300 Person Months Active Client and located in the US multiple projects are in progress.",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table19_page33.png",
+      "page_number": 33,
+      "caption": "Table 19 from page 33",
+      "data": "# Client Contact Designation Email 1 Alliance O'Suilleabhain, VP – Operations cian.osuilleabhain@alliancebernstein.com Bernstein Cian J MIS Investments 2 Northern Trust Jay Desai VP - Global Sourcing jsd4@ntrs.com 3 ING Investment Suresh Chief Risk Officer – Suresh.Krishnamoorthy@inginvestmen Management Krishnamoorthy Fixed Income t.com",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table20_page33.png",
+      "page_number": 33,
+      "caption": "Table 20 from page 33",
+      "data": "# Role Avg. Years of Experience Resource Count 1 Manager 10 50 2 Team Lead 7 85 3 Business Analyst 5 62 4 Programmers / Test Analyst 4 248",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table21_page34.png",
+      "page_number": 34,
+      "caption": "Table 21 from page 34",
+      "data": "Certification Details Resource Count Avg. Years of Domain Experience 1 NSE (National Stock Exchange of India) Certification on various financial modules 85 4 2 Hexaware internal Asset Management Certification 63 4",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table22_page34.png",
+      "page_number": 34,
+      "caption": "Table 22 from page 34",
+      "data": "# Role File Name 1 Business Analyst Hexaware_Resume_Business Analyst_1.docx 2 Business Analyst Hexaware_Resume_Business Analyst_2.docx 3 Business Analyst Hexaware_Resume_Business Analyst_3.docx",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table23_page40.png",
+      "page_number": 40,
+      "caption": "Table 23 from page 40",
+      "data": "PT rechnical | Functional Introductory Training Introduction Technical & Functional Over view Reference Data Asset Class FO IRD Front Office CRD Front Office FX Front Office Commodities Front Office Functional Asset Class BO IRD Back Office CRD Back Office FX Back Office SNS OS SN IS Introduction to Calypso API Quotes, Curves and Surfaces API Pricing API Technical Product API Collateral management Others Cash Management",
+      "extraction_method": "unstructured"
+    },
+    {
+      "path": "tmp/tables/Annexure-1-Business Domain Validation-ICGv1.6_ formatted_table24_page50.png",
+      "page_number": 50,
+      "caption": "Table 24 from page 50",
+      "data": "Operational Wealth Management Services Domain Expertise Experience Client Relationship Management Financial Planning Asset Allocation Models Account Aggregation Portfolio Management Portfolio Performance Measurement & Reporting Risk & Attribution Analytics Client Statements",
+      "extraction_method": "unstructured"
+    }
+  ]
+}
