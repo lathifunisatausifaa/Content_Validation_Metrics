@@ -1,0 +1,229 @@
+import type { Express, Request } from "express";
+import { createServer, type Server } from "http";
+import multer from "multer";
+import { z } from "zod";
+import { storage } from "./storage";
+import { spawn } from "child_process";
+import path from "path";
+import fs from "fs";
+import { nanoid } from "nanoid";
+
+const upload = multer({
+  storage: multer.diskStorage({
+    destination: (req: Request, file: Express.Multer.File, cb: (error: Error | null, destination: string) => void) => {
+      const uploadDir = path.join(process.cwd(), 'uploads');
+      if (!fs.existsSync(uploadDir)) {
+        fs.mkdirSync(uploadDir, { recursive: true });
+      }
+      cb(null, uploadDir);
+    },
+    filename: (req: Request, file: Express.Multer.File, cb: (error: Error | null, filename: string) => void) => {
+      const uniqueName = `${nanoid()}-${file.originalname}`;
+      cb(null, uniqueName);
+    }
+  }),
+  limits: {
+    fileSize: 50 * 1024 * 1024, // 50MB limit
+  },
+});
+
+export async function registerRoutes(app: Express): Promise<Server> {
+  
+  // Upload files and start validation
+  app.post('/api/validate', upload.fields([
+    { name: 'sourceFile', maxCount: 1 },
+    { name: 'extractFile', maxCount: 1 }
+  ]), async (req: Request & { files?: { [fieldname: string]: Express.Multer.File[] } }, res) => {
+    try {
+      const files = req.files;
+      
+      if (!files || !files.sourceFile || !files.extractFile) {
+        return res.status(400).json({ error: 'Both source file and extract file are required' });
+      }
+
+      const sourceFile = files.sourceFile[0];
+      const extractFile = files.extractFile[0];
+
+      // Validate file types
+      const allowedSourceTypes = ['application/pdf', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'];
+      const allowedExtractTypes = ['application/json'];
+
+      if (!allowedSourceTypes.includes(sourceFile.mimetype)) {
+        return res.status(400).json({ error: 'Source file must be PDF or DOCX' });
+      }
+
+      if (!allowedExtractTypes.includes(extractFile.mimetype)) {
+        return res.status(400).json({ error: 'Extract file must be JSON' });
+      }
+
+      const validationId = nanoid();
+      
+      // Store initial validation record
+      const validationResult = await storage.createValidation({
+        id: validationId,
+        sourceFile: {
+          name: sourceFile.originalname,
+          size: sourceFile.size,
+          type: sourceFile.mimetype,
+          path: sourceFile.path,
+        },
+        extractFile: {
+          name: extractFile.originalname,
+          size: extractFile.size,
+          path: extractFile.path,
+        },
+        status: 'pending',
+      });
+
+      // Start background processing
+      processValidation(validationId, sourceFile.path, extractFile.path);
+
+      res.json({ 
+        id: validationId,
+        message: 'Validation started',
+        status: 'pending' 
+      });
+
+    } catch (error) {
+      console.error('Validation error:', error);
+      res.status(500).json({ error: 'Internal server error' });
+    }
+  });
+
+  // Get validation status
+  app.get('/api/validate/:id/status', async (req, res) => {
+    try {
+      const { id } = req.params;
+      const status = await storage.getValidationStatus(id);
+      
+      if (!status) {
+        return res.status(404).json({ error: 'Validation not found' });
+      }
+
+      res.json(status);
+    } catch (error) {
+      console.error('Status error:', error);
+      res.status(500).json({ error: 'Internal server error' });
+    }
+  });
+
+  // Get validation result
+  app.get('/api/validate/:id', async (req, res) => {
+    try {
+      const { id } = req.params;
+      const result = await storage.getValidationResult(id);
+      
+      if (!result) {
+        return res.status(404).json({ error: 'Validation not found' });
+      }
+
+      res.json(result);
+    } catch (error) {
+      console.error('Result error:', error);
+      res.status(500).json({ error: 'Internal server error' });
+    }
+  });
+
+  // Download validation report
+  app.get('/api/validate/:id/report', async (req, res) => {
+    try {
+      const { id } = req.params;
+      const result = await storage.getValidationResult(id);
+      
+      if (!result) {
+        return res.status(404).json({ error: 'Validation not found' });
+      }
+
+      res.setHeader('Content-Type', 'application/json');
+      res.setHeader('Content-Disposition', `attachment; filename="validation-report-${id}.json"`);
+      res.json(result);
+    } catch (error) {
+      console.error('Report error:', error);
+      res.status(500).json({ error: 'Internal server error' });
+    }
+  });
+
+  const httpServer = createServer(app);
+  return httpServer;
+}
+
+async function processValidation(validationId: string, sourceFilePath: string, extractFilePath: string) {
+  try {
+    // Update status to processing
+    await storage.updateValidationStatus(validationId, {
+      status: 'processing',
+      progress: 0,
+      currentStep: 'Starting OCR extraction',
+    });
+
+    // Run Python OCR validation script
+    const pythonScript = path.join(process.cwd(), 'server', 'services', 'ocr_validator.py');
+    
+    const pythonProcess = spawn('python3', [
+      pythonScript,
+      sourceFilePath,
+      extractFilePath,
+      validationId
+    ]);
+
+    let output = '';
+    let error = '';
+
+    pythonProcess.stdout.on('data', (data) => {
+      output += data.toString();
+      console.log(`Python output: ${data}`);
+    });
+
+    pythonProcess.stderr.on('data', (data) => {
+      error += data.toString();
+      console.error(`Python error: ${data}`);
+    });
+
+    pythonProcess.on('close', async (code) => {
+      if (code === 0) {
+        try {
+          // Parse the output as JSON result
+          const result = JSON.parse(output);
+          
+          // Update validation with results
+          await storage.updateValidationResult(validationId, {
+            ...result,
+            status: 'completed',
+          });
+
+          await storage.updateValidationStatus(validationId, {
+            status: 'completed',
+            progress: 100,
+            currentStep: 'Validation complete',
+          });
+
+        } catch (parseError) {
+          console.error('Failed to parse Python output:', parseError);
+          await storage.updateValidationStatus(validationId, {
+            status: 'failed',
+            progress: 0,
+            currentStep: 'Failed to parse results',
+            error: 'Failed to parse validation results',
+          });
+        }
+      } else {
+        console.error(`Python process exited with code ${code}`);
+        await storage.updateValidationStatus(validationId, {
+          status: 'failed',
+          progress: 0,
+          currentStep: 'Processing failed',
+          error: error || 'Unknown error occurred',
+        });
+      }
+    });
+
+  } catch (error) {
+    console.error('Processing error:', error);
+    await storage.updateValidationStatus(validationId, {
+      status: 'failed',
+      progress: 0,
+      currentStep: 'Processing failed',
+      error: error instanceof Error ? error.message : 'Unknown error',
+    });
+  }
+}
