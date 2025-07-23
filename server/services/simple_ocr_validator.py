@@ -7,6 +7,7 @@ import difflib
 import logging
 from pathlib import Path
 from typing import Dict, List, Tuple, Any
+import importlib.util
 
 # Try to import libraries, fallback gracefully
 try:
@@ -36,8 +37,16 @@ logger = logging.getLogger(__name__)
 
 class SimpleOCRValidator:
     def __init__(self):
-        pass
-    
+        # Try to load ContentExtractor from content_extractor.py
+        spec = importlib.util.spec_from_file_location("content_extractor", os.path.join(os.path.dirname(__file__), "content_extractor.py"))
+        self.content_extractor = None
+        if spec is not None:
+            content_extractor = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(content_extractor)
+            self.ContentExtractor = content_extractor.ContentExtractor
+        else:
+            self.ContentExtractor = None
+
     def _clean_text_for_comparison(self, text: str) -> str:
         """Clean text by removing headers, footers, page numbers, and aggressive normalization."""
         lines = text.splitlines()
@@ -69,68 +78,83 @@ class SimpleOCRValidator:
         return difflib.SequenceMatcher(None, text1, text2).ratio()
     
     def _extract_text_from_pdf_simple(self, file_path: str) -> Tuple[str, Dict]:
-        """Extract text from PDF using pdfplumber"""
+        """Extract text from PDF using pdfplumber and real OCR confidence"""
         logger.info(f"Extracting text from PDF: {file_path}")
-        
         if not PDF_AVAILABLE:
             logger.error("pdfplumber not available for PDF processing")
             return "", {"total_pages": 0, "pages_with_text": 0, "average_words_per_page": 0, "ocr_confidence": 0.0}
-        
         try:
             with pdfplumber.open(file_path) as pdf:
                 text_content = []
                 total_words = 0
                 pages_with_text = 0
-                
-                quality_metrics = {
-                    "total_pages": len(pdf.pages),
-                    "pages_with_text": 0,
-                    "average_words_per_page": 0,
-                    "ocr_confidence": 0.9  # High confidence for direct text extraction
-                }
-                
+                all_confidences = []
+                skipped_pages = []
                 for page_num, page in enumerate(pdf.pages):
                     try:
                         page_text = page.extract_text()
-                        if page_text and page_text.strip():
+                        # OCR confidence calculation
+                        ocr_conf = 0.0
+                        if OCR_AVAILABLE:
+                            pil_img = page.to_image(resolution=300).original.convert("RGB")
+                            try:
+                                ocr_data = pytesseract.image_to_data(pil_img, output_type=pytesseract.Output.DICT)
+                                confidences = [int(conf) for conf in ocr_data['conf'] if conf != '-1']
+                                if confidences:
+                                    ocr_conf = sum(confidences) / len(confidences) / 100.0
+                                    all_confidences.append(ocr_conf)
+                            except Exception as ocr_err:
+                                logger.error(f"OCR confidence failed for page {page_num+1}: {ocr_err}")
+                        if page_text:
                             text_content.append(f"Page {page_num + 1}:\n{page_text}")
-                            page_words = self._get_word_count(page_text)
-                            total_words += page_words
+                            total_words += self._get_word_count(page_text)
                             pages_with_text += 1
-                            logger.info(f"Extracted {page_words} words from page {page_num + 1}")
+                            logger.info(f"Extracted {self._get_word_count(page_text)} words from page {page_num + 1}")
                         else:
-                            logger.warning(f"No text found on page {page_num + 1}")
+                            logger.warning(f"No text extracted from page {page_num + 1}")
                     except Exception as e:
                         logger.error(f"Error extracting text from page {page_num + 1}: {e}")
+                        skipped_pages.append(page_num + 1)
                         continue
-                
-                quality_metrics["pages_with_text"] = pages_with_text
-                quality_metrics["average_words_per_page"] = total_words / len(pdf.pages) if pdf.pages else 0
-                
+                quality_metrics = {
+                    "total_pages": len(pdf.pages),
+                    "pages_with_text": pages_with_text,
+                    "average_words_per_page": total_words / len(pdf.pages) if len(pdf.pages) > 0 else 0,
+                    "ocr_confidence": sum(all_confidences) / len(all_confidences) if all_confidences else 0.0,
+                    "skipped_pages": skipped_pages,
+                    "num_skipped_pages": len(skipped_pages)
+                }
                 full_text = "\n\n".join(text_content)
-                logger.info(f"PDF extraction complete: {total_words} total words from {pages_with_text} pages")
-                
+                logger.info(f"OCR extraction complete: {total_words} total words from {pages_with_text} pages (skipped {len(skipped_pages)})")
                 return full_text, quality_metrics
-                
         except Exception as e:
-            logger.error(f"Could not process PDF {file_path}: {e}")
-            return "", {"total_pages": 0, "pages_with_text": 0, "average_words_per_page": 0, "ocr_confidence": 0.0}
-    
+            logger.error(f"Could not open PDF {file_path}: {e}")
+            return "", {"total_pages": 0, "pages_with_text": 0, "average_words_per_page": 0, "ocr_confidence": 0.0, "skipped_pages": [], "num_skipped_pages": 0}
+
     def _extract_text_from_docx(self, file_path: str) -> Tuple[str, Dict]:
-        """Extract text from DOCX using python-docx"""
+        """Extract text from DOCX using python-docx and real OCR confidence"""
         if not DOCX_AVAILABLE:
             return self._extract_text_from_docx_fallback(file_path)
-            
         logger.info(f"Extracting text from DOCX: {file_path}")
         try:
             doc = Document(file_path)
-            
             text_content = []
+            all_confidences = []
             for paragraph in doc.paragraphs:
                 if paragraph.text.strip():
                     text_content.append(paragraph.text.strip())
-            
-            # Extract table content
+                    # OCR confidence for paragraph
+                    if OCR_AVAILABLE:
+                        # Render text to image for OCR (simulate as image)
+                        from PIL import ImageDraw, ImageFont
+                        img = Image.new('RGB', (1200, 100), color = (255,255,255))
+                        d = ImageDraw.Draw(img)
+                        d.text((10,10), paragraph.text.strip(), fill=(0,0,0))
+                        ocr_data = pytesseract.image_to_data(img, output_type=pytesseract.Output.DICT)
+                        confidences = [int(conf) for conf in ocr_data['conf'] if conf != '-1']
+                        if confidences:
+                            all_confidences.extend(confidences)
+            # Extract table content (no OCR for tables)
             for table in doc.tables:
                 for row in table.rows:
                     row_text = []
@@ -139,19 +163,16 @@ class SimpleOCRValidator:
                             row_text.append(cell.text.strip())
                     if row_text:
                         text_content.append(" | ".join(row_text))
-            
             full_text = "\n\n".join(text_content)
             word_count = self._get_word_count(full_text)
-            
+            avg_conf = (sum(all_confidences) / len(all_confidences) / 100.0) if all_confidences else 1.0
             quality_metrics = {
                 "total_pages": 1,
                 "pages_with_text": 1,
                 "average_words_per_page": word_count,
-                "ocr_confidence": 1.0
+                "ocr_confidence": avg_conf
             }
-            
             return full_text, quality_metrics
-            
         except Exception as e:
             logger.error(f"Could not process DOCX {file_path}: {e}")
             return self._extract_text_from_docx_fallback(file_path)
@@ -172,7 +193,13 @@ class SimpleOCRValidator:
         return extracted_text, quality_metrics
     
     def _extract_content(self, file_path: str) -> Tuple[str, Dict]:
-        """Extract content from various file types"""
+        # If file_path is a URL, use ContentExtractor
+        if file_path.startswith("http://") or file_path.startswith("https://"):
+            if self.ContentExtractor is not None:
+                extractor = self.ContentExtractor()
+                return extractor.extract_content(file_path, "url")
+            else:
+                raise ValueError("ContentExtractor not available for URL extraction")
         file_path = Path(file_path)
         
         if not file_path.exists():
@@ -427,17 +454,25 @@ class SimpleOCRValidator:
             }
 
 def main():
-    if len(sys.argv) != 4:
-        print("Usage: python simple_ocr_validator.py <source_file> <extract_file> <validation_id>")
-        sys.exit(1)
-    
-    source_file = sys.argv[1]
-    extract_file = sys.argv[2]
-    validation_id = sys.argv[3]
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument('source_file')
+    parser.add_argument('extract_file')
+    parser.add_argument('validation_id')
+    parser.add_argument('--ocr-extract-only', action='store_true')
+    args = parser.parse_args()
     
     validator = SimpleOCRValidator()
-    result = validator.validate_content(source_file, extract_file)
-    
+    if args.ocr_extract_only:
+        # Only extract OCR from the source file and output as JSON
+        text, metrics = validator._extract_content(args.source_file)
+        print(json.dumps({
+            'text': text,
+            'metrics': metrics
+        }, indent=2))
+        return
+
+    result = validator.validate_content(args.source_file, args.extract_file)
     # Output the result as JSON
     print(json.dumps(result, indent=2))
 

@@ -14,6 +14,8 @@ export default function Home() {
   const [sourceFile, setSourceFile] = useState<File | null>(null);
   const [extractFile, setExtractFile] = useState<File | null>(null);
   const [validationId, setValidationId] = useState<string | null>(null);
+  const [url, setUrl] = useState("");
+  const [sourceType, setSourceType] = useState<"file"|"url">("file");
   const { toast } = useToast();
 
   const startValidation = useMutation({
@@ -56,16 +58,47 @@ export default function Home() {
   });
 
   const handleValidation = () => {
-    if (!sourceFile || !extractFile) {
-      toast({
-        title: "Missing Files",
-        description: "Please upload both source file and extract file before starting validation.",
-        variant: "destructive",
-      });
-      return;
+    if (sourceType === 'file') {
+      if (!sourceFile || !extractFile) {
+        toast({
+          title: "Missing Files",
+          description: "Please upload both source file and extract file before starting validation.",
+          variant: "destructive",
+        });
+        return;
+      }
+      startValidation.mutate({ sourceFile, extractFile });
+    } else {
+      if (!url.trim() || !extractFile) {
+        toast({
+          title: "Missing Data",
+          description: "Please enter a URL and upload the extract file before starting validation.",
+          variant: "destructive",
+        });
+        return;
+      }
+      // Build FormData for URL + extractFile
+      const formData = new FormData();
+      formData.append('url', url);
+      formData.append('sourceType', 'url');
+      formData.append('extractFile', extractFile);
+      apiRequest('POST', '/api/validate', formData)
+        .then(res => res.json())
+        .then(data => {
+          setValidationId(data.id);
+          toast({
+            title: "Validation Started",
+            description: "Your URL is being processed. This may take a few minutes.",
+          });
+        })
+        .catch(error => {
+          toast({
+            title: "Validation Failed",
+            description: error.message || "An error occurred while starting validation.",
+            variant: "destructive",
+          });
+        });
     }
-
-    startValidation.mutate({ sourceFile, extractFile });
   };
 
   const handleReset = () => {
@@ -103,29 +136,60 @@ export default function Home() {
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {/* Upload Section */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
-          <FileUpload
-            title="Source File Upload"
-            description="Drop your source file here"
-            acceptedTypes={['PDF', 'DOCX']}
-            file={sourceFile}
-            onFileChange={setSourceFile}
-            accept=".pdf,.docx"
-          />
-          <FileUpload
-            title="Extract File Upload"
-            description="Drop your extract file here"
-            acceptedTypes={['JSON']}
-            file={extractFile}
-            onFileChange={setExtractFile}
-            accept=".json"
-          />
+          <div className="space-y-4">
+            <div className="flex items-center space-x-4 mb-2">
+              <label className="flex items-center space-x-2">
+                <input type="radio" checked={sourceType === "file"} onChange={() => setSourceType("file")} />
+                <span>File</span>
+              </label>
+              <label className="flex items-center space-x-2">
+                <input type="radio" checked={sourceType === "url"} onChange={() => setSourceType("url")} />
+                <span>Web URL</span>
+              </label>
+            </div>
+            {sourceType === "file" ? (
+              <FileUpload
+                title="Source File Upload"
+                description="Drop your source file here"
+                acceptedTypes={['PDF', 'DOCX']}
+                file={sourceFile}
+                onFileChange={setSourceFile}
+                accept=".pdf,.docx"
+              />
+            ) : (
+              <div>
+                <label className="block text-sm font-medium text-slate-700 mb-1">Web URL</label>
+                <input
+                  type="text"
+                  placeholder="Paste web URL here"
+                  value={url}
+                  onChange={e => setUrl(e.target.value)}
+                  className="w-full px-3 py-2 border border-slate-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
+                />
+              </div>
+            )}
+          </div>
+          <div className="flex flex-col justify-end">
+            <FileUpload
+              title="Extract File Upload"
+              description="Drop your extract file here"
+              acceptedTypes={['JSON']}
+              file={extractFile}
+              onFileChange={setExtractFile}
+              accept=".json"
+            />
+          </div>
         </div>
 
         {/* Action Buttons */}
         <div className="flex justify-center space-x-4 mb-8">
           <Button
             onClick={handleValidation}
-            disabled={!sourceFile || !extractFile || startValidation.isPending}
+            disabled={
+              (sourceType === 'file' && (!sourceFile || !extractFile)) ||
+              (sourceType === 'url' && (!url.trim() || !extractFile)) ||
+              startValidation.isPending
+            }
             className="bg-primary text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-700 transition-colors flex items-center space-x-2"
           >
             <Play className="h-4 w-4" />

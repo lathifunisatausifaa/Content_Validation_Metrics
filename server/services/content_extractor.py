@@ -219,7 +219,8 @@ class ContentExtractor:
                 "source_type": "web_url",
                 "url": url,
                 "status_code": response.status_code,
-                "content_type": response.headers.get('content-type', 'unknown')
+                "content_type": response.headers.get('content-type', 'unknown'),
+                "ocr_confidence": 1.0
             }
             
             logger.info(f"Extracted {len(text_content)} characters from URL")

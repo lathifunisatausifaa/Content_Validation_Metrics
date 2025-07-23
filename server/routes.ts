@@ -36,6 +36,39 @@ export async function registerRoutes(app: Express): Promise<Server> {
   ]), async (req: any, res) => {
     try {
       const files = req.files;
+      const url = req.body.url;
+      
+      // If URL is provided, treat as URL validation
+      if (url && req.body.sourceType === 'url') {
+        if (!files || !files.extractFile) {
+          return res.status(400).json({ error: 'Extract file is required for URL validation' });
+        }
+        const extractFile = files.extractFile[0];
+        const validationId = nanoid();
+        // Store initial validation record
+        const validationResult = await storage.createValidation({
+          id: validationId,
+          sourceFile: {
+            name: url,
+            size: 0,
+            type: 'url',
+            path: url,
+          },
+          extractFile: {
+            name: extractFile.originalname,
+            size: extractFile.size,
+            path: extractFile.path,
+          },
+          status: 'pending',
+        });
+        // Start background processing (pass URL as sourceFilePath)
+        processValidation(validationId, url, extractFile.path);
+        return res.json({
+          id: validationId,
+          message: 'Validation started',
+          status: 'pending'
+        });
+      }
       
       console.log('Files received:', files);
       
@@ -106,6 +139,67 @@ export async function registerRoutes(app: Express): Promise<Server> {
     } catch (error) {
       console.error('Validation error:', error);
       res.status(500).json({ error: 'Internal server error' });
+    }
+  });
+
+  // OCR Extractor endpoint
+  app.post('/api/ocr-extract', upload.single('pdf'), async (req: any, res) => {
+    try {
+      const file = req.file;
+      if (!file) {
+        return res.status(400).json({ error: 'No PDF file uploaded' });
+      }
+      const sourceFilePath = file.path;
+      const pythonScript = path.join(process.cwd(), 'server', 'services', 'simple_ocr_validator.py');
+      const dummyExtractFile = sourceFilePath;
+      const validationId = nanoid();
+      let output = '';
+      let error = '';
+      const pythonProcess = spawn(process.platform === 'win32' ? 'python' : 'python3', [
+        pythonScript,
+        sourceFilePath,
+        dummyExtractFile,
+        validationId,
+        '--ocr-extract-only'
+      ]);
+      pythonProcess.stdout.on('data', (data: Buffer) => {
+        output += data.toString();
+      });
+      pythonProcess.stderr.on('data', (data: Buffer) => {
+        error += data.toString();
+      });
+      pythonProcess.on('close', async (code: number) => {
+        console.log('Python script exited with code:', code);
+        console.log('Python stdout:', output);
+        console.error('Python stderr:', error);
+        if (code === 0) {
+          try {
+            // Try to extract the first valid JSON object from output using regex
+            const match = output.match(/{[\s\S]*}/);
+            if (!match) {
+              throw new Error('No JSON object found in Python output');
+            }
+            const result = JSON.parse(match[0]);
+            const extractFileName = `${file.filename}-ocr-extract.json`;
+            const extractFilePath = path.join(path.dirname(sourceFilePath), extractFileName);
+            fs.writeFileSync(extractFilePath, JSON.stringify({ content: result.text }, null, 2), 'utf-8');
+            res.json({
+              text: result.text,
+              metrics: result.metrics,
+              extractFile: extractFileName
+            });
+          } catch (parseError: any) {
+            console.error('Failed to parse OCR output:', output, parseError);
+            res.status(500).json({ error: 'Failed to parse OCR output', details: parseError.toString(), raw: output });
+          }
+        } else {
+          console.error('Python error output:', error);
+          res.status(500).json({ error: 'OCR extraction failed', details: error });
+        }
+      });
+    } catch (err: any) {
+      console.error('Internal server error:', err);
+      res.status(500).json({ error: 'Internal server error', details: err.toString() });
     }
   });
 
