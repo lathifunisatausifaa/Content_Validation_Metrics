@@ -142,64 +142,132 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
-  // OCR Extractor endpoint
+  // OCR Extract from PDF file with full validation metrics
   app.post('/api/ocr-extract', upload.single('pdf'), async (req: any, res) => {
     try {
-      const file = req.file;
-      if (!file) {
-        return res.status(400).json({ error: 'No PDF file uploaded' });
+      if (!req.file) {
+        return res.status(400).json({ error: 'No PDF file provided' });
       }
-      const sourceFilePath = file.path;
+
+      const pdfPath = req.file.path;
+      const extractFileName = `${nanoid()}-${req.file.originalname}-ocr-extract.json`;
+      const extractPath = path.join(process.cwd(), 'uploads', extractFileName);
+
+      // Ensure uploads directory exists
+      const uploadsDir = path.join(process.cwd(), 'uploads');
+      if (!fs.existsSync(uploadsDir)) {
+        fs.mkdirSync(uploadsDir, { recursive: true });
+      }
+
+      // Step 1: Extract OCR content first
       const pythonScript = path.join(process.cwd(), 'server', 'services', 'simple_ocr_validator.py');
-      const dummyExtractFile = sourceFilePath;
-      const validationId = nanoid();
-      let output = '';
-      let error = '';
-      const pythonProcess = spawn(process.platform === 'win32' ? 'python' : 'python3', [
-        pythonScript,
-        sourceFilePath,
-        dummyExtractFile,
-        validationId,
-        '--ocr-extract-only'
-      ]);
-      pythonProcess.stdout.on('data', (data: Buffer) => {
-        output += data.toString();
-      });
-      pythonProcess.stderr.on('data', (data: Buffer) => {
-        error += data.toString();
-      });
-      pythonProcess.on('close', async (code: number) => {
-        console.log('Python script exited with code:', code);
-        console.log('Python stdout:', output);
-        console.error('Python stderr:', error);
-        if (code === 0) {
-          try {
-            // Try to extract the first valid JSON object from output using regex
-            const match = output.match(/{[\s\S]*}/);
-            if (!match) {
-              throw new Error('No JSON object found in Python output');
-            }
-            const result = JSON.parse(match[0]);
-            const extractFileName = `${file.filename}-ocr-extract.json`;
-            const extractFilePath = path.join(path.dirname(sourceFilePath), extractFileName);
-            fs.writeFileSync(extractFilePath, JSON.stringify({ content: result.text }, null, 2), 'utf-8');
-            res.json({
-              text: result.text,
-              metrics: result.metrics,
-              extractFile: extractFileName
-            });
-          } catch (parseError: any) {
-            console.error('Failed to parse OCR output:', output, parseError);
-            res.status(500).json({ error: 'Failed to parse OCR output', details: parseError.toString(), raw: output });
+      
+      let ocrOutput = '';
+      let ocrError = '';
+
+      await new Promise<void>((resolve, reject) => {
+        const ocrProcess = spawn(process.platform === 'win32' ? 'python' : 'python3', [
+          pythonScript,
+          pdfPath,
+          pdfPath, // dummy extract file for OCR-only mode
+          'dummy-id',
+          '--ocr-extract-only'
+        ]);
+
+        ocrProcess.stdout.on('data', (data: Buffer) => {
+          ocrOutput += data.toString();
+        });
+
+        ocrProcess.stderr.on('data', (data: Buffer) => {
+          ocrError += data.toString();
+        });
+
+        ocrProcess.on('close', (code: number) => {
+          if (code === 0) {
+            resolve();
+          } else {
+            reject(new Error('OCR extraction failed: ' + ocrError));
           }
-        } else {
-          console.error('Python error output:', error);
-          res.status(500).json({ error: 'OCR extraction failed', details: error });
-        }
+        });
       });
+
+      // Parse OCR results
+      const ocrMatch = ocrOutput.match(/{[\s\S]*}/);
+      if (!ocrMatch) {
+        throw new Error('No JSON object found in OCR output');
+      }
+
+      const ocrResult = JSON.parse(ocrMatch[0]);
+      const extractedText = ocrResult.text || '';
+
+      // Step 2: Create a temporary extracted content file for validation
+      const tempExtractPath = path.join(process.cwd(), 'uploads', `temp-${nanoid()}.json`);
+      fs.writeFileSync(tempExtractPath, JSON.stringify({ content: extractedText }, null, 2));
+
+      // Step 3: Run full validation to get comprehensive metrics
+      let validationOutput = '';
+      let validationError = '';
+
+      await new Promise<void>((resolve, reject) => {
+        const validationProcess = spawn(process.platform === 'win32' ? 'python' : 'python3', [
+          pythonScript,
+          pdfPath,
+          tempExtractPath,
+          nanoid()
+        ]);
+
+        validationProcess.stdout.on('data', (data: Buffer) => {
+          validationOutput += data.toString();
+        });
+
+        validationProcess.stderr.on('data', (data: Buffer) => {
+          validationError += data.toString();
+        });
+
+        validationProcess.on('close', (code: number) => {
+          // Clean up temp file
+          if (fs.existsSync(tempExtractPath)) {
+            fs.unlinkSync(tempExtractPath);
+          }
+          
+          if (code === 0) {
+            resolve();
+          } else {
+            reject(new Error('Validation failed: ' + validationError));
+          }
+        });
+      });
+
+      // Parse validation results
+      const validationMatch = validationOutput.match(/{[\s\S]*}/);
+      if (!validationMatch) {
+        throw new Error('No JSON object found in validation output');
+      }
+
+      const validationResult = JSON.parse(validationMatch[0]);
+
+      // Save only the extracted content to the download file (no metrics)
+      const downloadContent = {
+        content: extractedText,
+        text: extractedText,
+        source_file: req.file.originalname,
+        extraction_date: new Date().toISOString()
+      };
+      fs.writeFileSync(extractPath, JSON.stringify(downloadContent, null, 2));
+
+      // Return comprehensive response with all metrics for UI display
+      res.json({
+        text: extractedText,
+        metrics: validationResult.metrics || {},
+        extractFile: extractFileName,
+        missingContent: validationResult.missingContent || [],
+        extraContent: validationResult.extraContent || [],
+        recommendations: validationResult.recommendations || []
+      });
+
     } catch (err: any) {
-      console.error('Internal server error:', err);
-      res.status(500).json({ error: 'Internal server error', details: err.toString() });
+      console.error('OCR extraction error:', err);
+      res.status(500).json({ error: 'OCR extraction failed', details: err.toString() });
     }
   });
 

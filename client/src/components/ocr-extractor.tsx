@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 
 export default function OcrExtractor() {
@@ -56,9 +57,33 @@ export default function OcrExtractor() {
     }
   };
 
-  const handleDownload = () => {
+  const handleDownload = async () => {
     if (!extractFile) return;
-    window.location.href = `/uploads/${extractFile}`;
+    try {
+      const response = await fetch(`/uploads/${extractFile}`);
+      if (!response.ok) throw new Error('Failed to download file');
+      
+      const jsonData = await response.json();
+      
+      // Create a clean filename
+      const cleanFileName = extractFile.replace(/^.*-/, '').replace('.json', '') + '-extracted-content.json';
+      
+      const blob = new Blob([JSON.stringify(jsonData, null, 2)], { 
+        type: 'application/json' 
+      });
+      
+      const url = window.URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = cleanFileName;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      window.URL.revokeObjectURL(url);
+    } catch (error) {
+      console.error('Download failed:', error);
+      setError('Failed to download file');
+    }
   };
 
   const handleViewExtractedFile = async () => {
@@ -109,16 +134,71 @@ export default function OcrExtractor() {
               <div className="text-red-600 mb-4">{error}</div>
             )}
             {metrics && (
-              <div className="mb-4">
-                <h3 className="font-semibold mb-2">Metrics</h3>
-                <ul className="text-sm grid grid-cols-2 gap-x-4 gap-y-1">
-                  {Object.entries(metrics).map(([key, value]) => (
-                    <li key={key} className="flex justify-between">
-                      <span className="text-slate-600">{key}</span>
-                      <span className="font-mono">{String(value)}</span>
-                    </li>
-                  ))}
-                </ul>
+              <div className="mt-6 space-y-4">
+                <div className="bg-gray-50 rounded-lg p-6">
+                  <h3 className="text-lg font-semibold mb-4 flex items-center gap-2">
+                    <Badge variant="secondary">Validation Metrics</Badge>
+                  </h3>
+                  <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    {/* Primary Metrics */}
+                    <div className="bg-white rounded-lg p-4 shadow-sm border-l-4 border-blue-500">
+                      <div className="text-xs text-gray-500 uppercase tracking-wide">Coverage</div>
+                      <div className="text-2xl font-bold text-blue-600">{metrics.coverage || 0}%</div>
+                    </div>
+                    <div className="bg-white rounded-lg p-4 shadow-sm border-l-4 border-green-500">
+                      <div className="text-xs text-gray-500 uppercase tracking-wide">Validation Score</div>
+                      <div className="text-2xl font-bold text-green-600">{metrics.validationScore || 0}</div>
+                    </div>
+                    <div className="bg-white rounded-lg p-4 shadow-sm border-l-4 border-purple-500">
+                      <div className="text-xs text-gray-500 uppercase tracking-wide">Similarity</div>
+                      <div className="text-2xl font-bold text-purple-600">{metrics.similarity || 0}</div>
+                    </div>
+                    <div className="bg-white rounded-lg p-4 shadow-sm border-l-4 border-orange-500">
+                      <div className="text-xs text-gray-500 uppercase tracking-wide">OCR Confidence</div>
+                      <div className="text-2xl font-bold text-orange-600">{metrics.ocrConfidence || 0}</div>
+                    </div>
+                  </div>
+                  
+                  {/* Secondary Metrics */}
+                  <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-4">
+                    <div className="bg-white rounded-lg p-3 shadow-sm">
+                      <div className="text-xs text-gray-500 uppercase tracking-wide">OCR Words</div>
+                      <div className="text-lg font-semibold text-gray-900">{metrics.ocrWords || 0}</div>
+                    </div>
+                    <div className="bg-white rounded-lg p-3 shadow-sm">
+                      <div className="text-xs text-gray-500 uppercase tracking-wide">Extracted Words</div>
+                      <div className="text-lg font-semibold text-gray-900">{metrics.extractedWords || 0}</div>
+                    </div>
+                    <div className="bg-white rounded-lg p-3 shadow-sm">
+                      <div className="text-xs text-gray-500 uppercase tracking-wide">Total Pages</div>
+                      <div className="text-lg font-semibold text-gray-900">{metrics.totalPages || 0}</div>
+                    </div>
+                    <div className="bg-white rounded-lg p-3 shadow-sm">
+                      <div className="text-xs text-gray-500 uppercase tracking-wide">Pages with Text</div>
+                      <div className="text-lg font-semibold text-gray-900">{metrics.pagesWithText || 0}</div>
+                    </div>
+                  </div>
+                  
+                  {/* Additional Metrics */}
+                  <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-4">
+                    <div className="bg-white rounded-lg p-3 shadow-sm">
+                      <div className="text-xs text-gray-500 uppercase tracking-wide">Avg Words/Page</div>
+                      <div className="text-lg font-semibold text-gray-900">{metrics.avgWordsPerPage || 0}</div>
+                    </div>
+                    <div className="bg-white rounded-lg p-3 shadow-sm">
+                      <div className="text-xs text-gray-500 uppercase tracking-wide">Missing Sections</div>
+                      <div className="text-lg font-semibold text-red-600">{metrics.missingSections || 0}</div>
+                    </div>
+                    <div className="bg-white rounded-lg p-3 shadow-sm">
+                      <div className="text-xs text-gray-500 uppercase tracking-wide">Extra Sections</div>
+                      <div className="text-lg font-semibold text-yellow-600">{metrics.extraSections || 0}</div>
+                    </div>
+                    <div className="bg-white rounded-lg p-3 shadow-sm">
+                      <div className="text-xs text-gray-500 uppercase tracking-wide">Word Difference</div>
+                      <div className="text-lg font-semibold text-gray-900">{metrics.wordDifference || 0}</div>
+                    </div>
+                  </div>
+                </div>
                 <div className="flex gap-4 mt-4">
                   <Button variant="outline" onClick={handleDownload} disabled={!extractFile}>
                     Download Extract File
