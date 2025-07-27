@@ -400,6 +400,24 @@ class SimpleOCRValidator:
         
         return recommendations
     
+    def _extract_text_from_structured(self, structured_ocr: dict) -> str:
+        """Extract plain text from structured OCR output (Unstructured.io format)"""
+        if not structured_ocr or 'chunks' not in structured_ocr:
+            return ''
+        text_content = []
+        for chunk in structured_ocr['chunks']:
+            if 'content' in chunk and isinstance(chunk['content'], list):
+                for item in chunk['content']:
+                    # Try to get text from possible keys
+                    if isinstance(item, dict):
+                        if 'text' in item and isinstance(item['text'], str):
+                            text_content.append(item['text'])
+                        elif 'content' in item and isinstance(item['content'], str):
+                            text_content.append(item['content'])
+            elif 'content' in chunk and isinstance(chunk['content'], str):
+                text_content.append(chunk['content'])
+        return '\n\n'.join(text_content)
+
     def validate_content(self, source_file_path: str, extract_file_path: str) -> Dict[str, Any]:
         """Main validation function"""
         try:
