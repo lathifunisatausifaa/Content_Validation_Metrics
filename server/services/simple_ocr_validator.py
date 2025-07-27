@@ -9,6 +9,15 @@ from pathlib import Path
 from typing import Dict, List, Tuple, Any
 import importlib.util
 
+# Import the new Tesseract to Unstructured converter
+sys.path.append(os.path.dirname(os.path.dirname(os.path.dirname(__file__))))
+try:
+    from tesseract_to_unstructured import TesseractToUnstructuredConverter
+    CONVERTER_AVAILABLE = True
+except ImportError:
+    CONVERTER_AVAILABLE = False
+    logging.warning("TesseractToUnstructuredConverter not available.")
+
 # Try to import libraries, fallback gracefully
 try:
     import pytesseract
@@ -192,6 +201,65 @@ class SimpleOCRValidator:
         
         return extracted_text, quality_metrics
     
+    def _generate_structured_output(self, raw_text: str, source_pdf_path: str) -> Dict:
+        """Generate structured output matching Unstructured.io format"""
+        if not CONVERTER_AVAILABLE:
+            # Fallback: create basic structure
+            return {
+                "success": True,
+                "content_source_id": 4,
+                "chunks": [{
+                    "title": "DOCUMENT CONTENT",
+                    "start_page": 1,
+                    "end_page": 1,
+                    "content": [{
+                        "tag": "Content",
+                        "content": [{
+                            "text": raw_text,
+                            "page_number": 1
+                        }]
+                    }],
+                    "file_source": source_pdf_path
+                }],
+                "filename": Path(source_pdf_path).name,
+                "type": "pdf"
+            }
+        
+        try:
+            # Create tesseract data format
+            tesseract_data = {
+                "content": raw_text
+            }
+            
+            # Convert using our new converter
+            converter = TesseractToUnstructuredConverter(source_pdf_path)
+            structured_output = converter.convert_tesseract_to_unstructured(tesseract_data)
+            
+            return structured_output
+            
+        except Exception as e:
+            logger.error(f"Error generating structured output: {e}")
+            # Fallback to basic structure
+            return {
+                "success": True,
+                "content_source_id": 4,
+                "chunks": [{
+                    "title": "DOCUMENT CONTENT",
+                    "start_page": 1,
+                    "end_page": 1,
+                    "content": [{
+                        "tag": "Content",
+                        "content": [{
+                            "text": raw_text,
+                            "page_number": 1
+                        }]
+                    }],
+                    "file_source": source_pdf_path
+                }],
+                "filename": Path(source_pdf_path).name,
+                "type": "pdf"
+            }
+
     def _extract_content(self, file_path: str) -> Tuple[str, Dict]:
         # If file_path is a URL, use ContentExtractor
         if file_path.startswith("http://") or file_path.startswith("https://"):
@@ -223,57 +291,6 @@ class SimpleOCRValidator:
                 return text, quality_metrics
         else:
             raise ValueError(f"Unsupported file type: {ext}")
-    
-    def _load_extracted_content(self, extract_file_path: str) -> str:
-        """Load extracted content from JSON file"""
-        with open(extract_file_path, 'r', encoding='utf-8') as f:
-            data = json.load(f)
-        
-        if isinstance(data, list):
-            # If it's a list of chunks
-            text_content = []
-            for item in data:
-                if isinstance(item, dict):
-                    # Try different possible keys for content
-                    for key in ['content', 'text', 'element', 'value']:
-                        if key in item and isinstance(item[key], str):
-                            text_content.append(item[key])
-                            break
-                    else:
-                        # If no standard key found, try to get any string value
-                        for value in item.values():
-                            if isinstance(value, str) and len(value.strip()) > 10:
-                                text_content.append(value)
-                                break
-                elif isinstance(item, str):
-                    text_content.append(item)
-            return "\n\n".join(text_content)
-        elif isinstance(data, dict):
-            # If it's a dict, try to find content
-            for key in ['content', 'text', 'elements', 'chunks']:
-                if key in data:
-                    if isinstance(data[key], str):
-                        return data[key]
-                    elif isinstance(data[key], list):
-                        return self._load_extracted_content_from_list(data[key])
-            
-            # Try to find any string values
-            text_content = []
-            for key, value in data.items():
-                if isinstance(value, str) and len(value.strip()) > 10:
-                    text_content.append(value)
-                elif isinstance(value, list):
-                    for item in value:
-                        if isinstance(item, str) and len(item.strip()) > 10:
-                            text_content.append(item)
-                        elif isinstance(item, dict):
-                            for sub_key in ['content', 'text', 'element']:
-                                if sub_key in item and isinstance(item[sub_key], str):
-                                    text_content.append(item[sub_key])
-            
-            return "\n\n".join(text_content)
-        else:
-            return str(data)
     
     def _load_extracted_content_from_list(self, data_list: list) -> str:
         """Helper to extract content from a list"""
@@ -387,9 +404,27 @@ class SimpleOCRValidator:
             ocr_text, ocr_quality = self._extract_content(source_file_path)
             ocr_words = self._get_word_count(ocr_text)
             
+            # Generate structured OCR output matching Unstructured.io format
+            structured_ocr = self._generate_structured_output(ocr_text, source_file_path)
+            
+            # Save structured OCR output for comparison
+            ocr_output_path = extract_file_path.replace('.json', '_tesseract_structured.json')
+            try:
+                with open(ocr_output_path, 'w', encoding='utf-8') as f:
+                    json.dump(structured_ocr, f, indent=2, ensure_ascii=False)
+                logger.info(f"Structured OCR output saved to: {ocr_output_path}")
+            except Exception as e:
+                logger.warning(f"Could not save structured OCR output: {e}")
+            
             # Load extracted content
             extracted_text = self._load_extracted_content(extract_file_path)
             extracted_words = self._get_word_count(extracted_text)
+            
+            # Also extract text from structured OCR for better comparison
+            structured_ocr_text = self._extract_text_from_structured(structured_ocr)
+            if structured_ocr_text and len(structured_ocr_text) > len(ocr_text):
+                ocr_text = structured_ocr_text
+                ocr_words = self._get_word_count(ocr_text)
             
             # Calculate metrics
             coverage = min((extracted_words / ocr_words * 100) if ocr_words > 0 else 0, 100.0)

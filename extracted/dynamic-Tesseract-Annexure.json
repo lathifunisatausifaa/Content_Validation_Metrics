@@ -1,0 +1,2719 @@
+{
+  "success": true,
+  "content_source_id": 1,
+  "chunks": [
+    {
+      "title": "1 ONSITE-OFFSHORE ENGAGEMENT WITH LEADING GLOBAL CUSTODIAN",
+      "start_page": 23,
+      "end_page": 25,
+      "content": [
+        {
+          "tag": "Customer Profile",
+          "content": [
+            {
+              "text": "A leading global custodian bank which known for providing world-class investment management products and services to personal and institutional clients. It provides a full array of investment management products, including active, quantitative and Manager of Managers (MoM) programs including comprehensive portfolio services. © Hexaware Technologies Limited. All rights reserved. 23",
+              "page_number": 23
+            }
+          ]
+        },
+        {
+          "tag": "Business Need",
+          "content": [
+            {
+              "text": "• Production support of 74 client applications",
+              "page_number": 24
+            }
+          ]
+        },
+        {
+          "tag": "23 are non-critical applications",
+          "content": [
+            {
+              "text": "• A Predictable, Reliable and Stable environment to cater to global IM operations",
+              "page_number": 24
+            },
+            {
+              "text": "• An operational model with high level cost efficiencies",
+              "page_number": 24
+            },
+            {
+              "text": "• Implement a single point of ownership for Development, Maintenance and Support needs for the Eagle application platform",
+              "page_number": 24
+            }
+          ]
+        },
+        {
+          "tag": "Background",
+          "content": [
+            {
+              "text": "knowledge of client’s standards, guidelines and processes and also built lasting relationships with customer stakeholders by managing individual and organizational expectations. Hexaware has capitalized on this knowledge & experience to develop a successful engagement model to support the client leveraging on its offshore delivery capabilities.",
+              "page_number": 24
+            }
+          ]
+        },
+        {
+          "tag": "Hexaware – Client Relationship",
+          "content": [
+            {
+              "text": "In addition to normal operations Hexaware has delivered value additions in each area, some of which are mentioned below:",
+              "page_number": 24
+            }
+          ]
+        },
+        {
+          "tag": "Legacy Trust",
+          "content": [
+            {
+              "text": "• Identified & presented Batch Cycle pain areas.",
+              "page_number": 24
+            },
+            {
+              "text": "• Suggested phased approach for batch optimization.",
+              "page_number": 24
+            },
+            {
+              "text": "• Estimated CPU gain was 35 % & around 50 CPU hours’ savings.",
+              "page_number": 24
+            }
+          ]
+        },
+        {
+          "tag": "Eagle",
+          "content": [
+            {
+              "text": "• Various exporter performance improvements, say SNC for example",
+              "page_number": 24
+            },
+            {
+              "text": "• Various trade rebalance activities, say MSCI Rebalance for example",
+              "page_number": 24
+            },
+            {
+              "text": "• Suggested & implemented automatic tag population in PVCS",
+              "page_number": 24
+            },
+            {
+              "text": "• Converting jobs, which were based on system date, to process center",
+              "page_number": 24
+            },
+            {
+              "text": "• Optimization of Control-M schedules",
+              "page_number": 24
+            },
+            {
+              "text": "• Performance improvement of various OLAP reports",
+              "page_number": 24
+            }
+          ]
+        },
+        {
+          "tag": "Value Proposition",
+          "content": [
+            {
+              "text": "• Unique Global Delivery Model executed from locations in North America, UK and India",
+              "page_number": 24
+            },
+            {
+              "text": "• End to end support for the Eagle Product suite (STAR & PACE)",
+              "page_number": 24
+            },
+            {
+              "text": "• A dedicated 24 x 5.5 production support with standby “Fire-call” support on weekends © Hexaware Technologies Limited. All rights reserved. 24",
+              "page_number": 24
+            }
+          ]
+        },
+        {
+          "tag": "• Bullet Proofing / Prototype",
+          "content": [
+            {
+              "text": "• Modernization of existing applications Domain Supported- CRM, Trading, Custody, Trade settlement, Tax reclamation, Income collection, Client Services, Cash Management, Regulatory Reporting, etc. Technologies Covered- PL1, IMS, DB/DC, COBOL, DB2, JCL, ADF, DATAVAN, EAGLE 8.x, FOCUS,",
+              "page_number": 25
+            },
+            {
+              "text": "WEBFOCUS, SCLM, AS/400, RPG, COBOL, XML, PB, Sybase, Unix, C++, PL/SQL, PVCS, .NET, Crystal Report, PeopleSoft, Business Object, Oracle SPs, J2EE, Shell Scripting, Ascential Data Stage7.5, Oracle 10g, etc.",
+              "page_number": 25
+            }
+          ]
+        },
+        {
+          "tag": "Onsite – Off Shore Engagement",
+          "content": [
+            {
+              "text": "Hexaware supports the global operations in US, Europe and Asia Pacific; and operates on follow the sun approach. © Hexaware Technologies Limited. All rights reserved. 25",
+              "page_number": 25
+            }
+          ]
+        }
+      ],
+      "file_source": "Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf"
+    },
+    {
+      "title": "2 ENGAGEMENT WITH AN OLDEST & LARGEST PARTNERSHIP BANK",
+      "start_page": 26,
+      "end_page": 77,
+      "content": [
+        {
+          "tag": "Support Operating Model",
+          "content": [
+            {
+              "text": "Following are the timelines for weekly coverage in all three (3) shifts including the location and resource loading",
+              "page_number": 26
+            }
+          ]
+        },
+        {
+          "tag": "Value Additions:",
+          "content": [
+            {
+              "text": "• Merging of Control-M Schedules: Helped in reducing number of Schedules",
+              "page_number": 26
+            },
+            {
+              "text": "• Changing jobs to run from Process Centre date instead of system date: 13 jobs changed",
+              "page_number": 26
+            },
+            {
+              "text": "• S&P, Russell and MSCI rebalance handled smoothly",
+              "page_number": 26
+            },
+            {
+              "text": "• Addition of more Debug messages to frequently failing Unix Job shells CASE STUDY 2: Engagement with an Oldest & Largest Partnership Bank",
+              "page_number": 26
+            }
+          ]
+        },
+        {
+          "tag": "Customer Profile",
+          "content": [
+            {
+              "text": "One of the oldest and largest partnership banks in America, it develops and manages a family of alternative investment funds that enable high net worth individuals and smaller institutional clients to participate along with it and its large institutional clients in a series of unique investment opportunities.",
+              "page_number": 26
+            }
+          ]
+        },
+        {
+          "tag": "Background",
+          "content": [
+            {
+              "text": "The initial engagement with the client was commenced in year",
+              "page_number": 26
+            }
+          ]
+        },
+        {
+          "tag": "2004 and project scope included",
+          "content": [
+            {
+              "text": "customization services © Hexaware Technologies Limited. All rights reserved. 26",
+              "page_number": 26
+            }
+          ]
+        },
+        {
+          "tag": "• Enterprise Packages",
+          "content": [
+            {
+              "text": "• Business Analytics and BI / DW Domain Supported- CRM, Trading, Custody Services, Trade settlement, Transfer Agency, Wealth Management, Reconciliation, etc. Technologies Covered- Eagle PACE / STAR, MS 2000 Server, VSS & Client 6.0, CISCO VPN Client 3.6,",
+              "page_number": 27
+            },
+            {
+              "text": "Oracle 9i, PERL 5, Hyperion / Brio, Java / J2EE / JHTML, Mainframe (Cobol / CICS / DB2), PeopleSoft, etc. © Hexaware Technologies Limited. All rights reserved. 27",
+              "page_number": 27
+            }
+          ]
+        },
+        {
+          "tag": "Customer Profile",
+          "content": [
+            {
+              "text": "A Large Investment firm located in the US having multi-manager strategies with approx. US$ 171 billion worth of assets under its management for over 2900 clients.",
+              "page_number": 28
+            }
+          ]
+        },
+        {
+          "tag": "Background",
+          "content": [
+            {
+              "text": "Hexaware has implemented all the modules of Eagle (ARM, SRM, Pricing and PACE) and further provides Maintenance Services of the same. This implementation would bring improvement by allowing the organization to validate and store data in a more consistent way. The implementation was done for the following asset classes FI (Bonds, TBA, Mortgage, Government Bonds, T-Bills, Municipals Bonds, TIPS),",
+              "page_number": 28
+            },
+            {
+              "text": "Commodities, Equities, Preferred, Index, Derivatives – SWAPS / Options.",
+              "page_number": 28
+            }
+          ]
+        },
+        {
+          "tag": "Business Challenge",
+          "content": [
+            {
+              "text": "The customer has a number of homegrown applications for different business lines with their own individual disjoint reference and transaction data. Some of the challenges due to multiple disparate applications were:",
+              "page_number": 28
+            },
+            {
+              "text": "• Lack of data transparency",
+              "page_number": 28
+            },
+            {
+              "text": "• Duplication of work",
+              "page_number": 28
+            },
+            {
+              "text": "• Data integrity issues",
+              "page_number": 28
+            },
+            {
+              "text": "• Inadequate reporting",
+              "page_number": 28
+            }
+          ]
+        },
+        {
+          "tag": "Solution",
+          "content": [
+            {
+              "text": "The Eagle application receives reference data from different vendors like Bloomberg, IDC, WM, Vestek and Upstream, then processes and stores it, before publishing it to downstream Portfolio Management,",
+              "page_number": 28
+            },
+            {
+              "text": "CRD and Finance Applications. Transaction and position data is received from Fund Accountants, the outsourced Investment Accounting vendor, CRD & through manual certified positions. This is stored and published to downstream Portfolio",
+              "page_number": 28
+            },
+            {
+              "text": "Management Sys. & CRD.",
+              "page_number": 28
+            }
+          ]
+        },
+        {
+          "tag": "Scope",
+          "content": [
+            {
+              "text": "Scope of Hexaware’s services is to customize, develop and implement Eagle Pace, ARM, SRM and Pricing Center products to meet the business specific needs of the customer. This being a green field project,",
+              "page_number": 28
+            },
+            {
+              "text": "Hexaware has been involved in and is fully responsible for Planning, Requirements Gathering, Envisioning, Design, Construction, System Integration Testing, User Acceptance Testing Support, Go Live Support and Warranty Support. © Hexaware Technologies Limited. All rights reserved. 28",
+              "page_number": 28
+            }
+          ]
+        },
+        {
+          "tag": "Foundation Server)",
+          "content": [
+            {
+              "text": "ARM Implementation",
+              "page_number": 29
+            },
+            {
+              "text": "• Building custom panels to support the account opening process, including workflow processes.",
+              "page_number": 29
+            },
+            {
+              "text": "• End-to-end solution including data scrubbing, translation and validation for uploading.",
+              "page_number": 29
+            },
+            {
+              "text": "• Various exporters to downstream systems processing as End of the Day (Batch) process.",
+              "page_number": 29
+            },
+            {
+              "text": "• ARM establishes and maintains the below generic structure or Fund structure for funds across all business lines and product offerings. © Hexaware Technologies Limited. All rights reserved. 29",
+              "page_number": 29
+            }
+          ]
+        },
+        {
+          "tag": "Data Vendors",
+          "content": [
+            {
+              "text": "• Processing of securities of all asset types (Fixed Income, Equities, Derivatives – SWAPS, Index, Currency, Preferred, etc.).",
+              "page_number": 30
+            },
+            {
+              "text": "• SRM implementation w.r.t.",
+              "page_number": 30
+            }
+          ]
+        },
+        {
+          "tag": "Engine, Validation Engine,",
+          "content": [
+            {
+              "text": "Panels (for maintenance of asset classes), Exporters, Message Centre and Data Exchanger.",
+              "page_number": 30
+            },
+            {
+              "text": "• Composite Security Engine is triggered after each upload of Bloomberg Back Office files for a region.",
+              "page_number": 30
+            },
+            {
+              "text": "• Composite Security Engine is triggered every 15 minutes for Bloomberg front office security request and securities created manually using Message Centre.",
+              "page_number": 30
+            }
+          ]
+        },
+        {
+          "tag": "Pricing Implementation",
+          "content": [
+            {
+              "text": "• Region based data from Bloomberg back office",
+              "page_number": 30
+            },
+            {
+              "text": "• Historical data through per security request",
+              "page_number": 30
+            },
+            {
+              "text": "• NAV data from Fund site",
+              "page_number": 30
+            }
+          ]
+        },
+        {
+          "tag": "• Manual Data",
+          "content": [
+            {
+              "text": "• Uploaders for Bloomberg data",
+              "page_number": 30
+            },
+            {
+              "text": "• Message Center/Panels for Manual Data",
+              "page_number": 30
+            }
+          ]
+        },
+        {
+          "tag": "• Create Security List",
+          "content": [
+            {
+              "text": "• Validations of price data",
+              "page_number": 30
+            },
+            {
+              "text": "• Best Price record generated for downstream systems © Hexaware Technologies Limited. All rights reserved. 30",
+              "page_number": 30
+            }
+          ]
+        },
+        {
+          "tag": "1.1.2 DS-3. Who owns the Intellectual Property to the end product of the engagement, you or",
+          "content": [
+            {
+              "text": "your client?",
+              "page_number": 31
+            }
+          ]
+        },
+        {
+          "tag": "Response:",
+          "content": [
+            {
+              "text": "Hexaware has been working with Global Investment management firms and Intellectual Property (IP) Developed in this area can be categorized as follows. Custom Development IP Development of IP during the implementation of the product for the customized solution and these",
+              "page_number": 31
+            },
+            {
+              "text": "Intellectual Property rights will be with Clients. Joint Development IP ( Nitor, Verzoenen) Hexaware also jointly worked with Investment Management Firms by bringing their Domain Experience and jointly with Hexaware Technology experience.",
+              "page_number": 31
+            },
+            {
+              "text": "Through this we developed Intellectual property which helps for joint marketing and the source code will be with client and the framework and IP will be with Hexaware Propreitary IP ( Wealth Director, Profra, BMS, Belva) © Hexaware Technologies Limited. All rights reserved. 31",
+              "page_number": 31
+            }
+          ]
+        },
+        {
+          "tag": "1.1.3 DS-4. Please provide duration and total actual size in person months and date (mm/yyyy)",
+          "content": [
+            {
+              "text": "when the engagement was completed.",
+              "page_number": 32
+            }
+          ]
+        },
+        {
+          "tag": "Response:",
+          "content": [
+            {
+              "text": "Hexaware has been working with Global Investment management firms and below 3 are Key clients in this are as follows.",
+              "page_number": 32
+            }
+          ]
+        },
+        {
+          "tag": "Duration Start Date Person Months Current Status",
+          "content": [
+            {
+              "text": "Engagement with May, 2005 7500 Person Months Active Client and Leading Global multiple projects are in Custodian progress. Oldest & Largest May, 2004 335 Person Months Active Client and Partnership Bank multiple projects are in progress.",
+              "page_number": 32
+            },
+            {
+              "text": "A Large Investment firm October, 2006 300 Person Months Active Client and located in the US multiple projects are in progress. © Hexaware Technologies Limited. All rights reserved. 32",
+              "page_number": 32
+            }
+          ]
+        },
+        {
+          "tag": "2.1.1 DS -5. Provide up to THREE (3) Client or Industry References whom Citi may call, at its",
+          "content": [
+            {
+              "text": "discretion.",
+              "page_number": 33
+            }
+          ]
+        },
+        {
+          "tag": "# Client Contact Designation Email",
+          "content": [
+            {
+              "text": "cian.osuilleabhain@alliancebernstein.com",
+              "page_number": 33
+            }
+          ]
+        },
+        {
+          "tag": "1 Alliance O'Suilleabhain, VP – Operations",
+          "content": [
+            {
+              "text": "Bernstein Cian J MIS",
+              "page_number": 33
+            }
+          ]
+        },
+        {
+          "tag": "3 ING Investment Suresh Chief Risk Officer – Suresh.Krishnamoorthy@inginvestmen",
+          "content": [
+            {
+              "text": "Management Krishnamoorthy Fixed Income t.com",
+              "page_number": 33
+            }
+          ]
+        },
+        {
+          "tag": "3.1.1 DS-6. How many people within your organization currently possess such domain skills? List",
+          "content": [
+            {
+              "text": "number of people by: i. Management – project managers and team leads or ii. ii. Staff – programmers and analysts, and average years of experience for said people.",
+              "page_number": 33
+            }
+          ]
+        },
+        {
+          "tag": "Response:",
+          "content": [
+            {
+              "text": "# Role Avg. Years of Experience Resource Count",
+              "page_number": 33
+            }
+          ]
+        },
+        {
+          "tag": "4 Programmers / Test Analyst 4 248",
+          "content": [
+            {
+              "text": "© Hexaware Technologies Limited. All rights reserved. 33",
+              "page_number": 33
+            }
+          ]
+        },
+        {
+          "tag": "Experience",
+          "content": [
+            {
+              "text": "NSE (National Stock Exchange of India) 85 4 Certification on various financial modules Hexaware internal Asset Management 63 4",
+              "page_number": 34
+            }
+          ]
+        },
+        {
+          "tag": "4.1.1 DS-7. Include up to THREE (3) resumes that represent skills and expertise in this area from",
+          "content": [
+            {
+              "text": "current employees – (you need not give us the name and contact details, but resumes must allow you to identify such resource should we have a need to interview them individually prior to work assignments due to subsequent engagements).",
+              "page_number": 34
+            }
+          ]
+        },
+        {
+          "tag": "3 Business Analyst Hexaware_Resume_Business Analyst_3.docx",
+          "content": [
+            {
+              "text": "© Hexaware Technologies Limited. All rights reserved. 34",
+              "page_number": 34
+            }
+          ]
+        },
+        {
+          "tag": "5.1.1 DS-8. Have you worked with any third party tools in this area? If so, please list tools and",
+          "content": [
+            {
+              "text": "providers.",
+              "page_number": 35
+            }
+          ]
+        },
+        {
+          "tag": "Response:",
+          "content": [
+            {
+              "text": "Hexaware offers a complete range of Asset Management Solutions for global financial institutions, Fund Managers, Investment Managers, Institutional Asset Managers, Mutual fund Managers and Trade Associations. We deliver end-to-end solutions combining technology and a deep understanding of the business and our expertise in Portfolio Accounting, Wealth Management, Mutual Fund Accounting,",
+              "page_number": 35
+            },
+            {
+              "text": "Securities Reference Data and Hedge Fund Accounting. Our solutions are precisely aligned to our clients’ specific context and requirements to ensure an integrated experience presented from a common front that addresses the business need.",
+              "page_number": 35
+            },
+            {
+              "text": "The Asset Management Focus Areas are © Hexaware Technologies Limited. All rights reserved. 35 K e o m a in A r e a s s s e t M a n a g e m e n t e c u r it ie s R e f e r e n c e D a o r t f o lio A c c o u n t in g e a lt h M a n a g e m e n t u t u a l F u n d A c c o u n t in",
+              "page_number": 35
+            },
+            {
+              "text": "P O S e r v ic e O f f e r in g s e c u r it y R e f e r e n c e r a d e P r o c e s s in g le a r in g & S e t t le m e n t e c o n c ilia t io n r ic in g a n d V a lu a t io n r o r o d u c t D e v e lo",
+              "page_number": 35
+            },
+            {
+              "text": "B illin g M a n a P r o F r a ™ W e a lt h D ir e B e lv a ™ V e r z o e n e n ™ N it o r ™ d u c t Im p le m",
+              "page_number": 35
+            }
+          ]
+        },
+        {
+          "tag": "P O R T IA",
+          "content": [
+            {
+              "text": "E a g le C h a r le s R iv e M u r e x C a ly p s o p m e n g e m e c t o r ™ e n t a r IM S n t t io y s t e m ™",
+              "page_number": 35
+            }
+          ]
+        },
+        {
+          "tag": "Managers, Institutional Asset Managers,",
+          "content": [
+            {
+              "text": "Mutual Fund Managers and Trade Associations. Hexaware has deep and extensive understanding of various Business Lines in Front Office / Middle Office and Back Office in Financial space We deliver end-to-end solutions combining technology and a deep understanding of the business and our expertise in Portfolio Accounting,",
+              "page_number": 36
+            }
+          ]
+        },
+        {
+          "tag": "Wealth Management, Mutual Fund",
+          "content": [
+            {
+              "text": "Accounting, Securities Reference Data and Hedge Fund Accounting. Our solutions are precisely aligned to our clients’ specific context and requirements to ensure an integrated experience presented from a common front that addresses the business need.",
+              "page_number": 36
+            },
+            {
+              "text": "Hexaware has expertise across all security types including Equity, Fixed Income, Derivatives, Mutual Funds and Cash Instruments in supporting the front-office, middle office and back office operations.",
+              "page_number": 36
+            },
+            {
+              "text": "Hexaware provide solutions in the following areas:",
+              "page_number": 36
+            }
+          ]
+        },
+        {
+          "tag": "• Market Data Solutions",
+          "content": [
+            {
+              "text": "• Portfolio accounting",
+              "page_number": 36
+            },
+            {
+              "text": "• Settlement confirmation",
+              "page_number": 36
+            }
+          ]
+        },
+        {
+          "tag": "• Risk Management",
+          "content": [
+            {
+              "text": "© Hexaware Technologies Limited. All rights reserved. 36",
+              "page_number": 36
+            }
+          ]
+        },
+        {
+          "tag": "Portfolio Analytics.",
+          "content": [
+            {
+              "text": "• Back-Office: Back-Office focuses on Reconciliation, Settlement Issues, Reconciliation Issues, Payment Generations, Confirmation Generations and other related areas. Charles River – Investment Management System (IMS)",
+              "page_number": 37
+            },
+            {
+              "text": "Hexaware’s capabilities in Trading Applications are as follows: Trade / Compliance workflow",
+              "page_number": 37
+            }
+          ]
+        },
+        {
+          "tag": "• Reference Data Setup",
+          "content": [
+            {
+              "text": "• Trade workflow for Equity, FI, Derivatives, FX, Money Market Instruments",
+              "page_number": 37
+            }
+          ]
+        },
+        {
+          "tag": "• Compliance Rule Setup (Pre/Post)",
+          "content": [
+            {
+              "text": "© Hexaware Technologies Limited. All rights reserved. 37",
+              "page_number": 37
+            }
+          ]
+        },
+        {
+          "tag": "• Alerts/Warnings/Data Exceptions",
+          "content": [
+            {
+              "text": "• Trouble Shooting on Compliance Breach",
+              "page_number": 38
+            }
+          ]
+        },
+        {
+          "tag": "Blotter / Manager Work Bench",
+          "content": [
+            {
+              "text": "• Blotter creation / Configuration",
+              "page_number": 38
+            }
+          ]
+        },
+        {
+          "tag": "• Manager Workbench Configuration",
+          "content": [
+            {
+              "text": "• Modeling / Rebalancing / Targeting / Swap for Order Generation",
+              "page_number": 38
+            },
+            {
+              "text": "• What-if Analysis / Charting",
+              "page_number": 38
+            }
+          ]
+        },
+        {
+          "tag": "• Trade / Compliance Engine Setup / Maintenance",
+          "content": [
+            {
+              "text": "• Job Creation / Scheduling / Import Feed Generation",
+              "page_number": 38
+            }
+          ]
+        },
+        {
+          "tag": "• Engine / Job Monitoring",
+          "content": [
+            {
+              "text": "Queries / Reports / FIX",
+              "page_number": 38
+            },
+            {
+              "text": "• Creation/Customization of Stored Queries / Web Reports",
+              "page_number": 38
+            },
+            {
+              "text": "• FIX Framework, FIX Messaging, Broker Configuration",
+              "page_number": 38
+            }
+          ]
+        },
+        {
+          "tag": "• Server / Connections Monitoring",
+          "content": [
+            {
+              "text": "• Trade/Compliance database structure, data dependencies",
+              "page_number": 38
+            }
+          ]
+        },
+        {
+          "tag": "Murex Capabilities",
+          "content": [
+            {
+              "text": "• Our resources are trained in Murex implemented / supported the Application for Global Clients. © Hexaware Technologies Limited. All rights reserved. 38",
+              "page_number": 38
+            }
+          ]
+        },
+        {
+          "tag": "• Pricing",
+          "content": [
+            {
+              "text": "• MxML",
+              "page_number": 39
+            },
+            {
+              "text": "• VaR analysis",
+              "page_number": 39
+            }
+          ]
+        },
+        {
+          "tag": "• Reporting (M-Report/Actuate/Webfocus)",
+          "content": [
+            {
+              "text": "Domain Knowledge on the Product",
+              "page_number": 39
+            },
+            {
+              "text": "• Static data setup",
+              "page_number": 39
+            },
+            {
+              "text": "• Deal capture",
+              "page_number": 39
+            },
+            {
+              "text": "• User administration",
+              "page_number": 39
+            },
+            {
+              "text": "• VaR setup and investigation",
+              "page_number": 39
+            }
+          ]
+        },
+        {
+          "tag": "• Trade/Payment Netting",
+          "content": [
+            {
+              "text": "• Workflow configuration",
+              "page_number": 39
+            },
+            {
+              "text": "• Trade life cycle events (Exercise, Termination, Market Operations)",
+              "page_number": 39
+            },
+            {
+              "text": "• STP",
+              "page_number": 39
+            }
+          ]
+        },
+        {
+          "tag": "Murex Functional Landscape",
+          "content": [
+            {
+              "text": "© Hexaware Technologies Limited. All rights reserved. 39",
+              "page_number": 39
+            }
+          ]
+        },
+        {
+          "tag": "Calypso Capabilities",
+          "content": [
+            {
+              "text": "Calypso COE unit in Hexaware has the dedicated pool of Resources Trained in Functional and Technical areas of Calypso.",
+              "page_number": 40
+            }
+          ]
+        },
+        {
+          "tag": "Domain Knowledge",
+          "content": [
+            {
+              "text": "• Derivative Operations (IRD & CRD)",
+              "page_number": 40
+            },
+            {
+              "text": "• Reconciliations & BO Processing",
+              "page_number": 40
+            },
+            {
+              "text": "• Front, Middle and Back Office Operations",
+              "page_number": 40
+            }
+          ]
+        },
+        {
+          "tag": "• JAXB",
+          "content": [
+            {
+              "text": "• XML",
+              "page_number": 40
+            }
+          ]
+        },
+        {
+          "tag": "Training Introduction ✓ ✓",
+          "content": [
+            {
+              "text": "Technical & Functional Over view ✓ ✓",
+              "page_number": 40
+            }
+          ]
+        },
+        {
+          "tag": "Reference Data ✓ ✓",
+          "content": [
+            {
+              "text": "Asset ClassFO IRD Front Office ✓ CRD Front Office ✓ la FX Front Office ✓ itc Commodities Front Office ✓ u F Asset Class BO ✓ IRD Back Office ✓ CRD Back Office ✓ FX Back Office ✓ Introduction to Calypso API ✓ la c Quotes, Curves and Surfaces ✓ in API c e Pricing API ✓",
+              "page_number": 40
+            },
+            {
+              "text": "Product API ✓ sre Collateral management ✓ tO Cash Management ✓ © Hexaware Technologies Limited. All rights reserved. 40",
+              "page_number": 40
+            }
+          ]
+        },
+        {
+          "tag": "Calypso Functional Landscape",
+          "content": [
+            {
+              "text": "Eagle STAR / PACE",
+              "page_number": 41
+            }
+          ]
+        },
+        {
+          "tag": "Implementation Services",
+          "content": [
+            {
+              "text": "• Data Migration: Mapping legacy data, ETL processes using tools such as Data Junction and Informatica, and writing up-loaders.",
+              "page_number": 41
+            },
+            {
+              "text": "• Integration with Enterprise tools for scheduling, monitoring, administration and application distribution.",
+              "page_number": 41
+            },
+            {
+              "text": "• Interfacing to satellite applications such as client reporting systems, AUM systems, etc, via exporters.",
+              "page_number": 41
+            }
+          ]
+        },
+        {
+          "tag": "Customization Services",
+          "content": [
+            {
+              "text": "• Account Reference Master (ARM): Building custom panels to support the account opening process, including workflow processes.",
+              "page_number": 41
+            },
+            {
+              "text": "• Security Reference Master (SRM): Loading global security master information from market data feeds, including Security cross-reference and indicative data, factors, ratings, prices, corporate actions, security compositing and best pricing",
+              "page_number": 41
+            },
+            {
+              "text": "• Customization of STAR-To-PACE procedures.",
+              "page_number": 41
+            },
+            {
+              "text": "• Customization of STAR panels Reporting Services - STAR",
+              "page_number": 41
+            },
+            {
+              "text": "• Standard Reports, Grid Reports, and Advanced Reports © Hexaware Technologies Limited. All rights reserved. 41",
+              "page_number": 41
+            }
+          ]
+        },
+        {
+          "tag": "Product Support",
+          "content": [
+            {
+              "text": "• 24 x 7 production support to Eagle STAR & PACE PORTIA Capabilities PORTIA Expertise",
+              "page_number": 42
+            },
+            {
+              "text": "• Pool of Dot Net Development Resources",
+              "page_number": 42
+            },
+            {
+              "text": "• Understand PORTIA Architecture",
+              "page_number": 42
+            },
+            {
+              "text": "• Capability to support the Product both in New and Old Version",
+              "page_number": 42
+            },
+            {
+              "text": "• Expertise in development of various interfaces with PORTIA",
+              "page_number": 42
+            },
+            {
+              "text": "• Resource pool who has expertise in",
+              "page_number": 42
+            },
+            {
+              "text": "• PORTIA Functional Understanding",
+              "page_number": 42
+            }
+          ]
+        },
+        {
+          "tag": "• Report Development",
+          "content": [
+            {
+              "text": "• QA",
+              "page_number": 42
+            },
+            {
+              "text": "• Resources trained in eReports PORTIA Services",
+              "page_number": 42
+            }
+          ]
+        },
+        {
+          "tag": "• Static Data Creation",
+          "content": [
+            {
+              "text": "• Interfacing with external systems / Data vendors",
+              "page_number": 42
+            },
+            {
+              "text": "• Migration of data from external source through AIM",
+              "page_number": 42
+            }
+          ]
+        },
+        {
+          "tag": "Functional Support",
+          "content": [
+            {
+              "text": "© Hexaware Technologies Limited. All rights reserved. 42",
+              "page_number": 42
+            }
+          ]
+        },
+        {
+          "tag": "Customization Services",
+          "content": [
+            {
+              "text": "• User Defined Data creation",
+              "page_number": 43
+            },
+            {
+              "text": "• Customization of reports",
+              "page_number": 43
+            }
+          ]
+        },
+        {
+          "tag": "• Scenario Building",
+          "content": [
+            {
+              "text": "• Data Migration testing Using proprietary tools",
+              "page_number": 43
+            },
+            {
+              "text": "• SIT / UAT testing",
+              "page_number": 43
+            },
+            {
+              "text": "• Parallel run data compare using RECON tools PORTIA – Perform Expertise",
+              "page_number": 43
+            },
+            {
+              "text": "• Functional and Technical understanding of the Product",
+              "page_number": 43
+            },
+            {
+              "text": "• Perform operations",
+              "page_number": 43
+            },
+            {
+              "text": "• Product Support and Implementation",
+              "page_number": 43
+            },
+            {
+              "text": "• QA Hexaware has got rich experience in Portia in the areas of Development, Functional Understanding, Testing, Implementation and Reporting. Hexaware’s expertise can be summed up as follows: © Hexaware Technologies Limited. All rights reserved. 43",
+              "page_number": 43
+            }
+          ]
+        },
+        {
+          "tag": "• Static Data Creation",
+          "content": [
+            {
+              "text": "• Interfacing with external systems / Data vendors",
+              "page_number": 44
+            },
+            {
+              "text": "• Migration of data from external source through AIM",
+              "page_number": 44
+            }
+          ]
+        },
+        {
+          "tag": "Functional Support",
+          "content": [
+            {
+              "text": "• Setting up of Chart of Accounts",
+              "page_number": 44
+            },
+            {
+              "text": "• Security Master setup",
+              "page_number": 44
+            }
+          ]
+        },
+        {
+          "tag": "Customization Services",
+          "content": [
+            {
+              "text": "• User Defined Data creation",
+              "page_number": 44
+            },
+            {
+              "text": "• Customization of reports",
+              "page_number": 44
+            }
+          ]
+        },
+        {
+          "tag": "• Test Strategy Creation",
+          "content": [
+            {
+              "text": "© Hexaware Technologies Limited. All rights reserved. 44",
+              "page_number": 44
+            }
+          ]
+        },
+        {
+          "tag": "• Scenario Building",
+          "content": [
+            {
+              "text": "• Data Migration testing Using proprietary tools",
+              "page_number": 45
+            },
+            {
+              "text": "• SIT / UAT testing",
+              "page_number": 45
+            },
+            {
+              "text": "• Parallel run data compare using RECON tools",
+              "page_number": 45
+            }
+          ]
+        },
+        {
+          "tag": "Data Management Capabilities",
+          "content": [
+            {
+              "text": "We have implemented solutions for consolidation, enrichment and creation of gold copy for security and price data, and managing account and client reference data. Our solution involves implementing validations and hierarchical rules that helps client for portfolio valuations and trade processing.",
+              "page_number": 45
+            }
+          ]
+        },
+        {
+          "tag": "Security Data Management Landscape:",
+          "content": [
+            {
+              "text": "© Hexaware Technologies Limited. All rights reserved. 45",
+              "page_number": 45
+            }
+          ]
+        },
+        {
+          "tag": "Investment Data Management Capabilities",
+          "content": [
+            {
+              "text": "© Hexaware Technologies Limited. All rights reserved. 46",
+              "page_number": 46
+            }
+          ]
+        },
+        {
+          "tag": "Pricing Capabilities:",
+          "content": [
+            {
+              "text": "• Expertise with pricing data feeds from different vendors including Bloomberg, IDC, WM/Reuters, IDL, IDSI, Muller, Scotia, Lehman and MarkIT.",
+              "page_number": 47
+            },
+            {
+              "text": "• Handling pricing information for different Asset Classes including equities, Fixed Income, ABS, CMBS, © Hexaware Technologies Limited. All rights reserved. 47",
+              "page_number": 47
+            }
+          ]
+        },
+        {
+          "tag": "Why Data Quality?",
+          "content": [
+            {
+              "text": "Irrelevant or unneeded information decreases operational efficiency and leads to dire drills, rework and bad business decisions. A data warehouse may fail if users do not trust the quality of the information it contains. The integrity of the information in most data warehouse projects today is often unclear, ill- defined and suspicious.",
+              "page_number": 48
+            }
+          ]
+        },
+        {
+          "tag": "7 Underlying Technology factors that result in DQ pains",
+          "content": [
+            {
+              "text": "Incorrect Data, Insufficient Data, Invalid Data, Duplicate customer data, Lack of validation routines, Mismatch of Syntax and Formats, Source system changes",
+              "page_number": 48
+            }
+          ]
+        },
+        {
+          "tag": "The Hexaware Advantage",
+          "content": [
+            {
+              "text": "• Proven methodology for Data Quality Improvement using Six Sigma Techniques",
+              "page_number": 48
+            },
+            {
+              "text": "• More than 30 person years of Hexaware experience on data quality products",
+              "page_number": 48
+            },
+            {
+              "text": "• Business level partnership with SAS; Data Flux (A SAS DQ tool) used extensively in many client projects",
+              "page_number": 48
+            },
+            {
+              "text": "• More than 25 Six Sigma projects executed across diverse functional areas",
+              "page_number": 48
+            },
+            {
+              "text": "• Use of proprietary tools such as Data Certifier and Data Profiler",
+              "page_number": 48
+            },
+            {
+              "text": "• Data Certifier: Certifies the data in tables and can validate the Business Rules specified by the users Data Profiler: A tool that profiles all the three aspects of data viz. Content, Structure and",
+              "page_number": 48
+            }
+          ]
+        },
+        {
+          "tag": "Relationship",
+          "content": [
+            {
+              "text": "Hexaware’s Methodology Hexaware’s Six Sigma Data Quality (SSDQ) methodology is a comprehensive approach based upon the Six Sigma framework, which ensures that client requirements / processes are fully understood, defined, mapped and implemented as per the requirements. The framework is a collaborative one with BI landscape and Six Sigma Methodology. This SSDQ Methodology developed based on both Six Sigma’s",
+              "page_number": 48
+            },
+            {
+              "text": "Define Measure Analyze Improve Control (DMAIC) and Define Measure Analyze Design & Validate (DMADV) frameworks to accommodate new and existing BI systems and will be implemented based on client’s requirements. At every stage of the framework, structured tollgate reviews with clients/ business users are conducted to ensure that the existing process is understood clearly and the deliverables / output of each phase are targeted towards the final objective. This approach ensures that © Hexaware Technologies Limited. All rights reserved. 48",
+              "page_number": 48
+            }
+          ]
+        },
+        {
+          "tag": "4 Ds of Hexaware Data Quality",
+          "content": [
+            {
+              "text": "• Data Certifier (Hexaware’s Proprietary tool) - for certifying incoming data",
+              "page_number": 49
+            },
+            {
+              "text": "• Data Profiler (Hexaware’s Proprietary tool) - for profiling incoming data",
+              "page_number": 49
+            },
+            {
+              "text": "• DART (Hexaware’s Proprietary tool) - For code review and sanitizing Data Integration",
+              "page_number": 49
+            },
+            {
+              "text": "• Data Flux - Experience in executing projects on SAS Data Flux 5 ways Hexaware helps improve data Data Profiling, Data Quality improvement, Data Integration, Data Enrichment (Cleansing, Parsing,",
+              "page_number": 49
+            }
+          ]
+        },
+        {
+          "tag": "1. A Microfinance organization (on SAS Data Flux)– negative duplicate customer, non performing",
+          "content": [
+            {
+              "text": "assets, integration of existing systems",
+              "page_number": 49
+            }
+          ]
+        },
+        {
+          "tag": "2. A Global Telecom major ( on SAS Data Flux)–identify fraud, blacklist default customers and",
+          "content": [
+            {
+              "text": "integration of billing and POS systems",
+              "page_number": 49
+            }
+          ]
+        },
+        {
+          "tag": "3. A Global Insurance major ( on Informatica custom built)– identify data perspective on risk and",
+          "content": [
+            {
+              "text": "customer aspects",
+              "page_number": 49
+            }
+          ]
+        },
+        {
+          "tag": "4. A Banking product company– Structural ( column & Table profiling)/ Data Discovery",
+          "content": [
+            {
+              "text": "(standardization/Frequency/ & DQ rules) and Relational Discovery( Relation between disparate data)",
+              "page_number": 49
+            },
+            {
+              "text": "5. World’s largest mining company – Extensive usage of Tools for sanitizing ETL and Data Integration using XMen",
+              "page_number": 49
+            }
+          ]
+        },
+        {
+          "tag": "6. An eminent security custodian - Credit Risk data quality project",
+          "content": [
+            {
+              "text": "© Hexaware Technologies Limited. All rights reserved. 49",
+              "page_number": 49
+            }
+          ]
+        },
+        {
+          "tag": "Wealth Management Capabilities",
+          "content": [
+            {
+              "text": "The Wealth Management practice offers accelerated, end-to-end solutions to support the key transformation imperatives at today’s wealth advisory firm. Hexaware has experts rich in industry experience and expertise who work with wealth management firms to address these challenges. Ability to offer a range of investment products including Deposits, Funds, Fixed Income, Equity & Equity linked products, Forex, Derivatives and Structured Products.",
+              "page_number": 50
+            },
+            {
+              "text": "Our solution domain ranges from Pre-trade to Post-Trade covering front office, middle office and back office operations. We aim at effectively improve Order Routing Systems, providing high-speed connectivity and managing operational risks.",
+              "page_number": 50
+            },
+            {
+              "text": "Hexaware has over a decade of experience in providing re-engineering services thereby transforming the legacy systems into high-performance based solutions. Our solutions are developed in latest architecture and build with modern and proven tools and technologies.",
+              "page_number": 50
+            },
+            {
+              "text": "Hexaware has experienced Domain Specialists, Consultants and Project Managers in Asset Management Practice and worked with Leading Global Wealth Managers. Hexaware overall Strong domain focus on the wealth management competency is as follows:",
+              "page_number": 50
+            }
+          ]
+        },
+        {
+          "tag": "Average",
+          "content": [
+            {
+              "text": "© Hexaware Technologies Limited. All rights reserved. 50",
+              "page_number": 50
+            }
+          ]
+        },
+        {
+          "tag": "Wealth Management Experience",
+          "content": [
+            {
+              "text": "Multi Bank Holding Company Based in North America The Multi Bank Holding Company provides services in the following areas: ‘Investment Management’, ‘Asset & Fund Administration’ and ‘Fiduciary & Banking Solutions’. Their clients include corporations, institutions and affluent individuals worldwide. It has 85 offices in 18 US states and12 locations in North",
+              "page_number": 51
+            },
+            {
+              "text": "America, Europe and the Asia-Pacific region.",
+              "page_number": 51
+            }
+          ]
+        },
+        {
+          "tag": "Business Need",
+          "content": [
+            {
+              "text": "Provide one stop solution for the Wealth Management clients. The main purpose of this application is to calculate the individual`s Net worth and provide access to both Internal and External Users.",
+              "page_number": 51
+            }
+          ]
+        },
+        {
+          "tag": "Service Offerings",
+          "content": [
+            {
+              "text": "Developed and Customized Wealth Management Portal for the Client to address the Business Need",
+              "page_number": 51
+            }
+          ]
+        },
+        {
+          "tag": "Portal Key Statistics",
+          "content": [
+            {
+              "text": "• No. of Clients / Families using WP – 5000 +",
+              "page_number": 51
+            },
+            {
+              "text": "• No. of Portfolios / Accounts – 30,000+",
+              "page_number": 51
+            },
+            {
+              "text": "• Average Hits per day – 7000+",
+              "page_number": 51
+            },
+            {
+              "text": "• Data sourced thru 12 systems; nightly batch process",
+              "page_number": 51
+            },
+            {
+              "text": "• Highly optimized loaders / interfaces to complete a short batch window in time for start of Business day",
+              "page_number": 51
+            }
+          ]
+        },
+        {
+          "tag": "• Online Data Access",
+          "content": [
+            {
+              "text": "▪ Designed as a financial management application for meeting the unique custody, reporting, investment, and financing needs of wealthy individuals and families ▪ Core purpose of the this application is to calculate an individual’s net worth ▪ WP collects data through Aggregation and Transaction ▪ Can be accessed by both internal and external users",
+              "page_number": 51
+            }
+          ]
+        },
+        {
+          "tag": "• Key Features",
+          "content": [
+            {
+              "text": "▪ Consolidated Accounting and Tax Reporting © Hexaware Technologies Limited. All rights reserved. 51",
+              "page_number": 51
+            }
+          ]
+        },
+        {
+          "tag": "▪ Data Aggregation",
+          "content": [
+            {
+              "text": "© Hexaware Technologies Limited. All rights reserved. 52",
+              "page_number": 52
+            }
+          ]
+        },
+        {
+          "tag": "Proprietary Tools",
+          "content": [
+            {
+              "text": "Hexaware has leveraged its AM capabilities and experience to build tools for helping asset managers to address technological challenges. VERZOENEN– (Reconciliation Tool for pre-defined business rules): “Verzoenen” is a reconciliation tool.",
+              "page_number": 53
+            },
+            {
+              "text": "It reconciles two given files on pre-defined business rules. BELVA – (Data Governance Tool): Is a Meta Data summit for Investment Business Information & comes with precise definition of Business Elements spanning across Investment Management domain space & across enterprise wide systems.",
+              "page_number": 53
+            },
+            {
+              "text": "BMS – (Billing Management Tool): The key features are Hierarchic Model, Flexible Fee Definition & Presentment, Account Aggregation, Billing Segments and Cash Flow Upload from Portfolio Accounting System, Custodian Balances, and Audit & Security.",
+              "page_number": 53
+            },
+            {
+              "text": "Wealth Director – (Solution for Wealth Management): “Wealth Director” comprehensive wealth management product helps Financial Advisors manage lifetime assets of High Net worth Clients in the proprietary or ASP model. The features include contact management, profile capture, proposal submission, financial planning encompassing Investments, Insurance, Education, Retirement, Estate and",
+              "page_number": 53
+            }
+          ]
+        },
+        {
+          "tag": "Tax Planning.",
+          "content": [
+            {
+              "text": "© Hexaware Technologies Limited. All rights reserved. 53",
+              "page_number": 53
+            }
+          ]
+        },
+        {
+          "tag": "Verzoenen",
+          "content": [
+            {
+              "text": "Reconciliation plays a major role in the areas of Pre and Post Trade Validations, Position Management, Confirmations, Cash Management, Payment Processing, GL Accounting, and Back Office Settlements. As the businesses grow, organizations frequently migrate to newer systems or integrate multiple legacy systems into newer applications. This initiates a complex scheme of data validation and certification of complete business data transformation into the new system.",
+              "page_number": 54
+            },
+            {
+              "text": "Added to this complexity are industry process changes and regulatory compliance changes that end up in product upgrades of existing implemented systems.",
+              "page_number": 54
+            }
+          ]
+        },
+        {
+          "tag": "Source Data Management",
+          "content": [
+            {
+              "text": "• Multiple input file format definition with options for manual entry or bulk upload.",
+              "page_number": 54
+            },
+            {
+              "text": "• Pre-process such as data cleaning and sub-totaling can be done prior to upload.",
+              "page_number": 54
+            }
+          ]
+        },
+        {
+          "tag": "Data Pairing Definition",
+          "content": [
+            {
+              "text": "• Ability to do manual entry / upload metadata definitions for new file formats for comparison.",
+              "page_number": 54
+            },
+            {
+              "text": "• Intuitive UI for pairing fields of the data set to a common recon format through ▪ Ready to use transformation rules with options for custom rules. ▪ X Ref tables for cross validation.",
+              "page_number": 54
+            }
+          ]
+        },
+        {
+          "tag": "Recon Definition",
+          "content": [
+            {
+              "text": "• Define flexible parameters for recon key formation and field level matching.",
+              "page_number": 54
+            },
+            {
+              "text": "• Capable of defining sequence of recursive recon.",
+              "page_number": 54
+            },
+            {
+              "text": "• Options for matching tolerances by amount, %, or range.",
+              "page_number": 54
+            }
+          ]
+        },
+        {
+          "tag": "Reconciliation Process",
+          "content": [
+            {
+              "text": "• Online / offline scheduled recon process for identifying matches, mismatches, and discrepant data.",
+              "page_number": 54
+            },
+            {
+              "text": "• Multiple level of recursive reconciliations based on earlier level mismatch data.",
+              "page_number": 54
+            },
+            {
+              "text": "• Ability to refine the results by changing recon parameters and rerun reconciliations. © Hexaware Technologies Limited. All rights reserved. 54",
+              "page_number": 54
+            }
+          ]
+        },
+        {
+          "tag": "Reporting",
+          "content": [
+            {
+              "text": "• Flexible Report Builder with predefined set of Mismatch Analysis, Recon Performance & MIS.",
+              "page_number": 55
+            },
+            {
+              "text": "• Options for the user to customize standard reports or create custom reports.",
+              "page_number": 55
+            },
+            {
+              "text": "• Ability to save report filter data profile for rerun of report at later time.",
+              "page_number": 55
+            }
+          ]
+        },
+        {
+          "tag": "About Client",
+          "content": [
+            {
+              "text": "Client is a leading provider of investment management, asset and fund administration, fiduciary and banking solutions for corporations, institutions and affluent individuals worldwide. A financial holding company based in North America, has a network of 85 offices in 18 U.S. states, and has international offices in North America, Europe, the Middle East and the Asia-Pacific region.",
+              "page_number": 55
+            },
+            {
+              "text": "Execution Model: Onsite and Offshore.",
+              "page_number": 55
+            }
+          ]
+        },
+        {
+          "tag": "Project Objectives",
+          "content": [
+            {
+              "text": "The objective of this project is to provide an automated solution for Corporate Transitions, Conversions, TBA and Valuation Reporting of Fund Accounting Team for the reconciliation of data based upon defined business rules for various events. Reconciliation tool must eliminates dependencies on excel macros and standardizes the reconciliation process across both partner groups.",
+              "page_number": 55
+            }
+          ]
+        },
+        {
+          "tag": "Key Project Requirements",
+          "content": [
+            {
+              "text": "The client specific project requirements for Verzoenen implementation are as below:",
+              "page_number": 55
+            },
+            {
+              "text": "• The reconciliation tool should reconcile data between prior custodian and internal system data using a pair and compare methodology.",
+              "page_number": 55
+            },
+            {
+              "text": "• The tool must have the capability to remove special characters from asset identifiers fields such as SEDOL/ISIN/CUSIP prior to running Reconciliation.",
+              "page_number": 55
+            },
+            {
+              "text": "• The tool should have the capability to do calculations for missing data using a unit price, a market price, or an FX rate.",
+              "page_number": 55
+            },
+            {
+              "text": "• When there is more than one entry posted into Internal system that adds up to one entry from the prior custodian, there needs to be ability to subtotal the same assets for each account.",
+              "page_number": 55
+            },
+            {
+              "text": "• The tool should perform at least a two level (but not limited to two) matching process between prior custodian and Internal System data based on identifier.",
+              "page_number": 55
+            },
+            {
+              "text": "• The unmatched data should appear on a screen where they can be matched from the prior custodian to internal system data manually.",
+              "page_number": 55
+            },
+            {
+              "text": "• The tool should have the ability to customize the output as reported. © Hexaware Technologies Limited. All rights reserved. 55",
+              "page_number": 55
+            }
+          ]
+        },
+        {
+          "tag": "Prior Custodian Data",
+          "content": [
+            {
+              "text": "Prior custodian data are custodial system data for Transitions, Conversions, TBA and Valuation Reporting modules.",
+              "page_number": 56
+            }
+          ]
+        },
+        {
+          "tag": "Internal System Data",
+          "content": [
+            {
+              "text": "These are data for Transitions, Conversions, TBA and Valuation Reporting coming from Client’s Internal",
+              "page_number": 56
+            }
+          ]
+        },
+        {
+          "tag": "System.",
+          "content": [
+            {
+              "text": "Currently, client performs reconciliation between prior custodian data and internal system data using the following methods:",
+              "page_number": 56
+            },
+            {
+              "text": "• An Excel pivot table with a True/False methodology, or",
+              "page_number": 56
+            },
+            {
+              "text": "• Manually auditing client records using a tic and tie methodology or",
+              "page_number": 56
+            }
+          ]
+        },
+        {
+          "tag": "• Excel Macros.",
+          "content": [
+            {
+              "text": "Challenges in the Current Process The challenges faced by the client during current reconciliation process are given below:",
+              "page_number": 56
+            },
+            {
+              "text": "• Manual reconciliation leads to huge human errors and consumes more time.",
+              "page_number": 56
+            },
+            {
+              "text": "• There is no uniformity of reconciliation process followed between different business partners.",
+              "page_number": 56
+            },
+            {
+              "text": "• Excel pivot table or Excel Macros are not flexible to handle changes in reconciliation parameters.",
+              "page_number": 56
+            },
+            {
+              "text": "• Due to varying settlement time zones across location throughout the calendar month, the coordinator needs to continually reformat the pivot table to include new settlements.",
+              "page_number": 56
+            },
+            {
+              "text": "• Excel macros are not completely reliable, and it is not technically supported by bank.",
+              "page_number": 56
+            },
+            {
+              "text": "• Excel macros can be easily tampered which results in its functional failure.",
+              "page_number": 56
+            },
+            {
+              "text": "• The business user performs repeated reconciliation to ensure the accuracy of data which is also time-consuming. Hexaware’s Contribution With Technical and Business expertise in the Reconciliation space, Hexaware had been part of implementing the Tool in several ways such as,",
+              "page_number": 56
+            },
+            {
+              "text": "• Requirement gathering from various Business Users.",
+              "page_number": 56
+            },
+            {
+              "text": "• Evaluation and identification of available options to meet Clients business need.",
+              "page_number": 56
+            },
+            {
+              "text": "• Recommendation of suitable reconciliation solution.",
+              "page_number": 56
+            },
+            {
+              "text": "• Customization of Verzoenen tool as per client business requirements. © Hexaware Technologies Limited. All rights reserved. 56",
+              "page_number": 56
+            }
+          ]
+        },
+        {
+          "tag": "Project Work Flow",
+          "content": [
+            {
+              "text": "The reconciliation process consists of the following levels:",
+              "page_number": 57
+            }
+          ]
+        },
+        {
+          "tag": "Uploading Data",
+          "content": [
+            {
+              "text": "Prior custodian Data and Internal system data are uploaded into Verzoenen through excel.",
+              "page_number": 57
+            }
+          ]
+        },
+        {
+          "tag": "Data Cleaning & Validation",
+          "content": [
+            {
+              "text": "Prior custodian and internal system data are uploaded into Verzoenen Verzoenen performs data cleaning and validation activities such as",
+              "page_number": 57
+            },
+            {
+              "text": "• Special Characters removal",
+              "page_number": 57
+            },
+            {
+              "text": "• Missing data calculations",
+              "page_number": 57
+            },
+            {
+              "text": "• Subtotalling of multiple records of same account Sometimes Prior custodian and internal system data come with special characters/junk characters in key fields, such as SEDOL/ISIN/CUSIP, while extracting from their respective systems.",
+              "page_number": 57
+            },
+            {
+              "text": "The Verzoenen tool removes such special characters while uploading into the system and keeps clean data ready for actual reconciliation. Conversions, Transitions and TBA team’s prior custodian/internal system data also contain missing data in columns such as",
+              "page_number": 57
+            }
+          ]
+        },
+        {
+          "tag": "• Local Gross Income",
+          "content": [
+            {
+              "text": "Verzoenen perform calculations if this column data are missing using formulas such as MARKET VALUE + ACCRUALS = TOTAL MARKET VALUE and calculated values are entered. That is, the MARKET VALUE column data will be added to ACCRUALS column data and will be filled in TOTAL MARKET VALUE column.",
+              "page_number": 57
+            },
+            {
+              "text": "The internal system data will also contain more than one record for the same account that can add up to single record. The Verzoenen tool will identify the records based on defined subtotaling keys and add all similar records of same account into one record which is then used for reconciliation with prior custodian data.",
+              "page_number": 57
+            },
+            {
+              "text": "All the above data cleaning and validation process are done as part of uploading process and cleaned and validated records are kept ready for reconciliation. © Hexaware Technologies Limited. All rights reserved. 57",
+              "page_number": 57
+            }
+          ]
+        },
+        {
+          "tag": "Multi-Level Matching (Auto Recon)",
+          "content": [
+            {
+              "text": "Once the user initiates the reconciliation process, the system automatically tries to match records. First, recon keys are generated based keys defined in the system. This is called level 1 recon key. If recon keys of prior custodian data are matching with internal system data, then it is treated as Matched Records. If recon keys are not matching, the system creates level 2 recon keys which are defined. If this recon key matches for prior custodian data & internal system data, then it is treated as Matched Records.",
+              "page_number": 58
+            },
+            {
+              "text": "Similarly, this reconciliation process is repeated by the system based on number of level of recon keys defined. At every level of reconciliation process, the records for which recon keys are matching but other column data are not matching based on parameters such as tolerance check, compare check, round off check, etc., then it is treated as Unmatched Records. The user correct these data and upload once again and run the reconciliation process to move this records from unmatched to matched status.",
+              "page_number": 58
+            },
+            {
+              "text": "Those records for which recon keys are not matching, they are treated as Orphan Records. The records which are having similar recon keys are treated as Duplicate Records. Generation of Matched, Unmatched, Orphans and Duplicate Records",
+              "page_number": 58
+            },
+            {
+              "text": "Once reconciliation process is completed, the system creates Matched, Unmatched, Orphans and",
+              "page_number": 58
+            }
+          ]
+        },
+        {
+          "tag": "Orphan Matching (Manual Recon)",
+          "content": [
+            {
+              "text": "The Orphan and Duplicate records of prior custodian and internal system data are manually matched using ad hoc recon keys which are specified by the users. During this process, the system creates the recon keys based on keys defined for internal system record and overwrite the recon keys of prior custodian record.",
+              "page_number": 58
+            },
+            {
+              "text": "Now, on rerunning the reconciliation process, the recon keys of prior custodian and internal system data matches and all this orphan records move to Matched status. Reports Generation (Standard and Custom Reports)",
+              "page_number": 58
+            },
+            {
+              "text": "Once the reconciliation process is over, the user generates reports for Matched, Unmatched and Orphan Records. These are Standard Reports that are available to the users instantly. The users also have the option to generate reports based on various column parameters of prior custodian and internal system records that are used for their analysis purpose using expression builder, Filter and Sort configuration. These are called Custom Reports.",
+              "page_number": 58
+            },
+            {
+              "text": "All reports can be exported to excel files and can be; directed to any client’s local printers. © Hexaware Technologies Limited. All rights reserved. 58",
+              "page_number": 58
+            }
+          ]
+        },
+        {
+          "tag": "Belva",
+          "content": [
+            {
+              "text": "As an Investment Management enterprise grows rapidly or expands across multiple business lines or companies, the number of disparate systems, sub-units & interfaces multiply. This leads to the same business data existing in different state/ format/ consistency across systems.",
+              "page_number": 59
+            },
+            {
+              "text": "This needs a central repository to track and trace business data across multiple systems and identify the transformations and links. Such a system forces the organization to specify and delineate the data flow between various systems thru a centralized data store.",
+              "page_number": 59
+            }
+          ]
+        },
+        {
+          "tag": "Overview",
+          "content": [
+            {
+              "text": "• Belva is a Meta data summit for investment business.",
+              "page_number": 59
+            },
+            {
+              "text": "• Belva captures how the business elements are represented in multiple systems across the enterprise.",
+              "page_number": 59
+            },
+            {
+              "text": "• Belva also visualizes the end-to-end flow of an investment data during the lifecycle of the transaction across system.",
+              "page_number": 59
+            }
+          ]
+        },
+        {
+          "tag": "Data Dictionary",
+          "content": [
+            {
+              "text": "• Mapping of Data Elements across multiple systems",
+              "page_number": 59
+            },
+            {
+              "text": "• Data Elements linked by a common Business Element Preloaded Repository of",
+              "page_number": 59
+            },
+            {
+              "text": "• Business Element Definitions applicable to Investment Management Industry",
+              "page_number": 59
+            },
+            {
+              "text": "• Data Elements of standard products Repository for",
+              "page_number": 59
+            },
+            {
+              "text": "• Specification for Data Migration",
+              "page_number": 59
+            },
+            {
+              "text": "• Specification for Data Uploading",
+              "page_number": 59
+            }
+          ]
+        },
+        {
+          "tag": "Features",
+          "content": [
+            {
+              "text": "• Upload/Download capabilities – For data definitions of products, spreadsheets, etc.",
+              "page_number": 59
+            },
+            {
+              "text": "• Comprehensive Cross-referencing against multiple systems. © Hexaware Technologies Limited. All rights reserved. 59",
+              "page_number": 59
+            }
+          ]
+        },
+        {
+          "tag": "Key Features",
+          "content": [
+            {
+              "text": "• Individual/block level data upload.",
+              "page_number": 60
+            },
+            {
+              "text": "• Ability to link system elements based on their business definitions.",
+              "page_number": 60
+            },
+            {
+              "text": "• A view on end-to-end mapping of business data across systems.",
+              "page_number": 60
+            },
+            {
+              "text": "• Ability to define Extract, transformation load rules.",
+              "page_number": 60
+            },
+            {
+              "text": "• Ability to add transformation tables for mapping.",
+              "page_number": 60
+            },
+            {
+              "text": "• Handling of multiple versions / upgrades of a system and its mappings.",
+              "page_number": 60
+            },
+            {
+              "text": "• Definition of central repository and its inflows and outflows can be setup inherently.",
+              "page_number": 60
+            }
+          ]
+        },
+        {
+          "tag": "Framework Features",
+          "content": [
+            {
+              "text": "• Flexible user access definition.",
+              "page_number": 60
+            },
+            {
+              "text": "• Framework on data and GUI screens.",
+              "page_number": 60
+            },
+            {
+              "text": "• Structured report generation.",
+              "page_number": 60
+            },
+            {
+              "text": "• Generic search/lookup/print.",
+              "page_number": 60
+            },
+            {
+              "text": "• User access allows creation of roles/ groups for a business user.",
+              "page_number": 60
+            },
+            {
+              "text": "• Provides an ‘Export data’ high speed utility that enables the user to quickly extract the data from the tables in the system either for processing or for future usage of the data.",
+              "page_number": 60
+            }
+          ]
+        },
+        {
+          "tag": "Analysis Reports",
+          "content": [
+            {
+              "text": "• Detailed view of Business Elements and its mapped report elements",
+              "page_number": 60
+            },
+            {
+              "text": "• Detailed view of used and unused system data for reporting",
+              "page_number": 60
+            },
+            {
+              "text": "• Detailed view of critical Business Elements in terms of report usage",
+              "page_number": 60
+            },
+            {
+              "text": "• Matrix view of end-to-end mapping a report generation from multiple systems",
+              "page_number": 60
+            },
+            {
+              "text": "• Detailed and Graphical representation of BE mapping status",
+              "page_number": 60
+            }
+          ]
+        },
+        {
+          "tag": "Mapping Transformation",
+          "content": [
+            {
+              "text": "Detailed view of ETL and XReference tables used in Report Elements mapping",
+              "page_number": 60
+            }
+          ]
+        },
+        {
+          "tag": "Mapping Tree View",
+          "content": [
+            {
+              "text": "Tree view of BE and end-to-end mapping between source and target",
+              "page_number": 60
+            }
+          ]
+        },
+        {
+          "tag": "Report Catalog",
+          "content": [
+            {
+              "text": "• Displays the total number of available reports in systems",
+              "page_number": 60
+            },
+            {
+              "text": "• Tree view of the reports and the categorization © Hexaware Technologies Limited. All rights reserved. 60",
+              "page_number": 60
+            }
+          ]
+        },
+        {
+          "tag": "Business Managers",
+          "content": [
+            {
+              "text": "• Unified view of business data across multiple systems.",
+              "page_number": 61
+            },
+            {
+              "text": "• Clear definition of possible values and transitions for an element.",
+              "page_number": 61
+            },
+            {
+              "text": "• Load of educating technical users reduced",
+              "page_number": 61
+            }
+          ]
+        },
+        {
+          "tag": "Technology Managers",
+          "content": [
+            {
+              "text": "• Single repository for all the migration and import specifications.",
+              "page_number": 61
+            },
+            {
+              "text": "• Dependency on Persons with in-depth knowledge reduced due to creation of repository of transitions.",
+              "page_number": 61
+            },
+            {
+              "text": "• Handling of version updates made very easy and transparent. Billing Management System (BMS)",
+              "page_number": 61
+            }
+          ]
+        },
+        {
+          "tag": "Environment",
+          "content": [
+            {
+              "text": "BMS is designed to obtain basic account and balances information from one or more underlying portfolio accounting systems. BMS will provide for maintenance of additional billing related information, and for doing all the processing required to perform accruals, calculate invoices, review and release invoices, and to create extracts to accounting and AUM type of systems.",
+              "page_number": 61
+            }
+          ]
+        },
+        {
+          "tag": "Operating Cycle",
+          "content": [
+            {
+              "text": "© Hexaware Technologies Limited. All rights reserved. 61",
+              "page_number": 61
+            }
+          ]
+        },
+        {
+          "tag": "BMS uploads new account information on a daily",
+          "content": [
+            {
+              "text": "BMS uploads new account information on a daily basis. All account balances are month-end balances. Account balances for any given month can be uploaded many times – initially at the month-end itself, and subsequently if there are any changes to the balance. BMS also provides for uploading balances as “provisional” balances, and then subsequently uploading a “final” balance that has been reviewed and Once the basic account information has been uploaded to BMS, additional billing parameters can be entered directly into BMS in the form of billing rules. These rules define the calculation and billing frequency, in-advance or in-arrears billing, the asset bases (e.g. billing based on period starting assets, ending assets, or different flavors of average asset balance), minimum and maximum billing limits, discounts, and various other parameters that define the billing requirements. BMS then provides functionalities to manage both the monthly accruals process as well as the billing process. It provides for auto generation and release of invoices at scheduled periods, selectively © Hexaware Technologies Limited. All rights reserved. 62",
+              "page_number": 62
+            }
+          ]
+        },
+        {
+          "tag": "Functional Architecture",
+          "content": [
+            {
+              "text": "The following schematic provides a high-level overview of the BMS design:",
+              "page_number": 63
+            }
+          ]
+        },
+        {
+          "tag": "Key Features",
+          "content": [
+            {
+              "text": "BMS has the following key features:",
+              "page_number": 63
+            }
+          ]
+        },
+        {
+          "tag": "Hierarchic Model",
+          "content": [
+            {
+              "text": "BMS supports definition of an ACCOUNT, PORTFOLIO, PORTFOLIO-SEGMENT, CUSIP, and TAX-LOT. All balances are stored at the portfolio-segment level, and lower level balances at the cusip or tax-lot level are only uploaded if they are needed for the billing calculations. (Common cases are where certain cusips must be excluded because they are not actively managed, or where mutual funds sponsored by the investment manager have to be backed out to avoid double- billing the clients).",
+              "page_number": 63
+            },
+            {
+              "text": "Billing rules can be defined at the client, account, or the portfolio level. The rule applies to all entities © Hexaware Technologies Limited. All rights reserved. 63",
+              "page_number": 63
+            }
+          ]
+        },
+        {
+          "tag": "Account Aggregation",
+          "content": [
+            {
+              "text": "BMS provides supports definition of a RELATIONSHIP that links multiple accounts. Billing rules can be defined at the relationship level also, and BMS will aggregate assets across accounts for the purposes of determining the appropriate billing rate. This allows customers, whether institutional or private client, to pool their assets to obtain a more beneficial billing rate.",
+              "page_number": 64
+            }
+          ]
+        },
+        {
+          "tag": "Billing Segments",
+          "content": [
+            {
+              "text": "BMS allows upload of portfolio balances by segment. Therefore, BMS provides flexibilities such as excluding CASH from the billable assets, or in applying certain functions only to the EQUITIES portion of the portfolio, and so on.",
+              "page_number": 64
+            }
+          ]
+        },
+        {
+          "tag": "Cash Flows",
+          "content": [
+            {
+              "text": "BMS allows upload of cash flow information (contributions and withdrawals) from the underlying portfolio accounting system. Portfolios can be marked to reflect the impact of these cash flows on the invoice in multiple ways. An account can be marked to always adjust for cash flows, to never adjust for cash flows, or to selectively adjust only if the cash flows exceed a defined threshold. All system adjustments are notified via work-flow to the concerned account owner for review and approval prior to release of the invoice.",
+              "page_number": 64
+            }
+          ]
+        },
+        {
+          "tag": "Custodial Balances",
+          "content": [
+            {
+              "text": "BMS allows data entry of account balances as reported by the custodian. The account can be set up to calculate bills based on these balances rather than on the balances uploaded from the portfolio accounting system.",
+              "page_number": 64
+            },
+            {
+              "text": "Audit and Security BMS provides for a flexible setup of users and groups, and allows different access levels to each group © Hexaware Technologies Limited. All rights reserved. 64",
+              "page_number": 64
+            }
+          ]
+        },
+        {
+          "tag": "Overview",
+          "content": [
+            {
+              "text": "Wealth DirectorTM helps Financial Advisors manage lifetime assets of high net worth Clients with ease. WD provides accessibility to both Financial Advisors and Individual Investors across offices worldwide.",
+              "page_number": 65
+            },
+            {
+              "text": "Wealth DirectorTM gathers information of all assets, liabilities and products of the client and applies this information to the customer's lifestyle and events to create positive and profitable experiences for the clients. In addition to the above, with the aim of better serving high net worth clients, it enables definitions of sophisticated asset allocation models and risk management technologies used by the big financial houses. © Hexaware Technologies Limited. All rights reserved. 65",
+              "page_number": 65
+            }
+          ]
+        },
+        {
+          "tag": "Key Features",
+          "content": [
+            {
+              "text": "• Captures prospective client details, portfolio and risk profile",
+              "page_number": 66
+            },
+            {
+              "text": "• Recommends market segment specific and risk specific asset allocation",
+              "page_number": 66
+            },
+            {
+              "text": "• Recommends relevant Equity, Mutual Funds, Bonds etc. based on the predefined algorithms",
+              "page_number": 66
+            },
+            {
+              "text": "• Executes financial plan on approval by client",
+              "page_number": 66
+            },
+            {
+              "text": "• Gateways with banks, portfolio management systems, pricing vendors and other agencies. © Hexaware Technologies Limited. All rights reserved. 66",
+              "page_number": 66
+            }
+          ]
+        },
+        {
+          "tag": "• Document Management",
+          "content": [
+            {
+              "text": "• Enables single point contact for client",
+              "page_number": 67
+            },
+            {
+              "text": "• Supports client with specialists for each sector",
+              "page_number": 67
+            },
+            {
+              "text": "• Supports in-house/external Financial Advisors/Specialists",
+              "page_number": 67
+            }
+          ]
+        },
+        {
+          "tag": "Asset Classes Covered",
+          "content": [
+            {
+              "text": "Wealth DirectorTM proposes to capture of information and advisory agencies for the following segments.",
+              "page_number": 67
+            }
+          ]
+        },
+        {
+          "tag": "• Other Assets & Liabilities",
+          "content": [
+            {
+              "text": "• Cash Flows (income & expenses)",
+              "page_number": 67
+            }
+          ]
+        },
+        {
+          "tag": "Benefits",
+          "content": [
+            {
+              "text": "Wealth DirectorTM offers numerous benefits for global deployment of a centralized asset management solution. Some of the salient benefits include:",
+              "page_number": 67
+            }
+          ]
+        },
+        {
+          "tag": "For Clients",
+          "content": [
+            {
+              "text": "• Multiple revisions of risk profile is possible",
+              "page_number": 67
+            },
+            {
+              "text": "• Consolidated view of all their assets/cash flows",
+              "page_number": 67
+            },
+            {
+              "text": "• Umbrella services covering major products addition to tradable portfolio planning available.",
+              "page_number": 67
+            },
+            {
+              "text": "• Online access to returns, risks and recommendations for the entire spectrum of assets.",
+              "page_number": 67
+            },
+            {
+              "text": "• Safe, Reliable and Scalable",
+              "page_number": 67
+            }
+          ]
+        },
+        {
+          "tag": "For Business Users",
+          "content": [
+            {
+              "text": "• Online proposal generation",
+              "page_number": 67
+            },
+            {
+              "text": "• Multiple investment scenario analysis",
+              "page_number": 67
+            },
+            {
+              "text": "• Availability of advisory services and advisors to provide recommendations © Hexaware Technologies Limited. All rights reserved. 67",
+              "page_number": 67
+            }
+          ]
+        },
+        {
+          "tag": "Functional Architecture",
+          "content": [
+            {
+              "text": "Wealth Director is powered by ProFra (Hexaware’s proprietary framework for rapid product development), which makes it more robust and open for structured upgrades. ProFra supports dynamic menu formation, user access control, and generic tablets in home pages, flexible sort and filter conditions, specific lookup searches etc. ProFra provides print, email, document management, error handling and cache management services in an integrated manner.",
+              "page_number": 68
+            },
+            {
+              "text": "The product has the following major components:",
+              "page_number": 68
+            }
+          ]
+        },
+        {
+          "tag": "Core Engine",
+          "content": [
+            {
+              "text": "Core engine contains customizable modules which can work independently or work together to suit needs.",
+              "page_number": 68
+            }
+          ]
+        },
+        {
+          "tag": "Contact Tracker:",
+          "content": [
+            {
+              "text": "• This module handles the capture of contact info either manually or uploads from host systems and assigning, tracking and conversion of contact into a prospect by the FA. The system automatically generates a new user ID and password for the prospects.",
+              "page_number": 68
+            }
+          ]
+        },
+        {
+          "tag": "Profile Collator:",
+          "content": [
+            {
+              "text": "• This module enables either the prospect or FA to enter the investments, goals and personal information of client / dependants. It also has a dynamic risk profile questionnaire. This will build © Hexaware Technologies Limited. All rights reserved. 68",
+              "page_number": 68
+            }
+          ]
+        },
+        {
+          "tag": "Proposal Generator:",
+          "content": [
+            {
+              "text": "• This module generated the asset allocation proposal based on the profile of the client and on approval generates the individual product recommendation for the asset classes. It enables the individual specialists for each asset class to make / refine the recommendations. It enables the FA to co-ordinates the proposal and send the final plan to client for approval.",
+              "page_number": 69
+            }
+          ]
+        },
+        {
+          "tag": "Performance Tracker:",
+          "content": [
+            {
+              "text": "• This module tracks the assets of the client as per the approved asset allocation / product recommendation Benchmark. It tracks the deviation in terms of allocation or risk or return on the investment on a periodic basis. This gives a web based holistic view of the investment to the client at all times.",
+              "page_number": 69
+            }
+          ]
+        },
+        {
+          "tag": "Import / Export Gateways",
+          "content": [
+            {
+              "text": "Wealth Director™ uses its own default gateways for interactions with external system. This insulates the system from changes influenced by external systems and impacts on multiple customizations. The defined Gateways for imports and exports are listed below.",
+              "page_number": 69
+            }
+          ]
+        },
+        {
+          "tag": "Import Gateways",
+          "content": [
+            {
+              "text": "• Banking Systems – Day end balances of Savings / Money market accounts",
+              "page_number": 69
+            },
+            {
+              "text": "• Mutual funds – Net Asset Values",
+              "page_number": 69
+            },
+            {
+              "text": "• Pricing Vendors – Forex Rates, Equity / Bond Pricing",
+              "page_number": 69
+            }
+          ]
+        },
+        {
+          "tag": "• Portfolio Trading Systems – Trade Confirmations",
+          "content": [
+            {
+              "text": "• Portfolio Accounting Systems – New accounts, Client Holdings , client transactions",
+              "page_number": 69
+            }
+          ]
+        },
+        {
+          "tag": "Export Gateways",
+          "content": [
+            {
+              "text": "• Banking Systems – Funds Transfer between accounts",
+              "page_number": 69
+            },
+            {
+              "text": "• Portfolio Trading Systems – Orders arising out of portfolio tracking / mismatch",
+              "page_number": 69
+            },
+            {
+              "text": "• Portfolio Accounting System – Client Cash flows When interacting with Clients systems, WD expects the local system to deliver the data to the gateway in the CSV format for the specific gateway. If the Local system delivers the data in other format, the same need to be customized at additional cost. © Hexaware Technologies Limited. All rights reserved. 69",
+              "page_number": 69
+            }
+          ]
+        },
+        {
+          "tag": "Information Delivery Channels",
+          "content": [
+            {
+              "text": "• File services",
+              "page_number": 70
+            },
+            {
+              "text": "• Uploading documents in a secured location in the company servers",
+              "page_number": 70
+            },
+            {
+              "text": "• Uploading documents types such as ▪ .xls – MS Excel files, ▪ .doc – MS Word files, ▪ .pdf – Adobe Portable Document format, ▪ .jpg – Images, ▪ .txt – Generic text files",
+              "page_number": 70
+            },
+            {
+              "text": "• Storing the uploaded files under a directory specific to the prospect / client",
+              "page_number": 70
+            },
+            {
+              "text": "• Restricting unauthorized users to access / open the documents",
+              "page_number": 70
+            },
+            {
+              "text": "• Dynamic linking of documents to a related transaction for ease of reference",
+              "page_number": 70
+            }
+          ]
+        },
+        {
+          "tag": "Email Services",
+          "content": [
+            {
+              "text": "• The mails follow specified email patterns stored as templates.",
+              "page_number": 70
+            },
+            {
+              "text": "• Generation Options - Online or Batch",
+              "page_number": 70
+            },
+            {
+              "text": "• Option to specify",
+              "page_number": 70
+            }
+          ]
+        },
+        {
+          "tag": "▪ Sensitivity – Personal / Private / Confidential",
+          "content": [
+            {
+              "text": "▪ Bcc to a specified email –id ▪ Reply to for the FA for system generated mails",
+              "page_number": 70
+            }
+          ]
+        },
+        {
+          "tag": "Nitor",
+          "content": [
+            {
+              "text": "Nitor framework developed by Hexaware captures and maintains production support data, so that SLAs can be calculated, analysis done and reports can be derived out of the data captured. Nitor is web- based and intuitive. Customized reports/ graphs are useful for support analysis and system enhancements. © Hexaware Technologies Limited. All rights reserved. 70",
+              "page_number": 70
+            }
+          ]
+        },
+        {
+          "tag": "Batch Support Monitor.",
+          "content": [
+            {
+              "text": "• Ability to display online across the globe the current batch job status and projected Up-time for business start.",
+              "page_number": 71
+            },
+            {
+              "text": "• Ability to collate data for day-to-day batch execution and support analysis of jobs based on threshold limits and job history over a period.",
+              "page_number": 71
+            },
+            {
+              "text": "• This is achieved by the slickly designed modules, which are covered in detail in the following sections.",
+              "page_number": 71
+            }
+          ]
+        },
+        {
+          "tag": "Capture Master Data",
+          "content": [
+            {
+              "text": "• Company details, like name, location, contacts.",
+              "page_number": 71
+            },
+            {
+              "text": "• Projects details, like project name, billing type and company.",
+              "page_number": 71
+            },
+            {
+              "text": "• System details, like environment, version, project",
+              "page_number": 71
+            },
+            {
+              "text": "• Location details, like name and type of location i.e. maintenance/ development",
+              "page_number": 71
+            },
+            {
+              "text": "• Shifts details of all the locations",
+              "page_number": 71
+            },
+            {
+              "text": "• Feeds details to the System",
+              "page_number": 71
+            },
+            {
+              "text": "• Environment details like software and versions",
+              "page_number": 71
+            },
+            {
+              "text": "• common Issue of the project",
+              "page_number": 71
+            },
+            {
+              "text": "• SLA Maintenance details",
+              "page_number": 71
+            },
+            {
+              "text": "• The list value details for the system. Like List Value Master Code, List Value Details Code, List Value",
+              "page_number": 71
+            }
+          ]
+        },
+        {
+          "tag": "Job Setup",
+          "content": [
+            {
+              "text": "In Job Setup, the details captured are job name, description, Start time, End time, dependency details and also the criticality of the Job. Job Run Time will always be the difference between the Start Time and the End time of the job.",
+              "page_number": 71
+            }
+          ]
+        },
+        {
+          "tag": "Upload Production Data",
+          "content": [
+            {
+              "text": "© Hexaware Technologies Limited. All rights reserved. 71",
+              "page_number": 71
+            }
+          ]
+        },
+        {
+          "tag": "Product Log Data",
+          "content": [
+            {
+              "text": "User can view the Failed Job Status details for the given company, Project, Start date, End Date. User can view the report of failure jobs count in monthly wise, Monthly user requests, Severity Based open and closed requests for a given company, project, application and the date range.",
+              "page_number": 72
+            }
+          ]
+        },
+        {
+          "tag": "Critical Reports",
+          "content": [
+            {
+              "text": "The Critical job Reports is used to identify all the Completed, In Process and In Queue Jobs which are Critical in a particular Process Center.",
+              "page_number": 72
+            }
+          ]
+        },
+        {
+          "tag": "System Availability",
+          "content": [
+            {
+              "text": "User can track and view the details of missed systems like Stream, Start Time, End Time, Cut off Time, Delayed, Delay reason, etc. SLA Maintenance User can view the SLA details for the failed jobs in an Application like Availability, Response time and",
+              "page_number": 72
+            }
+          ]
+        },
+        {
+          "tag": "Feedback",
+          "content": [
+            {
+              "text": "The feedback for the resources can be uploaded through data upload option. The feedback details can be viewed through a report.",
+              "page_number": 72
+            }
+          ]
+        },
+        {
+          "tag": "Job Runtime History",
+          "content": [
+            {
+              "text": "The job status details monitoring can be done on daily basis can add and view through this report.",
+              "page_number": 72
+            }
+          ]
+        },
+        {
+          "tag": "Batch Job Status Monitor",
+          "content": [
+            {
+              "text": "The batch job status populates a Tree View report, used to identify all the Completed, In Process and In Queue Jobs, irrespective of their Criticality, for a particular Process Center. This Tree View also represents the Dependencies (if any) of the Jobs.",
+              "page_number": 72
+            }
+          ]
+        },
+        {
+          "tag": "Benefits",
+          "content": [
+            {
+              "text": "© Hexaware Technologies Limited. All rights reserved. 72",
+              "page_number": 72
+            }
+          ]
+        },
+        {
+          "tag": "Nitor framework is primarily used for application",
+          "content": [
+            {
+              "text": "Nitor framework is primarily used for application support, where status tracking of jobs running in the scheduler needs to be done. Analysis of the current batch jobs can be done to generate reports on job status for a specific period. The graphical representation of the reports helps in understanding which category of jobs fail or do not meet tolerance limits. Tracking of job dependencies and reasons for delay can be done through the rich reports of Nitor. Job failures based on feeds can also be tracked. One of the advantages of Nitor is the ability to store historical job status details. Nitor’s Value-add • All job details can be fetched from the database, and every job has a unique identification, which enables tracking. • Failure job details can be tracked which can provide an insight into the reason of job failure • With Nitor the critical users can be given access to Job status, which can facilitate corrective action without time delay • Jobs that have crossed the threshold/tolerance limits are reported separately • Jobs that have been successful according to the status will be checked for validity based on size/no. • Analysis of the frequently failing critical and non critical jobs for a specified duration, pro-actively, giving the users the advantage • Reports on failed critical and non critical jobs • Graphical reports ensure quick analysis • Reports can be exported to excel or as pdf files About ProFra ProFra (Proprietary Framework for Rapid Product Development) - is developed by Hexaware has a workable framework towards creating an instant base for building any product. ProFra supports dynamic menu formation, user access control, flexible sort and filter conditions, generic lookup searches and hosts print, email, document management, error handling and cache management © Hexaware Technologies Limited. All rights reserved. 73",
+              "page_number": 73
+            }
+          ]
+        },
+        {
+          "tag": "Framework Services",
+          "content": [
+            {
+              "text": "The basic services that are common across the major products are depicted in the schematic diagram. ProFra is flexible to handle future enhancements too. Most services can be configured by changes to the table data instead of changing the code or configuration files. In case of Projects, specific components such as questionnaire, email services can also be plugged in. The functionality of ProFra includes:",
+              "page_number": 74
+            }
+          ]
+        },
+        {
+          "tag": "• User Management Services",
+          "content": [
+            {
+              "text": "Services Available in ProFra",
+              "page_number": 74
+            },
+            {
+              "text": "• Private Branding to customize the screens.",
+              "page_number": 74
+            }
+          ]
+        },
+        {
+          "tag": "• User Access Control.",
+          "content": [
+            {
+              "text": "• Menu Creation and formation according to user/roles.",
+              "page_number": 74
+            },
+            {
+              "text": "• Predefined Home pages with multiple",
+              "page_number": 74
+            }
+          ]
+        },
+        {
+          "tag": "Scoring Screens.",
+          "content": [
+            {
+              "text": "© Hexaware Technologies Limited. All rights reserved. 74",
+              "page_number": 74
+            }
+          ]
+        },
+        {
+          "tag": "• Data Store",
+          "content": [
+            {
+              "text": "• MySql 4.1",
+              "page_number": 75
+            }
+          ]
+        },
+        {
+          "tag": "• Jasper 1.1",
+          "content": [
+            {
+              "text": "• JFree Charts 1.0",
+              "page_number": 75
+            }
+          ]
+        },
+        {
+          "tag": "Key Technical Features",
+          "content": [
+            {
+              "text": "• The base web–frame work is implemented using struts/tiles and custom tags.",
+              "page_number": 75
+            },
+            {
+              "text": "• Validation and error handing has been customized to take care of functional requirements.",
+              "page_number": 75
+            },
+            {
+              "text": "• All business logic is hosted in applications server making it Database-independent.",
+              "page_number": 75
+            },
+            {
+              "text": "• Most of the code is generic so that it can be ported to other Application servers with manageable effort.",
+              "page_number": 75
+            },
+            {
+              "text": "• MBean services are created through JBoss Mbean services.",
+              "page_number": 75
+            },
+            {
+              "text": "• Services like Caching are implemented using MBeans. This enables online refreshing of the cache incase of changed without shut down of the server.",
+              "page_number": 75
+            },
+            {
+              "text": "• Messaging is implemented using “Java Message Service” API and Message Driven Enterprise Beans.",
+              "page_number": 75
+            },
+            {
+              "text": "• Process intensive jobs like report generation, sending emails is implemented using Messaging.",
+              "page_number": 75
+            },
+            {
+              "text": "• The job once done is communicated to application users by task/messages in the application.",
+              "page_number": 75
+            },
+            {
+              "text": "• Reports Framework is implemented using Jasper reports.",
+              "page_number": 75
+            },
+            {
+              "text": "• General reports use Jasper 1.1 reports for creating the reports in various formats.",
+              "page_number": 75
+            },
+            {
+              "text": "• List printing used i-Text to generate reports in PDF format.",
+              "page_number": 75
+            }
+          ]
+        },
+        {
+          "tag": "• Graph Framework.",
+          "content": [
+            {
+              "text": "• Graph framework is based on JFreecharts 1.0. This framework allows drill down images, display of",
+              "page_number": 75
+            }
+          ]
+        },
+        {
+          "tag": "• Custom Framework.",
+          "content": [
+            {
+              "text": "© Hexaware Technologies Limited. All rights reserved. 75",
+              "page_number": 75
+            }
+          ]
+        },
+        {
+          "tag": "Benefits",
+          "content": [
+            {
+              "text": "• Generic application to be used as Regular or ASP model.",
+              "page_number": 76
+            },
+            {
+              "text": "• Implementation of product features using open source technologies and free ware tools for cost- effective deployment.",
+              "page_number": 76
+            },
+            {
+              "text": "• Online updation of cache without restarting the server.",
+              "page_number": 76
+            },
+            {
+              "text": "• Ability to customize the screen content with minimal change in code.",
+              "page_number": 76
+            },
+            {
+              "text": "• Ability to implement in multiple databases and application servers.",
+              "page_number": 76
+            }
+          ]
+        },
+        {
+          "tag": "Accomplishments",
+          "content": [
+            {
+              "text": "Creation of proprietary products using ProFra Using this base framework Hexaware has already built two of its key products, catering to Wealth Management (Wealth Director) and Client Fee Billing (BMS)",
+              "page_number": 76
+            }
+          ]
+        },
+        {
+          "tag": "Wealth Director",
+          "content": [
+            {
+              "text": "The WealthDirector (WD) product serves needs of banking, brokerage and financial planning companies. The platform is a turnkey asset management program, to provide technology and business- process outsourcing for sponsors who wish to offer managed accounts to retail investors. It provides a wide range of services to wealth managers, financial advisors, financial planners, retirement planners, asset & fund managers, trust managers and most importantly individual investors directly.",
+              "page_number": 76
+            },
+            {
+              "text": "WD provides a user friendly web interface encompassing client’s lifetime investments. It helps financial planners and managers analyze their investor-clients' need and keep track of their goals and investments.",
+              "page_number": 76
+            },
+            {
+              "text": "BMS The Billing Management System (BMS) addresses common problems faced by asset managers in the area of billing. It is designed keeping in mind the needs of asset managers whose clients are institutional (e.g. separately managed accounts such as pension funds, corporations, etc.) as well as private clients (e.g. high net worth individuals, families, trust and endowment funds, etc.). © Hexaware Technologies Limited. All rights reserved. 76",
+              "page_number": 76
+            }
+          ]
+        },
+        {
+          "tag": "BMS is designed to obtain basic account and",
+          "content": [
+            {
+              "text": "BMS is designed to obtain basic account and balances information from one or more underlying portfolio accounting systems. BMS provides for maintenance of additional billing-related information, and for performing all the processing required to perform accruals, calculate invoices, review and release invoices, and to create extracts to accounting and UM type of systems. © Hexaware Technologies Limited. All rights reserved. 77",
+              "page_number": 77
+            }
+          ]
+        }
+      ],
+      "file_source": "Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf"
+    }
+  ],
+  "filename": "Annexure-1-Business Domain Validation-ICGv1.6_ formatted.pdf",
+  "type": "pdf"
+}
