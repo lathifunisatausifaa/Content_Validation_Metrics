@@ -202,63 +202,30 @@ class SimpleOCRValidator:
         return extracted_text, quality_metrics
     
     def _generate_structured_output(self, raw_text: str, source_pdf_path: str) -> Dict:
-        """Generate structured output matching Unstructured.io format"""
-        if not CONVERTER_AVAILABLE:
-            # Fallback: create basic structure
-            return {
-                "success": True,
-                "content_source_id": 4,
-                "chunks": [{
-                    "title": "DOCUMENT CONTENT",
-                    "start_page": 1,
-                    "end_page": 1,
-                    "content": [{
-                        "tag": "Content",
-                        "content": [{
-                            "text": raw_text,
-                            "page_number": 1
-                        }]
-                    }],
-                    "file_source": source_pdf_path
-                }],
-                "filename": Path(source_pdf_path).name,
-                "type": "pdf"
-            }
-        
-        try:
-            # Create tesseract data format
-            tesseract_data = {
-                "content": raw_text
-            }
-            
-            # Convert using our new converter
-            converter = TesseractToUnstructuredConverter(source_pdf_path)
-            structured_output = converter.convert_tesseract_to_unstructured(tesseract_data)
-            
-            return structured_output
-            
-        except Exception as e:
-            logger.error(f"Error generating structured output: {e}")
-            # Fallback to basic structure
-            return {
-                "success": True,
-                "content_source_id": 4,
-                "chunks": [{
-                    "title": "DOCUMENT CONTENT",
-                    "start_page": 1,
-                    "end_page": 1,
-                    "content": [{
-                        "tag": "Content",
-                        "content": [{
-                            "text": raw_text,
-                            "page_number": 1
-                        }]
-                    }],
-                    "file_source": source_pdf_path
-                }],
-                "filename": Path(source_pdf_path).name,
-                "type": "pdf"
-            }
+        # Split the raw_text into pages using a page delimiter
+        # This assumes pages are separated by '\n\nPage ' or start with 'Page X:'
+        import re
+        page_splits = re.split(r'\n\nPage \d+:|^Page \d+:', raw_text, flags=re.MULTILINE)
+        chunks = []
+        for i, page in enumerate(page_splits):
+            page_number = i + 1
+            page_text = page.strip()
+            if not page_text:
+                continue
+            chunks.append({
+                "title": f"Page {page_number}",
+                "start_page": page_number,
+                "end_page": page_number,
+                "content": [{"text": page_text, "page_number": page_number}],
+                "file_source": source_pdf_path
+            })
+        return {
+            "success": True,
+            "content_source_id": 4,
+            "chunks": chunks,
+            "filename": Path(source_pdf_path).name,
+            "type": "pdf"
+        }
 
     def _extract_content(self, file_path: str) -> Tuple[str, Dict]:
         # If file_path is a URL, use ContentExtractor
@@ -304,6 +271,42 @@ class SimpleOCRValidator:
                         text_content.append(item[key])
                         break
         return "\n\n".join(text_content)
+    
+    def _load_extracted_content(self, extract_file_path: str) -> str:
+        """Load extracted content from JSON file"""
+        with open(extract_file_path, 'r', encoding='utf-8') as f:
+            data = json.load(f)
+        
+        if isinstance(data, list):
+            # If it's a list of chunks
+            text_content = []
+            for item in data:
+                if isinstance(item, dict) and 'content' in item:
+                    text_content.append(item['content'])
+                elif isinstance(item, str):
+                    text_content.append(item)
+            return "\n\n".join(text_content)
+        elif isinstance(data, dict):
+            # If it's a dict, try to find content
+            if 'content' in data:
+                return data['content']
+            elif 'text' in data:
+                return data['text']
+            else:
+                # Try to find any string values
+                text_content = []
+                for key, value in data.items():
+                    if isinstance(value, str):
+                        text_content.append(value)
+                    elif isinstance(value, list):
+                        for item in value:
+                            if isinstance(item, str):
+                                text_content.append(item)
+                            elif isinstance(item, dict) and 'content' in item:
+                                text_content.append(item['content'])
+                return "\n\n".join(text_content)
+        else:
+            return str(data)
     
     def _identify_content_differences(self, ocr_text: str, extracted_text: str) -> Tuple[List[Dict], List[Dict]]:
         """Identify missing and extra content between OCR and extracted text"""

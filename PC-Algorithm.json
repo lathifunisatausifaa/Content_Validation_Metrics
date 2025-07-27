@@ -1,0 +1,3351 @@
+{
+  "success": true,
+  "content_source_id": 1,
+  "chunks": [
+    {
+      "title": "Document Content",
+      "start_page": 1,
+      "end_page": 33,
+      "content": [
+        {
+          "tag": "Update Date: October 2018",
+          "content": [
+            {
+              "text": "Following are the loan- and pool-level disclosure calculations for single-family fixed-rate and adjustable-rate mortgage (ARM) Participation Certificate (PC) securities. Some of these calculations incorporate assumptions as to permitted mortgage characteristics and variables therein. As a result, in some cases the application of these calculations could result in minor differences between the actual characteristics of a given mortgage and the reported characteristics. Loan and pool-level disclosure is available on Freddie Mac’s Web site at www.FreddieMac.com/mbs.",
+              "page_number": 1
+            }
+          ]
+        },
+        {
+          "tag": "The following disclosure calculations are divided into four sections:",
+          "content": [
+            {
+              "text": "• PC Inception Disclosure Calculations (pg. 1) • Monthly PC Disclosure Calculations (pg. 10) • Modified Fixed-Rate PC and Modified Step Rate PC Inception Disclosure Calculations (pg. 18) • Monthly Modified Fixed-Rate PC and Modified Step Rate PC Disclosure Calculations (pg. 26)",
+              "page_number": 1
+            }
+          ]
+        },
+        {
+          "tag": "ATTRIBUTE NAME DESCRIPTION DISCLOSURE CALCULATION",
+          "content": [
+            {
+              "text": "Borrower Credit The standardized credit • If credit score is < 300 or > 850, the credit score will be disclosed as “Not Available,” which will be indicated Score score used to evaluate the by 9999.",
+              "page_number": 1
+            }
+          ]
+        },
+        {
+          "tag": "borrower during the loan",
+          "content": [
+            {
+              "text": "origination process. Weighted Average The weighted average WA Borrower Credit Score =",
+              "page_number": 1
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA Borrower Credit Score = (Sum ((Borrower Credit Score) * (Issuance Investor Loan UPB))) / (Sum",
+              "page_number": 1
+            }
+          ]
+        },
+        {
+          "tag": "(Issuance Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer. • If credit score is < 300 or > 850, the loan is excluded from the WA Borrower Credit Score calculation.",
+              "page_number": 1
+            }
+          ]
+        },
+        {
+          "tag": "ATTRIBUTE NAME DESCRIPTION DISCLOSURE CALCULATION",
+          "content": [
+            {
+              "text": "Updated Credit For reinstated, • If credit score is < 300 or > 850, the Updated Credit Score will be disclosed as “Not Available,” which will be Score reperforming, modified indicated by 9999. fixed-rate and modified • Round to the nearest integer.",
+              "page_number": 2
+            }
+          ]
+        },
+        {
+          "tag": "provided at the time of",
+          "content": [
+            {
+              "text": "issuance. Weighted Average For reinstated, WA Updated Credit Score =",
+              "page_number": 2
+            }
+          ]
+        },
+        {
+          "tag": "𝐿𝑜𝑎𝑛 (1)",
+          "content": [
+            {
+              "text": "issuance.",
+              "page_number": 2
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA Updated Credit Score = (Sum ((Updated Credit Score) * (Issuance Investor Loan UPB))) / (Sum",
+              "page_number": 2
+            }
+          ]
+        },
+        {
+          "tag": "(Issuance Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer. • If credit score is < 300 or > 850, the loan is excluded from the WA Updated Credit Score calculation. Mortgage Margin For adjustable-rate loans, • 77.777 represents “Not Applicable”",
+              "page_number": 2
+            }
+          ]
+        },
+        {
+          "tag": "index to arrive at the new",
+          "content": [
+            {
+              "text": "interest rate. Weighted Average For adjustable-rate loans, Weighted Average Mortgage Margin =",
+              "page_number": 2
+            }
+          ]
+        },
+        {
+          "tag": "number of percentage 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "points to be added to the ∑ ((𝑀𝑜𝑟𝑡𝑔𝑎𝑔𝑒 𝑀𝑎𝑟𝑔𝑖𝑛)∗(𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 2
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "Weighted Average Mortgage Margin = (Sum ((Mortgage Margin) * (Issuance Investor Loan UPB))) / (Sum",
+              "page_number": 2
+            }
+          ]
+        },
+        {
+          "tag": "(Issuance Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the third decimal place. • Only applicable At Issuance Loan Age The number of scheduled Loan Age = ((As of Date (MM/YY) – First Payment Date (MM/YY)) + 1)",
+              "page_number": 2
+            }
+          ]
+        },
+        {
+          "tag": "payments from the time the",
+          "content": [
+            {
+              "text": "• Note: To ensure the age measurement commences with the first full month after the note origination month,",
+              "page_number": 2
+            }
+          ]
+        },
+        {
+          "tag": "loan was originated or",
+          "content": [
+            {
+              "text": "we add 1.",
+              "page_number": 2
+            }
+          ]
+        },
+        {
+          "tag": "modified up to and including",
+          "content": [
+            {
+              "text": "• If Loan Age > Loan Term, set to prior month Loan Age + 1 the current reporting period.",
+              "page_number": 2
+            }
+          ]
+        },
+        {
+          "tag": "2 October 2018",
+          "content": []
+        },
+        {
+          "tag": "ATTRIBUTE NAME DESCRIPTION DISCLOSURE CALCULATION",
+          "content": [
+            {
+              "text": "Weighted Average The weighted average WA Loan Age =",
+              "page_number": 3
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA Loan Age = (Sum ((Loan Age) * (Issuance Investor Loan UPB))) / (Sum (Issuance Investor Loan UPB)) • Round to the nearest integer. Life Ceiling Interest For adjustable-rate loans, • 77.777 represents “Not Applicable”",
+              "page_number": 3
+            }
+          ]
+        },
+        {
+          "tag": "Rate the lifetime maximum",
+          "content": [
+            {
+              "text": "interest rate. WA Life Interest For adjustable-rate loans, WA Life Interest Rate Ceiling =",
+              "page_number": 3
+            }
+          ]
+        },
+        {
+          "tag": "∑ ((𝐿𝑖𝑓𝑒 𝐶𝑒𝑖𝑙𝑖𝑛𝑔 𝐼𝑛𝑡𝑒𝑟𝑒𝑠𝑡 𝑅𝑎𝑡𝑒)∗(𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+          "content": [
+            {
+              "text": "rate.",
+              "page_number": 3
+            }
+          ]
+        },
+        {
+          "tag": "WA Life Interest Rate Ceiling =",
+          "content": [
+            {
+              "text": "(Sum ((Life Ceiling Interest Rate) * (Issuance Investor Loan UPB))) / (Sum (Issuance Investor Loan UPB)) • Round to the third decimal place. • If all loan level values = 77.777, set WA Life Interest Rate to 77.777 Months to Next For adjustable-rate loans, Months to Next Interest Rate Adjustment Date = (Next Adjustment Date (MMCCYY) – As of Date (MM/YY))",
+              "page_number": 3
+            }
+          ]
+        },
+        {
+          "tag": "next interest rate change",
+          "content": [
+            {
+              "text": "date. WA Months to Next For adjustable-rate loans, WA Months to Next Rate Adjustment Date =",
+              "page_number": 3
+            }
+          ]
+        },
+        {
+          "tag": "Date number of months from the",
+          "content": [
+            {
+              "text": "∑ ((𝑀𝑜𝑛𝑡ℎ𝑠 𝑡𝑜 𝑁𝑒𝑥𝑡 𝑅𝑎𝑡𝑒 𝐴𝑑𝑗𝑢𝑠𝑡𝑚𝑒𝑛𝑡 𝐷𝑎𝑡𝑒)∗(𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 3
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA Months to Next Rate Adjustment Date = (Sum ((Months to Next Adjustment Date) * (Issuance Investor",
+              "page_number": 3
+            }
+          ]
+        },
+        {
+          "tag": "Loan UPB))) / (Sum (Issuance Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to nearest integer Months to For interest-only loans, the Months to Amortization = (Interest Only First P&I Payment Date (MM/YY) - As of Date (MM/YY))",
+              "page_number": 3
+            }
+          ]
+        },
+        {
+          "tag": "Amortization number of months from the",
+          "content": [
+            {
+              "text": "• If calculated Months to Amortization >= Loan Term or RMM, set to RMM",
+              "page_number": 3
+            }
+          ]
+        },
+        {
+          "tag": "current month to the first",
+          "content": [
+            {
+              "text": "• If calculated Months to Amortization < 0, set Months to Amortization to 0.",
+              "page_number": 3
+            }
+          ]
+        },
+        {
+          "tag": "scheduled principal and",
+          "content": [
+            {
+              "text": "interest payment date.",
+              "page_number": 3
+            }
+          ]
+        },
+        {
+          "tag": "3 October 2018",
+          "content": []
+        },
+        {
+          "tag": "ATTRIBUTE NAME DESCRIPTION DISCLOSURE CALCULATION",
+          "content": [
+            {
+              "text": "WA Months to For interest-only loans, the WA Months to Amortization =",
+              "page_number": 4
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA Months to Amortization = (Sum ((Months to Amortization) * (Issuance Investor Loan UPB))) / (Sum",
+              "page_number": 4
+            }
+          ]
+        },
+        {
+          "tag": "(Issuance Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to nearest integer Life Ceiling Net For adjustable-rate loans, Life Ceiling Net Interest Rate = Life Ceiling Interest Rate – Servicing and Guarantor fee",
+              "page_number": 4
+            }
+          ]
+        },
+        {
+          "tag": "Interest Rate the maximum interest rate",
+          "content": [
+            {
+              "text": "• If Life Ceiling Net Interest Rate = NULL, set to 77.777",
+              "page_number": 4
+            }
+          ]
+        },
+        {
+          "tag": "less servicing fees and",
+          "content": [
+            {
+              "text": "guarantor fees. WA Net Life For adjustable-rate loans, WA Net Life Interest Rate Ceiling =",
+              "page_number": 4
+            }
+          ]
+        },
+        {
+          "tag": "Ceiling maximum interest rate less",
+          "content": [
+            {
+              "text": "∑ ((𝐿𝑖𝑓𝑒 𝐶𝑒𝑖𝑙𝑖𝑛𝑔 𝑁𝑒𝑡 𝐼𝑛𝑡𝑒𝑟𝑒𝑠𝑡 𝑅𝑎𝑡𝑒)∗(𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 4
+            }
+          ]
+        },
+        {
+          "tag": "WA Net Life Interest Rate Ceiling =",
+          "content": [
+            {
+              "text": "(Sum ((Life Ceiling Net Interest Rate) * (Issuance Investor Loan UPB))) / (Sum (Issuance Investor Loan UPB)) • Round to the third decimal place. • If All Loan Level values = 77.777, set WA Net Life Interest Rate Ceiling to 77.777 MBS PC Margin For adjustable-rate loans, MBS PC Margin = Mortgage Margin – Servicing and Guarantor fees",
+              "page_number": 4
+            }
+          ]
+        },
+        {
+          "tag": "the mortgage margin less",
+          "content": [
+            {
+              "text": "• If MBS PC Margin = NULL, set to 77.777",
+              "page_number": 4
+            }
+          ]
+        },
+        {
+          "tag": "servicing fees and",
+          "content": [
+            {
+              "text": "guarantor fees. WA MBS PC For adjustable-rate loans, WA MBS PC Margin =",
+              "page_number": 4
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA MBS PC Margin = (Sum ((PC MBS Margin) * (Issuance Investor Loan UPB))) / (Sum (Issuance Investor",
+              "page_number": 4
+            }
+          ]
+        },
+        {
+          "tag": "Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the third decimal place. • If All Loan Level values = 77.777, set WA MBC PC Margin to 77.777",
+              "page_number": 4
+            }
+          ]
+        },
+        {
+          "tag": "4 October 2018",
+          "content": []
+        },
+        {
+          "tag": "Value (CLTV) percentage, obtained by",
+          "content": [
+            {
+              "text": "(Mortgage Loan Amount for all primary and all other outstanding mortgage liens) / (Min (Sales Price, Appraised",
+              "page_number": 5
+            }
+          ]
+        },
+        {
+          "tag": "origination by the value of Refinance:",
+          "content": [
+            {
+              "text": "the property. (Mortgage Loan Amount for all primary and all other outstanding mortgage liens) / Appraised Value * 100",
+              "page_number": 5
+            }
+          ]
+        },
+        {
+          "tag": "Property value reflects",
+          "content": [
+            {
+              "text": "• Truncate at the 2nd decimal and round UP to the higher integer",
+              "page_number": 5
+            }
+          ]
+        },
+        {
+          "tag": "either the lesser of the",
+          "content": [
+            {
+              "text": "• The CLTV ratio will be disclosed as “Not Available,” indicated by 999, if the ratio is <1% or >998%",
+              "page_number": 5
+            }
+          ]
+        },
+        {
+          "tag": "property value for a",
+          "content": [
+            {
+              "text": "refinance. WA Combined The weighted average ratio, WA Combined Loan-To-Value (CLTV) =",
+              "page_number": 5
+            }
+          ]
+        },
+        {
+          "tag": "property value for a",
+          "content": [
+            {
+              "text": "WA CTLV = (Sum ((CLTV Ratio) * (Issuance Investor Loan UPB))) / (Sum (Issuance Investor Loan UPB))",
+              "page_number": 5
+            }
+          ]
+        },
+        {
+          "tag": "purchase, or the appraised",
+          "content": [
+            {
+              "text": "property value for a • Round to the nearest integer. refinance. • The CLTV ratio will be disclosed as “Not Available,” indicated by 999, if the ratio is <1% or >998% Debt-to-Income The ratio obtained by (Borrower Total Monthly Liabilities Amount / Borrower Total Monthly Income Amount) * 100",
+              "page_number": 5
+            }
+          ]
+        },
+        {
+          "tag": "(DTI) Ratio dividing the total monthly",
+          "content": [
+            {
+              "text": "• Round to nearest integer",
+              "page_number": 5
+            }
+          ]
+        },
+        {
+          "tag": "debt expense by the total",
+          "content": [
+            {
+              "text": "• The DTI Ratio will be disclosed as “Not Available,” indicated by 999 if the ratio is < 0% or > 65%.",
+              "page_number": 5
+            }
+          ]
+        },
+        {
+          "tag": "loan was originated or",
+          "content": [
+            {
+              "text": "modified. WA Debt-to-Income The weighted average ratio WA DTI =",
+              "page_number": 5
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA DTI = (Sum ((DTI Ratio) * (Issuance Investor Loan UPB))) / (Sum (Issuance Investor Loan UPB)) • Round to the nearest integer • The DTI Ratio will be disclosed as “Not Available,” indicated by 999 if the ratio is < 0% or > 65%.",
+              "page_number": 5
+            }
+          ]
+        },
+        {
+          "tag": "(LTV) percentage, obtained by",
+          "content": [
+            {
+              "text": "dividing the amount of the Mortgage Loan Amount / (Min (Sales Price, Appraised Value)) * 100",
+              "page_number": 5
+            }
+          ]
+        },
+        {
+          "tag": "sales price or the appraised",
+          "content": [
+            {
+              "text": "• Truncate at the 2nd decimal and round UP to the higher integer",
+              "page_number": 5
+            }
+          ]
+        },
+        {
+          "tag": "property value for a",
+          "content": [
+            {
+              "text": "• LTV ratios that are unavailable, below 1% or greater than 998% will be disclosed as “Not Available,”",
+              "page_number": 5
+            }
+          ]
+        },
+        {
+          "tag": "purchase, or the appraised",
+          "content": [
+            {
+              "text": "indicated by 999.",
+              "page_number": 5
+            }
+          ]
+        },
+        {
+          "tag": "property value for a",
+          "content": [
+            {
+              "text": "refinance.",
+              "page_number": 5
+            }
+          ]
+        },
+        {
+          "tag": "5 October 2018",
+          "content": []
+        },
+        {
+          "tag": "ATTRIBUTE NAME DESCRIPTION DISCLOSURE CALCULATION",
+          "content": [
+            {
+              "text": "WA Loan-to-Value The weighted average ratio, WA LTV =",
+              "page_number": 6
+            }
+          ]
+        },
+        {
+          "tag": "purchase, or the appraised",
+          "content": [
+            {
+              "text": "WA LTV = (Sum ((LTV Ratio) * (Issuance Investor Loan UPB))) / (Sum (Issuance Investor Loan UPB))",
+              "page_number": 6
+            }
+          ]
+        },
+        {
+          "tag": "property value for a",
+          "content": [
+            {
+              "text": "refinance. • Round to the nearest integer. • LTV ratios < 1% or > 998% will be excluded from the WA LTV calculation. Estimated Loan-to- For reinstated, Mortgage Modification Amount / Appraised Value * 100",
+              "page_number": 6
+            }
+          ]
+        },
+        {
+          "tag": "Value (ELTV) reperforming, modified",
+          "content": [
+            {
+              "text": "fixed-rate and modified • Truncate at the 2nd decimal and round UP to the higher integer step-rate loans, the ratio • Estimated LTV ratios that are unavailable, below 1% or greater than 998%, will be disclosed as “Not obtained by dividing the Available,” indicated by 999.",
+              "page_number": 6
+            }
+          ]
+        },
+        {
+          "tag": "issuer, at the time of",
+          "content": [
+            {
+              "text": "issuance.",
+              "page_number": 6
+            }
+          ]
+        },
+        {
+          "tag": "obtained by dividing the 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "outstanding balance of the ∑ 𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵",
+              "page_number": 6
+            }
+          ]
+        },
+        {
+          "tag": "issuer, at the time of",
+          "content": [
+            {
+              "text": "issuance. WA Estimated LTV = (Sum ((Estimated LTV Ratio) * (Issuance Investor Loan UPB))) / (Sum (Issuance",
+              "page_number": 6
+            }
+          ]
+        },
+        {
+          "tag": "Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer. • If Estimated LTV ratio is <1% or >998%, the loan is excluded from the WA Estimated LTV calculation. Average Mortgage The simple average dollar Average Mortgage Loan Amount =",
+              "page_number": 6
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "Average Mortgage Loan Amount = (Sum (Mortgage Loan Amount rounded to nearest 1000)) / (Count (Loans",
+              "page_number": 6
+            }
+          ]
+        },
+        {
+          "tag": "in Pool))",
+          "content": [
+            {
+              "text": "• Round to the second decimal place. • If Mortgage Loan Amount is invalid, the loan is excluded from the Average Mortgage Loan Amount calculation. Mortgage Loan The dollar amount of the • Round to the nearest thousand for the life of the loan Amount loan as stated on the note • If Mortgage Loan Amount < $500, set to actual value.",
+              "page_number": 6
+            }
+          ]
+        },
+        {
+          "tag": "at the time the loan was",
+          "content": [
+            {
+              "text": "originated or modified.",
+              "page_number": 6
+            }
+          ]
+        },
+        {
+          "tag": "6 October 2018",
+          "content": []
+        },
+        {
+          "tag": "ATTRIBUTE NAME DESCRIPTION DISCLOSURE CALCULATION",
+          "content": [
+            {
+              "text": "WA Mortgage Loan The weighted average WA Mortgage Loan Amount =",
+              "page_number": 7
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA Loan Size = (Sum ((Mortgage Loan Amount) * (Issuance Investor UPB))) / (Sum (Issuance Investor UPB)) • Round to the nearest thousand. • If Mortgage Loan Amount is invalid, the loan is excluded from the WA Loan Size calculation. Loan Term For fixed-rate, Fixed-Rate, Adjustable-Rate, and Initial Interest Mortgages:",
+              "page_number": 7
+            }
+          ]
+        },
+        {
+          "tag": "adjustable-rate, and Initial",
+          "content": [
+            {
+              "text": "Loan Term = (Loan Maturity Date (MM/YY) – Loan First Payment Date (MM/YY) + 1)",
+              "page_number": 7
+            }
+          ]
+        },
+        {
+          "tag": "Interest mortgages, the",
+          "content": [
+            {
+              "text": "number of scheduled • Cap = Product Term * 12 monthly payments of the • If calculated Loan Term < 1 or > Cap, set Loan Term to Cap value mortgage, between the first • If Loan First Payment Date and Loan Maturity Date are not valid, set Loan Term to Cap value.",
+              "page_number": 7
+            }
+          ]
+        },
+        {
+          "tag": "maturity date of the",
+          "content": [
+            {
+              "text": "mortgage. Weighted Average The weighted average of WA Loan Term =",
+              "page_number": 7
+            }
+          ]
+        },
+        {
+          "tag": "∑ ((𝐿𝑜𝑎𝑛 𝑇𝑒𝑟𝑚)∗(𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+          "content": [
+            {
+              "text": "mortgages in a PC pool.",
+              "page_number": 7
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA Loan Term = (Sum ((Loan Term) * (Issuance Investor Loan UPB))) / (Sum (Issuance Investor Loan UPB)) • Round to the nearest integer. Issuance Investor The unpaid principal • If loan age <= 6 months, rounded to the nearest thousand if > $500",
+              "page_number": 7
+            }
+          ]
+        },
+        {
+          "tag": "of the security at the time",
+          "content": [
+            {
+              "text": "the security was issued. Issuance Investor The aggregate unpaid Issuance Investor Security UPB =",
+              "page_number": 7
+            }
+          ]
+        },
+        {
+          "tag": "at the time the security was",
+          "content": [
+            {
+              "text": "issued.",
+              "page_number": 7
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "Issuance Investor Security UPB = (Sum (Issuance Investor Loan UPB))",
+              "page_number": 7
+            }
+          ]
+        },
+        {
+          "tag": "7 October 2018",
+          "content": []
+        },
+        {
+          "tag": "ATTRIBUTE NAME DESCRIPTION DISCLOSURE CALCULATION",
+          "content": [
+            {
+              "text": "Remaining Months The number of scheduled Fixed-rate (non-Initial Interest Mortgages)",
+              "page_number": 8
+            }
+          ]
+        },
+        {
+          "tag": "reduce the Current Investor",
+          "content": [
+            {
+              "text": "Loan UPB to zero.",
+              "page_number": 8
+            }
+          ]
+        },
+        {
+          "tag": "Issuance Interest Rate",
+          "content": [
+            {
+              "text": "For fixed-rate loans, this − Log 1−(Issuance Investor Loan UPB∗(",
+              "page_number": 8
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "RMM = - (FUNCTION LOG10 (1- (Issuance Investor Loan UPB*((Issuance Interest Rate/1200)/Monthly P&I Payment)))) / FUNCTION LOG10 (1 + (Issuance Interest Rate/1200)) • Round up to next integer • If Loan First Payment Date > Issue Date +1, use RMM + 1 • If RMM > ((Loan Maturity Date(MM/YY)) – (Issue Date(MM/YY))), then set RMM =",
+              "page_number": 8
+            }
+          ]
+        },
+        {
+          "tag": "((Loan Maturity Date(MM/YY)) – (Issue Date(MM/YY)))",
+          "content": [
+            {
+              "text": "• RMM Cap = Pool Maturity Date (MM/YY) – Issue Date (MM/YY) • If RMM > RMM Cap, then set RMM to Cap value.",
+              "page_number": 8
+            }
+          ]
+        },
+        {
+          "tag": "RMM = ((Loan Maturity Date(MM/YY)) – (Issue Date(MM/YY)))",
+          "content": [
+            {
+              "text": "• RMM Cap = Pool Maturity Date (MM/YY) – Issue Date (MM/YY) • If RMM > RMM Cap, then set RMM to Cap value. • For Initial Interest mortgages that have reached the Initial Interest First P&I Payment Date, use the fixed-rate (non-Initial Interest mortgage) calculation. Weighted Average The weighted average WA Issuance RMM =",
+              "page_number": 8
+            }
+          ]
+        },
+        {
+          "tag": "value considers the impact 𝐿𝑜𝑎𝑛 (1)",
+          "content": [
+            {
+              "text": "of any curtailments.",
+              "page_number": 8
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA Remaining Maturity = (Sum ((Loan RMM) * (Issuance Investor UPB))) / (Sum (Issuance Investor UPB)) • Round to the nearest integer.",
+              "page_number": 8
+            }
+          ]
+        },
+        {
+          "tag": "8 October 2018",
+          "content": []
+        },
+        {
+          "tag": "Stratification Variables",
+          "content": [
+            {
+              "text": "• Next Interest Rate Adjustment Date • Property Type • Number of Borrowers • Non-Standard Loan Type • Loan-To-Value (LTV) Not Available • Channel • First Time Home Buyer • Government Insured/Guarantee • CLTV Not Available • Property State • Loan Purpose • Interest Only First P&I Payment Date • Debt-To-Income (DTI) Not Available • Seller Name • Occupancy Status • Not Paying Principal in First Distribution • Borrower Credit Score Not Available • Servicer Name • Number of Units • Origination Year • Days Delinquent • Mortgage Insurance Coverage • Mortgage Insurance Cancellation • Collateral List",
+              "page_number": 9
+            }
+          ]
+        },
+        {
+          "tag": "PC Inception Disclosure Calculations",
+          "content": [
+            {
+              "text": "For each Stratification Variable: Number of Stratification Variable Loans OR Count (Stratification Variable Loans)",
+              "page_number": 9
+            }
+          ]
+        },
+        {
+          "tag": "Aggregate Loan Count",
+          "content": [
+            {
+              "text": "For each Stratification Variable: Number of Stratification Variable Loans OR (Count (Stratification Variable Loans))/ (Count Loans in Pool) Percentage Loan Count Total Number of Loans in Pool OR (Count (Stratification Variable Loans)) / (Count (Loans in Pool)) • Round to the one-hundredth decimal place. • Note: The sum of the % of loans for the mortgages within a PC may not add up to 100.00% due to rounding. For each Stratification Variable: (Sum (Stratification Variable Loan Investor UPB))",
+              "page_number": 9
+            }
+          ]
+        },
+        {
+          "tag": "Aggregate Investor Loan UPB",
+          "content": [
+            {
+              "text": "For each Stratification Variable: ∑𝐿𝑜𝑎𝑛 (𝑁)Stratification Variable Issuance Investor Loan UPB",
+              "page_number": 9
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "(Sum (Stratification Variable Loan Issuance Investor UPB)) / (Sum (Issuance Investor Loan UPB)) * 100 • Round to the one-hundredth decimal place. • Note: The sum of the % of UPB for the mortgages within a PC may not add up to 100.00% due to rounding.",
+              "page_number": 9
+            }
+          ]
+        },
+        {
+          "tag": "9 October 2018",
+          "content": []
+        },
+        {
+          "tag": "VARIABLE NAME DESCRIPTION DISCLOSURE CALCULATION",
+          "content": [
+            {
+              "text": "Borrower Credit The standardized credit score • If credit score is < 300 or > 850, the credit score will be disclosed as “Not Available,” which will be indicated by a Score used to evaluate the borrower 9999.",
+              "page_number": 10
+            }
+          ]
+        },
+        {
+          "tag": "during the loan origination",
+          "content": [
+            {
+              "text": "process. Current Weighted The weighted average Current WA Borrower Credit Score =",
+              "page_number": 10
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "Current WA Borrower Credit Score = (Sum ((Borrower Credit Score) * (Current Investor Loan UPB))) / (Sum",
+              "page_number": 10
+            }
+          ]
+        },
+        {
+          "tag": "(Current Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer. • If credit score is < 300 or > 850, the loan is excluded from the Current WA Borrower Credit Score calculation. Updated Credit For reinstated, reperforming, • If credit score is < 300 or > 850, the Updated Credit Score will be disclosed as “Not Available,” which will be Score modified fixed-rate and indicated by 9999.",
+              "page_number": 10
+            }
+          ]
+        },
+        {
+          "tag": "provided at the time of",
+          "content": [
+            {
+              "text": "issuance. Current Weighted For reinstated, reperforming, Current WA Updated Credit Score =",
+              "page_number": 10
+            }
+          ]
+        },
+        {
+          "tag": "outstanding balance of the 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "mortgage loan by the ∑ 𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵",
+              "page_number": 10
+            }
+          ]
+        },
+        {
+          "tag": "issuer, at the time of",
+          "content": [
+            {
+              "text": "Current WA Updated Credit Score = (Sum ((Updated Credit Score) * (Current Investor Loan UPB))) / (Sum issuance.",
+              "page_number": 10
+            }
+          ]
+        },
+        {
+          "tag": "(Current Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer. • If credit score is < 300 or > 850, the loan is excluded from the Current WA Updated Credit Score calculation.",
+              "page_number": 10
+            }
+          ]
+        },
+        {
+          "tag": "10 October 2018",
+          "content": []
+        },
+        {
+          "tag": "VARIABLE NAME DESCRIPTION DISCLOSURE CALCULATION",
+          "content": [
+            {
+              "text": "Current Investor The unpaid principal balance Fixed-rate (non-Initial Interest) Mortgages:",
+              "page_number": 11
+            }
+          ]
+        },
+        {
+          "tag": "Loan UPB of the loan as it contributes",
+          "content": [
+            {
+              "text": "The Current Investor UPB is derived from the mortgage balance as reported by the servicer. The Current Investor",
+              "page_number": 11
+            }
+          ]
+        },
+        {
+          "tag": "to the current balance of the",
+          "content": [
+            {
+              "text": "UPB reflects any scheduled and unscheduled principal reductions applied to the mortgage. security.",
+              "page_number": 11
+            }
+          ]
+        },
+        {
+          "tag": "Adjustable-rate Mortgages (ARMs) and Initial Interest Mortgages:",
+          "content": [
+            {
+              "text": "The Current Investor UPB reflects the mortgage balance, as reported by the servicer. The Current Investor UPB reflects the actual principal reduction of the mortgage. • Note: A loan’s Current Investor UPB may remain constant from one month to the next for several reasons.",
+              "page_number": 11
+            }
+          ]
+        },
+        {
+          "tag": "borrower’s mortgage balance is lower than the",
+          "content": [
+            {
+              "text": "Current Investor UPB.",
+              "page_number": 11
+            }
+          ]
+        },
+        {
+          "tag": "delinquency, its Current Investor UPB contributing",
+          "content": [
+            {
+              "text": "to the Current Pool UPB will remain constant until the mortgage recovers from delinquency. Current Investor The aggregate unpaid Current Investor Security UPB = Security UPB principal balance of the loans 𝐿𝑜𝑎𝑛 (𝑁) as they contribute to the ∑ 𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵",
+              "page_number": 11
+            }
+          ]
+        },
+        {
+          "tag": "security. OR",
+          "content": [
+            {
+              "text": "Current Investor Security UPB = (Sum (Current Investor Loan UPB)) Current Loan Age The number of scheduled Fixed-Rate Mortgages:",
+              "page_number": 11
+            }
+          ]
+        },
+        {
+          "tag": "payments from the time the",
+          "content": [
+            {
+              "text": "loan was originated or ((Current Factor Date (MM/YY) – First Payment Date (MM/YY)) +1)",
+              "page_number": 11
+            }
+          ]
+        },
+        {
+          "tag": "modified up to and including",
+          "content": [
+            {
+              "text": "the current reporting period. • Note: To ensure the age measurement commences with the first full month after the note origination month, we add 1. To ensure the age measurement accounts for the current month’s scheduled amortization, the current factor is used for loans backing fixed-rate Gold PCs. • If Loan Age > Loan Term, set Loan Age to prior month Loan Age + 1",
+              "page_number": 11
+            }
+          ]
+        },
+        {
+          "tag": "Adjustable-Rate Mortgages:",
+          "content": [
+            {
+              "text": "((Prior Factor Date (MM/YY) – First Payment Date (MM/YY)) + 1) • Note: To ensure the age measurement commences with the first full month after the note origination month, we add 1. • If Loan Age > Loan Term, set Loan Age to prior month Loan Age + 1 Current Weighted The weighted average Current WA Loan Age =",
+              "page_number": 11
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "Current WA Loan Age = (Sum ((Loan Age) * (Current Investor Loan UPB))) / (Sum (Current Investor Loan UPB)) • Round to the nearest integer.",
+              "page_number": 11
+            }
+          ]
+        },
+        {
+          "tag": "11 October 2018",
+          "content": []
+        },
+        {
+          "tag": "VARIABLE NAME DESCRIPTION DISCLOSURE CALCULATION",
+          "content": [
+            {
+              "text": "Current Months to For adjustable-rate loans, the Current Months to Next Interest Rate Adjustment Date =",
+              "page_number": 12
+            }
+          ]
+        },
+        {
+          "tag": "Next Interest Rate number of months from the",
+          "content": [
+            {
+              "text": "(Next Interest Rate Adjustment Date (MM/YY) – Current Factor Date (MM/YY))",
+              "page_number": 12
+            }
+          ]
+        },
+        {
+          "tag": "Adjustment Date current month to the next",
+          "content": [
+            {
+              "text": "interest rate change date. Current Weighted For adjustable-rate loans, the Current Weighted Average Months to Next Rate Adjustment Date =",
+              "page_number": 12
+            }
+          ]
+        },
+        {
+          "tag": "Next Rate months from the current",
+          "content": [
+            {
+              "text": "∑ ((𝑀𝑜𝑛𝑡ℎ𝑠 𝑡𝑜 𝑁𝑒𝑥𝑡 𝐼𝑛𝑡𝑒𝑟𝑒𝑠𝑡 𝑅𝑎𝑡𝑒 𝐴𝑑𝑗𝑢𝑠𝑡𝑚𝑒𝑛𝑡 𝐷𝑎𝑡𝑒)∗(𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 12
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "Current Weighted Average Months to Next Rate Adjustment Date = (Sum ((Months to Next Interest Rate Adjustment Date) * (Current Investor Loan UPB))) / (Sum (Current Investor Loan UPB)) • Round to the nearest integer. Current Months to For interest-only loans, the Current Months to Amortization =",
+              "page_number": 12
+            }
+          ]
+        },
+        {
+          "tag": "Amortization number of months from the",
+          "content": [
+            {
+              "text": "(Interest Only First P&I Payment Date (MM/YY) – Current Factor Date (MM/YY))",
+              "page_number": 12
+            }
+          ]
+        },
+        {
+          "tag": "scheduled principal and",
+          "content": [
+            {
+              "text": "interest payment date. • If calculated Months to Amortization < 0, set Months to Amortization to 0. • If calculated Months to Amortization >= Loan Term or RMM, set to RMM. Current Weighted For interest-only loans, the Current WA Months to Amortization =",
+              "page_number": 12
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "Current WA Months to Amortization = (Sum ((Months to Amortization) * (Current Investor Loan UPB))) / (Sum",
+              "page_number": 12
+            }
+          ]
+        },
+        {
+          "tag": "(Current Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to nearest integer Life Ceiling Net For adjustable-rate loans, the Life Ceiling Net Interest Rate =",
+              "page_number": 12
+            }
+          ]
+        },
+        {
+          "tag": "servicing fees and guarantor",
+          "content": [
+            {
+              "text": "fees. Current Weighted The weighted average of the Current WA Net Life Interest Rate Ceiling =",
+              "page_number": 12
+            }
+          ]
+        },
+        {
+          "tag": "Interest Rate mortgages in an ARM PC",
+          "content": [
+            {
+              "text": "∑ ((𝐿𝑖𝑓𝑒 𝐶𝑒𝑖𝑙𝑖𝑛𝑔 𝑁𝑒𝑡 𝐼𝑛𝑡𝑒𝑟𝑒𝑠𝑡 𝑅𝑎𝑡𝑒)∗(𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵)) Ceiling pool, net of applicable fees.",
+              "page_number": 12
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "(Sum ((Life Ceiling Net Interest Rate) * (Current Investor Loan UPB))) / (Sum (Current Investor Loan UPB)) • Round to third decimal place. • If WA Net Life Interest Rate Ceiling = NULL, set to 77.777 • If any loan level values = 77.777, then set to 77.777; else exclude from weighted average calculation MBS PC Margin For adjustable-rate loans, the MBS PC Margin =",
+              "page_number": 12
+            }
+          ]
+        },
+        {
+          "tag": "servicing fees and guarantor",
+          "content": [
+            {
+              "text": "fees. • Truncate at the one-thousandth decimal place.",
+              "page_number": 12
+            }
+          ]
+        },
+        {
+          "tag": "12 October 2018",
+          "content": []
+        },
+        {
+          "tag": "VARIABLE NAME DESCRIPTION DISCLOSURE CALCULATION",
+          "content": [
+            {
+              "text": "Current Weighted The weighted average of the Current Weighted Average MBS PC Margin =",
+              "page_number": 13
+            }
+          ]
+        },
+        {
+          "tag": "∑ ((𝑀𝐵𝑆 𝑃𝐶 𝑀𝑎𝑟𝑔𝑖𝑛)∗(𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+          "content": [
+            {
+              "text": "applicable fees.",
+              "page_number": 13
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "Current Weighted Average MBS PC Margin = (Sum ((MBS PC Margin) * (Current Investor Loan UPB))) / (Sum",
+              "page_number": 13
+            }
+          ]
+        },
+        {
+          "tag": "(Current Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the one-thousandth decimal place. • Current Weighted Average MBS PC Margin = NULL, set to 77.777 • If all loan level values = 77.777, then set to 77.777; else exclude from weighted average calculation",
+              "page_number": 13
+            }
+          ]
+        },
+        {
+          "tag": "Value (CLTV) expressed as a percentage,",
+          "content": [
+            {
+              "text": "(Mortgage Loan Amount for all primary and all other outstanding mortgage liens) / (Min (Sales Price, Appraised",
+              "page_number": 13
+            }
+          ]
+        },
+        {
+          "tag": "origination by the value of",
+          "content": [
+            {
+              "text": "(Mortgage Loan Amount for all primary and all other outstanding mortgage liens) / Appraised Value * 100 the properties. • Truncate at the 2nd decimal and round UP to the higher integer",
+              "page_number": 13
+            }
+          ]
+        },
+        {
+          "tag": "Property value reflects either",
+          "content": [
+            {
+              "text": "• If any of the following criteria is met, the CLTV ratio will be disclosed as “Not Available,” indicated by 999.",
+              "page_number": 13
+            }
+          ]
+        },
+        {
+          "tag": "or the appraised property",
+          "content": [
+            {
+              "text": "- The CLTV ratio is < the LTV ratio",
+              "page_number": 13
+            }
+          ]
+        },
+        {
+          "tag": "appraised property value for",
+          "content": [
+            {
+              "text": "a refinance. Current Weighted The ratio, expressed as a Current WA CLTV =",
+              "page_number": 13
+            }
+          ]
+        },
+        {
+          "tag": "or the appraised property",
+          "content": [
+            {
+              "text": "value for a purchase, or the Current WA CTLV = (Sum ((Loan CLTV Ratio) * (Current Investor Loan UPB))) / (Sum (Current Investor Loan",
+              "page_number": 13
+            }
+          ]
+        },
+        {
+          "tag": "appraised property value for UPB))",
+          "content": [
+            {
+              "text": "a refinance. • Truncate at the 2nd decimal and round UP to the higher integer • The CLTV ratio will be disclosed as “Not Available,” indicated by 999, if the ratio is <1% or >998% Debt-to-Income The ratio obtained by DTI = (Borrower Total Monthly Liabilities Amount / Borrower Total Monthly Income Amount) * 100",
+              "page_number": 13
+            }
+          ]
+        },
+        {
+          "tag": "(DTI) Ratio dividing the total monthly",
+          "content": [
+            {
+              "text": "• Round to nearest integer",
+              "page_number": 13
+            }
+          ]
+        },
+        {
+          "tag": "debt expense by the total",
+          "content": [
+            {
+              "text": "• The DTI Ratio will be disclosed as “Not Available,” indicated by 999 if the ratio is < 0% or > 65%.",
+              "page_number": 13
+            }
+          ]
+        },
+        {
+          "tag": "borrower at the time the loan",
+          "content": [
+            {
+              "text": "was originated or modified.",
+              "page_number": 13
+            }
+          ]
+        },
+        {
+          "tag": "13 October 2018",
+          "content": []
+        },
+        {
+          "tag": "VARIABLE NAME DESCRIPTION DISCLOSURE CALCULATION",
+          "content": [
+            {
+              "text": "Current Weighted The weighted average ratio Current WA DTI =",
+              "page_number": 14
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "Current WA DTI = (Sum ((Loan DTI Ratio) * (Current Investor Loan UPB))) / (Sum (Current Investor Loan UPB)) • Round to the nearest integer • If the loan DTI is < 0% or > 65%, the loan is excluded from the WA DTI calculation.",
+              "page_number": 14
+            }
+          ]
+        },
+        {
+          "tag": "(LTV) percentage, obtained by",
+          "content": [
+            {
+              "text": "dividing the amount of the Mortgage Loan Amount / (Min (Sales Price, Appraised Value)) * 100",
+              "page_number": 14
+            }
+          ]
+        },
+        {
+          "tag": "or the appraised property",
+          "content": [
+            {
+              "text": "• Truncate at the 2nd decimal and round UP to the higher integer",
+              "page_number": 14
+            }
+          ]
+        },
+        {
+          "tag": "value for a purchase, or the",
+          "content": [
+            {
+              "text": "• LTV ratios that are unavailable, below 1% or greater than 998% will be disclosed as “Not Available,” indicated by",
+              "page_number": 14
+            }
+          ]
+        },
+        {
+          "tag": "appraised property value for",
+          "content": [
+            {
+              "text": "999. a refinance. Current Weighted The weighted average ratio, Current WA LTV =",
+              "page_number": 14
+            }
+          ]
+        },
+        {
+          "tag": "value for a purchase, or the",
+          "content": [
+            {
+              "text": "Current WA LTV = (Sum ((Loan LTV Ratio) * (Current Investor Loan UPB))) / (Sum (Current Investor Loan UPB))",
+              "page_number": 14
+            }
+          ]
+        },
+        {
+          "tag": "appraised property value for",
+          "content": [
+            {
+              "text": "a refinance. • Round to the nearest integer Current Weighted For reinstated, reperforming, Current WA Estimated LTV=",
+              "page_number": 14
+            }
+          ]
+        },
+        {
+          "tag": "outstanding balance of the 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "mortgage loan by the ∑ 𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵",
+              "page_number": 14
+            }
+          ]
+        },
+        {
+          "tag": "issuer, at the time of",
+          "content": [
+            {
+              "text": "Current WA Estimated LTV = (Sum ((Loan Estimated LTV Ratio) * (Current Investor Loan UPB))) / (Sum (Current issuance.",
+              "page_number": 14
+            }
+          ]
+        },
+        {
+          "tag": "Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer. • If Estimated LTV ratio is <6% or >300%, the loan is excluded from the Current WA Estimated LTV calculation. Mortgage Loan The dollar amount of the loan • Round to the nearest thousand for the life of the loan Amount as stated on the note at the • If Mortgage Loan Amount < $500, set to actual value.",
+              "page_number": 14
+            }
+          ]
+        },
+        {
+          "tag": "time the loan was originated",
+          "content": [
+            {
+              "text": "or modified.",
+              "page_number": 14
+            }
+          ]
+        },
+        {
+          "tag": "14 October 2018",
+          "content": []
+        },
+        {
+          "tag": "VARIABLE NAME DESCRIPTION DISCLOSURE CALCULATION",
+          "content": [
+            {
+              "text": "Current Average The simple average dollar Current Average Mortgage Loan Amount =",
+              "page_number": 15
+            }
+          ]
+        },
+        {
+          "tag": "Current Average Mortgage Loan Amount =",
+          "content": [
+            {
+              "text": "(Sum (Mortgage Loan Amount rounded to nearest 1000)) / (Count (Loans in Pool)) • Round to the second decimal. • If Mortgage Loan Amount is invalid, the loan is excluded from the Current Average Loan Size calculation. Current Weighted The weighted average dollar Current WA Mortgage Loan Amount =",
+              "page_number": 15
+            }
+          ]
+        },
+        {
+          "tag": "Loan Amount stated on the notes at the",
+          "content": [
+            {
+              "text": "∑ ((𝑀𝑜𝑟𝑡𝑔𝑎𝑔𝑒 𝐿𝑜𝑎𝑛 𝐴𝑚𝑜𝑢𝑛𝑡 𝑟𝑜𝑢𝑛𝑑𝑒𝑑 𝑡𝑜 𝑛𝑒𝑎𝑟𝑒𝑠𝑡 1000)∗(𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 15
+            }
+          ]
+        },
+        {
+          "tag": "𝐿𝑜𝑎𝑛 (1)",
+          "content": [
+            {
+              "text": "originated or modified. __________________________________________________________________________________",
+              "page_number": 15
+            }
+          ]
+        },
+        {
+          "tag": "Current WA Mortgage Loan Amount =",
+          "content": [
+            {
+              "text": "(Sum ((Mortgage Loan Amount rounded to nearest 1000) * (Current Investor Loan UPB))) / (Sum (Current Investor",
+              "page_number": 15
+            }
+          ]
+        },
+        {
+          "tag": "Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest thousand • If Mortgage Loan Amount is invalid, the loan is excluded from the Current WA Loan Size calculation.",
+              "page_number": 15
+            }
+          ]
+        },
+        {
+          "tag": "adjustable-rate, and Initial",
+          "content": [
+            {
+              "text": "(Loan Maturity Date (MM/YY) – Loan First Payment Date (MM/YY) + 1)",
+              "page_number": 15
+            }
+          ]
+        },
+        {
+          "tag": "number of scheduled",
+          "content": [
+            {
+              "text": "monthly payments of the • Cap = Product Term * 12 mortgage, between the first • If calculated Loan Term < 1 or > Cap, set OLT to Cap value. payment date and the • If Loan First Payment Date and Loan Maturity Date are not valid, set Loan Term to Cap value",
+              "page_number": 15
+            }
+          ]
+        },
+        {
+          "tag": "maturity date of the",
+          "content": [
+            {
+              "text": "mortgage. Current Weighted The weighted average Current WA Loan Term =",
+              "page_number": 15
+            }
+          ]
+        },
+        {
+          "tag": "∑ ((𝐿𝑜𝑎𝑛 𝑇𝑒𝑟𝑚)∗(𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+          "content": [
+            {
+              "text": "payments are due.",
+              "page_number": 15
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "Current WA Loan Term = (Sum ((Loan Term) * (Current Investor Loan UPB))) / (Sum (Current Investor Loan",
+              "page_number": 15
+            }
+          ]
+        },
+        {
+          "tag": "UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer.",
+              "page_number": 15
+            }
+          ]
+        },
+        {
+          "tag": "15 October 2018",
+          "content": []
+        },
+        {
+          "tag": "VARIABLE NAME DESCRIPTION DISCLOSURE CALCULATION",
+          "content": [
+            {
+              "text": "Current Remaining The number of scheduled Fixed-rate (non-Initial Interest Mortgages)",
+              "page_number": 16
+            }
+          ]
+        },
+        {
+          "tag": "(RMM) reduce the Current Investor Current RMM =",
+          "content": [
+            {
+              "text": "Loan UPB to zero.",
+              "page_number": 16
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "Current RMM = - (FUNCTION LOG10 (1- (Current Investor Loan UPB*((Current Interest Rate/1200)/Monthly P&I Payment)))) / FUNCTION LOG10 (1 + (Current Interest Rate/1200)) • Round up to next integer • If RMM > ((Loan Maturity Date(MM/YY)) – (Current Factor Date(MM/YY))), then set RMM =",
+              "page_number": 16
+            }
+          ]
+        },
+        {
+          "tag": "((Loan Maturity Date(MM/YY)) – (Current Factor Date(MM/YY)))",
+          "content": [
+            {
+              "text": "• RMM Cap = Pool Maturity Date (MM/YY) – Current Factor Date (MM/YY) • If RMM > RMM Cap, then set RMM to Cap value.",
+              "page_number": 16
+            }
+          ]
+        },
+        {
+          "tag": "Adjustable-rate Mortgages (ARMs) and Initial Interest Mortgages:",
+          "content": [
+            {
+              "text": "Current RMM = ((Loan Maturity Date(MM/YY)) – (Prior Factor Date(MM/YY))) • For Initial Interest mortgages that have reached the Initial Interest First P&I Payment Date, use the fixed-rate (non-initial Interest mortgage) calculation. • RMM Cap = Pool Maturity Date (MM/YY) – Prior Factor Date (MM/YY) • If RMM > RMM Cap, then set RMM to Cap value. Current Weighted The weighted average Current WA Remaining Maturity =",
+              "page_number": 16
+            }
+          ]
+        },
+        {
+          "tag": "value accounts for the impact OR",
+          "content": [
+            {
+              "text": "of any curtailments. Current WA Remaining Maturity = (Sum ((Loan RMM) * (Current Investor Loan UPB))) / (Sum (Current Investor",
+              "page_number": 16
+            }
+          ]
+        },
+        {
+          "tag": "Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer.",
+              "page_number": 16
+            }
+          ]
+        },
+        {
+          "tag": "Breakout Variables",
+          "content": [
+            {
+              "text": "• Next Interest Rate Adjustment Date • Property Type • Number of Borrowers • Non-Standard Loan Type • Loan-To-Value (LTV) Not Available • Channel • First Time Home Buyer • Government Insured/Guarantee • CLTV Not Available • Property State • Loan Purpose • Interest Only First P&I Payment Date • Debt-To-Income (DTI) Not Available • Seller Name • Occupancy Status • Not Paying Principal in First Distribution • Borrower Credit Score Not Available • Servicer Name • Number of Units • Origination Year • Days Delinquent • Mortgage Insurance Coverage • Mortgage Insurance Cancellation • Collateral List",
+              "page_number": 16
+            }
+          ]
+        },
+        {
+          "tag": "Monthly PC Disclosure Calculations",
+          "content": [
+            {
+              "text": "For each applicable Stratified Variable: Number of Breakout Variable Loans OR Count (Breakout Variable Loans)",
+              "page_number": 16
+            }
+          ]
+        },
+        {
+          "tag": "16 October 2018",
+          "content": []
+        },
+        {
+          "tag": "Aggregate Investor Loan UPB",
+          "content": [
+            {
+              "text": "For each applicable Breakout Variable: ∑𝐿𝑜𝑎𝑛 (𝑁)Breakout Variable Current Investor Loan UPB",
+              "page_number": 17
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "(Sum (Breakout Variable Loan Current Investor Loan UPB)) / (Sum (Current Investor Loan UPB)) * 100 • Round to the one-hundredth decimal place. • Note: The sum of the % of UPB for the mortgages within a PC may not add up to 100% due to rounding.",
+              "page_number": 17
+            }
+          ]
+        },
+        {
+          "tag": "17 October 2018",
+          "content": []
+        },
+        {
+          "tag": "Variable Name Description Disclosure Calculation",
+          "content": [
+            {
+              "text": "Origination For reperforming, modified If origination credit score is < 300 or > 850, the credit score will be disclosed as “Not Available,” which will be Credit Score fixed-rate and modified indicated by 9999.",
+              "page_number": 18
+            }
+          ]
+        },
+        {
+          "tag": "borrower during the loan",
+          "content": [
+            {
+              "text": "origination process. Weighted For reperforming, modified WA Origination Credit Score =",
+              "page_number": 18
+            }
+          ]
+        },
+        {
+          "tag": "Origination step-rate loans, the 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "Credit Score weighted average ∑ ((𝑂𝑟𝑖𝑔𝑖𝑛𝑎𝑡𝑖𝑜𝑛 𝐶𝑟𝑒𝑑𝑖𝑡 𝑆𝑐𝑜𝑟𝑒)∗(𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 18
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA Origination Credit Score = (Sum ((Origination Credit Score) * (Issuance Investor Loan UPB))) / (Sum (Issuance",
+              "page_number": 18
+            }
+          ]
+        },
+        {
+          "tag": "Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer. • If credit score is < 300 or > 850, the loan is excluded from the WA Origination Credit Score calculation. Updated Credit For reinstated, If Updated Credit Score is < 300 or > 850, the Updated Credit Score will be disclosed as “Not Available,” which will Score reperforming, modified be indicated by 9999.",
+              "page_number": 18
+            }
+          ]
+        },
+        {
+          "tag": "provided at the time of",
+          "content": [
+            {
+              "text": "issuance.",
+              "page_number": 18
+            }
+          ]
+        },
+        {
+          "tag": "Credit Score fixed-rate and modified 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "step-rate loans, the ∑ ((𝑈𝑝𝑑𝑎𝑡𝑒𝑑 𝐶𝑟𝑒𝑑𝑖𝑡 𝑆𝑐𝑜𝑟𝑒)∗(𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 18
+            }
+          ]
+        },
+        {
+          "tag": "∑ 𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵",
+          "content": [
+            {
+              "text": "issuance.",
+              "page_number": 18
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA Updated Credit Score = (Sum ((Updated Credit Score) * (Issuance Investor Loan UPB))) / (Sum (Investor",
+              "page_number": 18
+            }
+          ]
+        },
+        {
+          "tag": "UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer. • If credit score is < 300 or > 850, the loan is excluded from the WA Updated Credit Score calculation. Loan Age The number of scheduled Loan Age = ((As of Date (MM/YY) – First Payment Date (MM/YY)) + 1)",
+              "page_number": 18
+            }
+          ]
+        },
+        {
+          "tag": "payments from the time",
+          "content": [
+            {
+              "text": "• Note: To ensure the age measurement commences with the first full month after the note origination month, we",
+              "page_number": 18
+            }
+          ]
+        },
+        {
+          "tag": "the loan was originated or",
+          "content": [
+            {
+              "text": "add 1.",
+              "page_number": 18
+            }
+          ]
+        },
+        {
+          "tag": "modified up to and",
+          "content": [
+            {
+              "text": "• If Loan Age > Loan Term, set to prior month Loan Age + 1",
+              "page_number": 18
+            }
+          ]
+        },
+        {
+          "tag": "including the current",
+          "content": [
+            {
+              "text": "reporting period.",
+              "page_number": 18
+            }
+          ]
+        },
+        {
+          "tag": "18 October 2018",
+          "content": []
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA Loan Age = (Sum ((Loan Age) * (Issuance Investor Loan UPB))) / (Sum (Issuance Investor Loan UPB)) • Round to the nearest integer. Loan Age as of For reperforming, modified Loan Age as of Modification Date = (Modification Date (MM/YY) – First Payment Date (MM/YY)) +1 Modification Date fixed-rate and modified • Round to the nearest integer.",
+              "page_number": 19
+            }
+          ]
+        },
+        {
+          "tag": "to and including the",
+          "content": [
+            {
+              "text": "current reporting period. Months to Next For reperforming, modified Months to Next Step Rate Adjustment Date = (Next Step Rate Adjustment Date (MM/YY) – As of Date (MM/YY))",
+              "page_number": 19
+            }
+          ]
+        },
+        {
+          "tag": "mortgage interest rate",
+          "content": [
+            {
+              "text": "increases. Weighted For reperforming, modified WA Months to Next Step Rate Adjustment Date =",
+              "page_number": 19
+            }
+          ]
+        },
+        {
+          "tag": "to Next Step Rate weighted average number",
+          "content": [
+            {
+              "text": "∑ ((𝑀𝑜𝑛𝑡ℎ𝑠 𝑡𝑜 𝑁𝑒𝑥𝑡 𝑆𝑡𝑒𝑝 𝑅𝑎𝑡𝑒 𝐴𝑑𝑗𝑢𝑠𝑡𝑚𝑒𝑛𝑡 𝐷𝑎𝑡𝑒)∗(𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 19
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA Months to Next Step Rate Adjustment Date = (Sum ((Loan Months to Next Step Rate Adjustment Date) * (Issuance Investor Loan UPB))) / (Sum (Issuance Investor Loan UPB)) • Round to nearest integer Origination For reperforming, The Origination CLTV ratio will be disclosed as “Not Available,” which will be indicated by a 999, if the ratio is < 1% or Combined Loan- modified fixed-rate and > 998%.",
+              "page_number": 19
+            }
+          ]
+        },
+        {
+          "tag": "at origination by the value",
+          "content": [
+            {
+              "text": "of the property.",
+              "page_number": 19
+            }
+          ]
+        },
+        {
+          "tag": "appraised property value",
+          "content": [
+            {
+              "text": "for a refinance.",
+              "page_number": 19
+            }
+          ]
+        },
+        {
+          "tag": "19 October 2018",
+          "content": []
+        },
+        {
+          "tag": "Origination modified step-rate loans, 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "Combined Loan- the weighted average ∑ ((𝑂𝑟𝑖𝑔𝑖𝑛𝑎𝑡𝑖𝑜𝑛 𝐶𝐿𝑇𝑉)∗(𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 20
+            }
+          ]
+        },
+        {
+          "tag": "∑ 𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵",
+          "content": [
+            {
+              "text": "of the property.",
+              "page_number": 20
+            }
+          ]
+        },
+        {
+          "tag": "sales price or the",
+          "content": [
+            {
+              "text": "WA Origination CLTV = (Sum ((Origination CLTV Ratio) * (Issuance Investor Loan UPB))) / (Sum (Issuance Investor",
+              "page_number": 20
+            }
+          ]
+        },
+        {
+          "tag": "appraised property value",
+          "content": [
+            {
+              "text": "• Round to the nearest integer. for a refinance. • The loan Origination CLTV Ratio is excluded from the WA Origination CLTV calculation if the ratio is <1% or >998% Debt-to-Income The ratio obtained by (Borrower Total Monthly Liabilities Amount / Borrower Total Monthly Income Amount) * 100",
+              "page_number": 20
+            }
+          ]
+        },
+        {
+          "tag": "debt expense by the total",
+          "content": [
+            {
+              "text": "• Round to nearest integer • The DTI Ratio will be disclosed as “Not Available,” indicated by 999, if the ratio is < 0% or > 65%.",
+              "page_number": 20
+            }
+          ]
+        },
+        {
+          "tag": "loan was originated or",
+          "content": [
+            {
+              "text": "modified.",
+              "page_number": 20
+            }
+          ]
+        },
+        {
+          "tag": "borrowers at the time the 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "loans were originated or ∑ 𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵 modified.",
+              "page_number": 20
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA DTI = (Sum ((DTI Ratio) * (Issuance Investor Loan UPB))) / (Sum (Issuance Investor Loan UPB)) • Round to the nearest integer • The loan DTI Ratio is excluded from the WA DTI calculation if the ratio is < 0% or > 65%. Origination Debt- For reperforming, (Borrower Total Monthly Liabilities Amount / Borrower Total Monthly Income Amount) * 100",
+              "page_number": 20
+            }
+          ]
+        },
+        {
+          "tag": "to-Income (DTI) modified fixed-rate and",
+          "content": [
+            {
+              "text": "Ratio modified step-rate loans, • Round to nearest integer the ratio obtained by • The Origination DTI Ratio will be disclosed as “Not Available,” indicated by 999, if the ratio is < 0% or > 65%.",
+              "page_number": 20
+            }
+          ]
+        },
+        {
+          "tag": "borrower at the time the",
+          "content": [
+            {
+              "text": "loan was originated.",
+              "page_number": 20
+            }
+          ]
+        },
+        {
+          "tag": "Origination Debt- modified step-rate loans, 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "to-Income (DTI) the weighted average ∑ ((𝑂𝑟𝑖𝑔𝑖𝑛𝑎𝑡𝑖𝑜𝑛 𝐷𝑇𝐼 𝑅𝑎𝑡𝑖𝑜)∗(𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 20
+            }
+          ]
+        },
+        {
+          "tag": "∑ 𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵",
+          "content": [
+            {
+              "text": "loan was originated.",
+              "page_number": 20
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA Origination DTI Ratio = (Sum ((Origination DTI Ratio) * (Issuance Investor Loan UPB))) / (Sum (Issuance",
+              "page_number": 20
+            }
+          ]
+        },
+        {
+          "tag": "Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer • The loan DTI Ratio is excluded from the WA DTI calculation if the ratio is < 0% or > 65%.",
+              "page_number": 20
+            }
+          ]
+        },
+        {
+          "tag": "20 October 2018",
+          "content": []
+        },
+        {
+          "tag": "Variable Name Description Disclosure Calculation",
+          "content": [
+            {
+              "text": "Estimated Loan- For reinstated, Estimated LTV ratios that are unavailable, below 6% or greater than 300% will be disclosed as “Not Available,” which to-Value (LTV) reperforming, modified is indicated by 999.",
+              "page_number": 21
+            }
+          ]
+        },
+        {
+          "tag": "the issuer, at the time of",
+          "content": [
+            {
+              "text": "issuance.",
+              "page_number": 21
+            }
+          ]
+        },
+        {
+          "tag": "Average reperforming, modified 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "Estimated Loan- fixed-rate and modified ∑ ((𝐸𝑠𝑡𝑖𝑚𝑎𝑡𝑒𝑑 𝐿𝑇𝑉 𝑅𝑎𝑡𝑖𝑜)∗(𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 21
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "issuance. WA Estimated LTV = (Sum ((Loan Estimated LTV Ratio) * (Issuance Investor Loan UPB))) / (Sum (Issuance Investor",
+              "page_number": 21
+            }
+          ]
+        },
+        {
+          "tag": "Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer. • If Estimated LTV ratio is <6% or >300%, the loan is excluded from the WA Estimated LTV calculation.",
+              "page_number": 21
+            }
+          ]
+        },
+        {
+          "tag": "(LTV) modified step-rate loans,",
+          "content": [
+            {
+              "text": "Mortgage Loan Amount / (Min (Sales Price, Appraised Value)) * 100",
+              "page_number": 21
+            }
+          ]
+        },
+        {
+          "tag": "loan at origination by the",
+          "content": [
+            {
+              "text": "value of the property. Mortgage Loan Amount /Appraised Value * 100",
+              "page_number": 21
+            }
+          ]
+        },
+        {
+          "tag": "Property value reflects",
+          "content": [
+            {
+              "text": "• Truncate at the 2nd decimal and round UP to the higher integer",
+              "page_number": 21
+            }
+          ]
+        },
+        {
+          "tag": "either the lesser of the",
+          "content": [
+            {
+              "text": "sales price or the • LTV ratios that are unavailable, below 1% or greater than 998% will be disclosed as “Not Available,” indicated by appraised property value 999.",
+              "page_number": 21
+            }
+          ]
+        },
+        {
+          "tag": "appraised property value",
+          "content": [
+            {
+              "text": "for a refinance.",
+              "page_number": 21
+            }
+          ]
+        },
+        {
+          "tag": "Origination modified step-rate loans, 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "Loan-to-Value the weighted average ∑ ((𝑂𝑟𝑖𝑔𝑖𝑛𝑎𝑡𝑖𝑜𝑛 𝐿𝑇𝑉 𝑅𝑎𝑡𝑖𝑜)∗(𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 21
+            }
+          ]
+        },
+        {
+          "tag": "loans at origination by the 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "values of the properties.",
+              "page_number": 21
+            }
+          ]
+        },
+        {
+          "tag": "appraised property value",
+          "content": [
+            {
+              "text": "WA Origination LTV = (Sum ((Loan LTV Ratio) * (Issuance Investor Loan UPB))) / (Sum (Issuance Investor Loan",
+              "page_number": 21
+            }
+          ]
+        },
+        {
+          "tag": "appraised property value",
+          "content": [
+            {
+              "text": "for a refinance. • Round to the nearest integer. • If the Origination LTV ratio is <1% or >998%, the loan is excluded from the WA Origination LTV calculation.",
+              "page_number": 21
+            }
+          ]
+        },
+        {
+          "tag": "21 October 2018",
+          "content": []
+        },
+        {
+          "tag": "Variable Name Description Disclosure Calculation",
+          "content": [
+            {
+              "text": "Average The simple average dollar Average Mortgage Loan Amount =",
+              "page_number": 22
+            }
+          ]
+        },
+        {
+          "tag": "Mortgage Loan amount of the loans as",
+          "content": [
+            {
+              "text": "Amount stated on the notes at the 𝐿𝑜𝑎𝑛 (𝑁) time the loans were ∑ (𝑀𝑜𝑟𝑡𝑔𝑎𝑔𝑒 𝐿𝑜𝑎𝑛 𝐴𝑚𝑜𝑢𝑛𝑡 𝑟𝑜𝑢𝑛𝑑𝑒𝑑 𝑡𝑜 𝑛𝑒𝑎𝑟𝑠𝑒𝑠𝑡 1000) originated or modified.",
+              "page_number": 22
+            }
+          ]
+        },
+        {
+          "tag": "For reperforming,",
+          "content": [
+            {
+              "text": "modified fixed-rate and Total Number of Loans in the Pool",
+              "page_number": 22
+            }
+          ]
+        },
+        {
+          "tag": "the interest bearing and",
+          "content": [
+            {
+              "text": "non-interest bearing Average Mortgage Loan Amount = (Sum (Mortgage Loan Amount rounded to nearest 1000)) / (Count (Loans in",
+              "page_number": 22
+            }
+          ]
+        },
+        {
+          "tag": "amount. Pool))",
+          "content": [
+            {
+              "text": "• Round to the nearest dollar. • If the Mortgage Loan Amount is invalid, the loan is excluded from the Average Loan Size calculation. Mortgage Loan The dollar amount of the • Round to the nearest thousand for the life of the loan Amount loan as stated on the note • If Mortgage Loan Amount < $500, set to actual value.",
+              "page_number": 22
+            }
+          ]
+        },
+        {
+          "tag": "at the time the loan was",
+          "content": [
+            {
+              "text": "originated or modified. Weighted The weighted average WA Mortgage Loan Amount =",
+              "page_number": 22
+            }
+          ]
+        },
+        {
+          "tag": "Average dollar amount of the loans",
+          "content": [
+            {
+              "text": "Mortgage Loan as stated on the notes at 𝐿𝑜𝑎𝑛 (𝑁) Amount the time the loans were ∑ ((𝑀𝑜𝑟𝑡𝑔𝑎𝑔𝑒 𝐿𝑜𝑎𝑛 𝐴𝑚𝑜𝑢𝑛𝑡 𝑟𝑜𝑢𝑛𝑑𝑒𝑑 𝑡𝑜 𝑛𝑒𝑎𝑟𝑠𝑒𝑠𝑡 1000)∗(𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵)) originated or modified.",
+              "page_number": 22
+            }
+          ]
+        },
+        {
+          "tag": "non-interest bearing OR",
+          "content": [
+            {
+              "text": "amount. WA Mortgage Loan Amount = (Sum ((Mortgage Loan Amount rounded to the nearest 1000) * (Issuance Investor",
+              "page_number": 22
+            }
+          ]
+        },
+        {
+          "tag": "Loan UPB))) / (Sum (Issuance Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest thousand. • If the Mortgage Loan Amount is invalid, the loan is excluded from the WA Loan Size calculation. Average For reperforming, Average Origination Mortgage Loan Amount =",
+              "page_number": 22
+            }
+          ]
+        },
+        {
+          "tag": "Mortgage Loan modified step-rate loans, 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "Amount the simple average dollar ∑ (𝑂𝑟𝑖𝑔𝑖𝑛𝑎𝑡𝑖𝑜𝑛 𝑀𝑜𝑟𝑡𝑔𝑎𝑔𝑒 𝐿𝑜𝑎𝑛 𝐴𝑚𝑜𝑢𝑛𝑡 𝑟𝑜𝑢𝑛𝑑𝑒𝑑 𝑡𝑜 𝑛𝑒𝑎𝑟𝑠𝑒𝑠𝑡 1000)",
+              "page_number": 22
+            }
+          ]
+        },
+        {
+          "tag": "notes at the time the loans",
+          "content": [
+            {
+              "text": "were originated. Total Number of Loans in the Pool",
+              "page_number": 22
+            }
+          ]
+        },
+        {
+          "tag": "This value represents",
+          "content": [
+            {
+              "text": "both the interest bearing Average Origination Mortgage Loan Amount = (Sum (Origination Mortgage Loan Amount rounded to nearest and non-interest bearing 1000)) / (Count (Loans in Pool) amount. • Round to the nearest thousand. • If the Origination Mortgage Loan Amount is invalid, the loan is excluded from the Origination Average Loan Size calculation. Weighted For reperforming, WA Origination Mortgage Loan Amount =",
+              "page_number": 22
+            }
+          ]
+        },
+        {
+          "tag": "Origination modified step-rate loans, 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "Mortgage Loan the weighted average ∑ ((𝑂𝑟𝑖𝑔𝑖𝑛𝑎𝑡𝑖𝑛 𝑀𝑜𝑟𝑡𝑔𝑎𝑔𝑒 𝐿𝑜𝑎𝑛 𝐴𝑚𝑜𝑢𝑛𝑡 𝑟𝑜𝑢𝑛𝑑𝑒𝑑 𝑡𝑜 𝑛𝑒𝑎𝑟𝑠𝑒𝑠𝑡 1000)∗(𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 22
+            }
+          ]
+        },
+        {
+          "tag": "𝐿𝑜𝑎𝑛 (1)",
+          "content": [
+            {
+              "text": "in the security as stated ____________________________________________________________________________",
+              "page_number": 22
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA Origination Mortgage Loan Amount = (Sum ((Origination Mortgage Loan Amount rounded to the nearest 1000) * (Issuance Investor Loan UPB))) / (Sum (Issuance Investor Loan UPB)) • Round to the nearest thousand. • If the Origination Mortgage Loan Amount is invalid, the loan is excluded from the WA Origination Loan Size calculation.",
+              "page_number": 22
+            }
+          ]
+        },
+        {
+          "tag": "22 October 2018",
+          "content": []
+        },
+        {
+          "tag": "rate, and Initial Interest",
+          "content": [
+            {
+              "text": "mortgages, the number of (Modified Mortgage Maturity Date (MM/YY) – Modified Mortgage First Payment Date (MM/YY) + 1)",
+              "page_number": 23
+            }
+          ]
+        },
+        {
+          "tag": "scheduled monthly",
+          "content": [
+            {
+              "text": "• Cap = Product Term * 12",
+              "page_number": 23
+            }
+          ]
+        },
+        {
+          "tag": "payments of the",
+          "content": [
+            {
+              "text": "• If calculated Loan Term < 1 or > Cap, set Loan Term to Cap value mortgage, between the • If Modified Mortgage First Payment Date and Modified Mortgage Maturity Date are not valid, set Loan Term to Cap first payment date and the value.",
+              "page_number": 23
+            }
+          ]
+        },
+        {
+          "tag": "maturity date of the",
+          "content": [
+            {
+              "text": "mortgage.",
+              "page_number": 23
+            }
+          ]
+        },
+        {
+          "tag": "Term which regularly scheduled 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "borrower payments are ∑ ((𝐿𝑜𝑎𝑛 𝑇𝑒𝑟𝑚)∗(𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 23
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA Loan Term = (Sum ((Loan Term) * (Issuance Investor Loan UPB))) / (Sum (Issuance Investor Loan UPB)) • Round to the nearest integer. Origination Loan For reperforming, Loan Term = (Origination Maturity Date (MM/YY) – Origination First Payment Date (MM/YY) + 1)",
+              "page_number": 23
+            }
+          ]
+        },
+        {
+          "tag": "Term modified fixed-rate and",
+          "content": [
+            {
+              "text": "modified step-rate loans, • Cap = Modified PC Product Term * 12 • If calculated Origination Loan Term < 1 set Origination Loan Term to Cap value.",
+              "page_number": 23
+            }
+          ]
+        },
+        {
+          "tag": "the number of months in",
+          "content": [
+            {
+              "text": "• If Origination First Payment Date and Origination Maturity Date are not valid, set Origination Loan Term to Cap",
+              "page_number": 23
+            }
+          ]
+        },
+        {
+          "tag": "which regularly scheduled",
+          "content": [
+            {
+              "text": "value.",
+              "page_number": 23
+            }
+          ]
+        },
+        {
+          "tag": "at the time the loan was",
+          "content": [
+            {
+              "text": "originated.",
+              "page_number": 23
+            }
+          ]
+        },
+        {
+          "tag": "Origination Loan modified step-rate loans, 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "Term the weighted average ∑ ((𝑂𝑟𝑖𝑔𝑖𝑛𝑎𝑡𝑖𝑜𝑛 𝐿𝑜𝑎𝑛 𝑇𝑒𝑟𝑚)∗(𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 23
+            }
+          ]
+        },
+        {
+          "tag": "∑ 𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵",
+          "content": [
+            {
+              "text": "originated.",
+              "page_number": 23
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA Origination Loan Term = (Sum ((Origination Loan Term) * (Issuance Investor Loan UPB))) / (Sum (Issuance",
+              "page_number": 23
+            }
+          ]
+        },
+        {
+          "tag": "Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer. Issuance The aggregate unpaid Issuance Investor Security UPB =",
+              "page_number": 23
+            }
+          ]
+        },
+        {
+          "tag": "Investor Security principal balance of the 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "UPB loans as they contribute to ∑ 𝐼𝑠𝑠𝑢𝑎𝑛𝑐𝑒 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵",
+              "page_number": 23
+            }
+          ]
+        },
+        {
+          "tag": "at the time the security OR",
+          "content": [
+            {
+              "text": "was issued. Issuance Investor Security UPB = (Sum (Issuance Investor Loan UPB)) Interest Bearing For modified fixed-rate Interest Bearing Mortgage Loan Amount =",
+              "page_number": 23
+            }
+          ]
+        },
+        {
+          "tag": "𝐿𝑜𝑎𝑛 (1)",
+          "content": [
+            {
+              "text": "at the time of modification.",
+              "page_number": 23
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "Interest Bearing Mortgage Loan Amount= (Sum (Interest Bearing Mortgage Loan Amount))",
+              "page_number": 23
+            }
+          ]
+        },
+        {
+          "tag": "23 October 2018",
+          "content": []
+        },
+        {
+          "tag": "s",
+          "content": [
+            {
+              "text": ". tor Loan UPB to − Log 1−(Issuance Investor Loan UPB∗(",
+              "page_number": 24
+            }
+          ]
+        },
+        {
+          "tag": "curtailments. OR",
+          "content": [
+            {
+              "text": "RMM = - (FUNCTION LOG10 (1- (Issuance Investor Loan UPB*((Issuance Interest Rate/1200)/Monthly P&I Payment at Origination)))) / FUNCTION LOG10 (1 + (Issuance Interest Rate/1200)) • Round up to next integer • If Loan First Payment Date > Issue Date +1, use RMM + 1 • If RMM > ((Loan Maturity Date(MM/YY)) – (Issue Date(MM/YY))), then set RMM =",
+              "page_number": 24
+            }
+          ]
+        },
+        {
+          "tag": "((Loan Maturity Date(MM/YY)) – (Issue Date(MM/YY)))",
+          "content": [
+            {
+              "text": "• RMM Cap = Pool Maturity Date (MM/YY) – Issue Date (MM/YY) • If RMM > RMM Cap, then set RMM to Cap value. WA Issuance The weighted average WA Remaining Maturity =",
+              "page_number": 24
+            }
+          ]
+        },
+        {
+          "tag": "the impact of any OR",
+          "content": [
+            {
+              "text": "curtailments. WA Remaining Maturity = (Sum ((Loan RMM) * (Issuance Investor Loan UPB))) / (Sum (Issuance Investor Loan",
+              "page_number": 24
+            }
+          ]
+        },
+        {
+          "tag": "UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer.",
+              "page_number": 24
+            }
+          ]
+        },
+        {
+          "tag": "24 October 2018",
+          "content": []
+        },
+        {
+          "tag": "Stratification Variables",
+          "content": [
+            {
+              "text": "• Loan-To-Value (LTV) Not Available • Property Type • Origination Channel • Next Step Rate Adjustment Date • CLTV Not Available • Not Paying Principal in First Distribution • Modification Program • Origination LTV Not Available • Debt-To-Income (DTI) Not Available • Property State • Modification Type • Origination CLTV Not Available • Days Delinquent • Seller Name • Modification Information • Origination DTI Not Available • Number of Borrowers • Servicer Name • Number of Modifications • Origination Credit Score Not Available",
+              "page_number": 25
+            },
+            {
+              "text": "• First Time Home Buyer • Mortgage Insurance Coverage • Deferred Unpaid Principal Balance • Origination Loan Purpose • Loan Purpose • Mortgage Insurance Cancellation • Estimated LTV Not Available • Origination Occupancy Status • Number of Units • Government Insured/Guarantee • Updated Credit Score Not Available • Collateral List • Origination Year • Number of Remaining Steps • Number of Steps - At Modification Modified Fixed Rate PC and Modified Step Rate PC Inception Disclosure Calculations For each Stratification Variable: Number of Stratification Variable Loans OR Count (Stratification Variable Loans)",
+              "page_number": 25
+            }
+          ]
+        },
+        {
+          "tag": "Aggregate Loan Count",
+          "content": [
+            {
+              "text": "For each Stratification Variable: Number of Stratification Variable Loans OR (Count (Stratification Variable Loans))/ (Count Loans in Pool) Percentage Loan Count Total Number of Loans in Pool OR (Count (Stratification Variable Loans)) / (Count (Loans in Pool)) • Round to the one-hundredth decimal place. • Note: The sum of the % of loans for the mortgages within a PC may not add up to 100.00% due to rounding. For each Stratification Variable: (Sum (Stratification Variable Loan Investor UPB))",
+              "page_number": 25
+            }
+          ]
+        },
+        {
+          "tag": "Aggregate Investor Loan UPB",
+          "content": [
+            {
+              "text": "For each Stratification Variable: ∑ 𝐿𝑜𝑎𝑛 (𝑁) Stratification Variable Issuance Investor Loan UPB",
+              "page_number": 25
+            }
+          ]
+        },
+        {
+          "tag": "𝐿𝑜𝑎𝑛 (1)",
+          "content": [
+            {
+              "text": "OR (Sum (Stratification Variable Loan Issuance Investor UPB)) / (Sum (Issuance Investor Loan UPB)) * 100 • Round to the one-hundredth decimal place. • Note: The sum of the % of UPB for the mortgages within a PC may not add up to 100.00% due to rounding.",
+              "page_number": 25
+            }
+          ]
+        },
+        {
+          "tag": "25 October 2018",
+          "content": []
+        },
+        {
+          "tag": "Variable Name Description Disclosure Calculation",
+          "content": [
+            {
+              "text": "Origination For reperforming, modified If Origination Credit Score is < 300 or > 850, the credit score will be disclosed as “Not Available,” which will be indicated Credit Score fixed-rate and modified by 9999.",
+              "page_number": 26
+            }
+          ]
+        },
+        {
+          "tag": "borrower during the loan",
+          "content": [
+            {
+              "text": "origination process. Current For reperforming, modified WA Origination Credit Score =",
+              "page_number": 26
+            }
+          ]
+        },
+        {
+          "tag": "Average step-rate loans, the 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "Origination weighted average ∑ ((𝑂𝑟𝑖𝑔𝑖𝑛𝑎𝑡𝑖𝑜𝑛 𝐶𝑟𝑒𝑑𝑖𝑡 𝑆𝑐𝑜𝑟𝑒)∗(𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 26
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA Origination Credit Score = (Sum ((Origination Credit Score) * (Current Investor Loan UPB))) / (Sum (Current",
+              "page_number": 26
+            }
+          ]
+        },
+        {
+          "tag": "Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer. • If credit score is < 300 or > 850, the loan is excluded from the WA Origination Credit Score calculation. Updated Credit For reinstated, If Updated Credit Score is < 300 or > 850, the Updated Credit Score will be disclosed as “Not Available,” which will be Score reperforming, modified indicated by 9999.",
+              "page_number": 26
+            }
+          ]
+        },
+        {
+          "tag": "provided at the time of",
+          "content": [
+            {
+              "text": "issuance. Current For reinstated, Current WA Updated Credit Score =",
+              "page_number": 26
+            }
+          ]
+        },
+        {
+          "tag": "Average fixed-rate and modified 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "Updated Credit step-rate loans, the ∑ ((𝑈𝑝𝑑𝑎𝑡𝑒𝑑 𝐶𝑟𝑒𝑑𝑖𝑡 𝑆𝑐𝑜𝑟𝑒)∗(𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 26
+            }
+          ]
+        },
+        {
+          "tag": "standardized credit score 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "provided at the time of ∑ 𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵 issuance.",
+              "page_number": 26
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "Current WA Updated Credit Score = (Sum ((Updated Credit Score) * (Current Investor Loan UPB))) / (Sum (Current",
+              "page_number": 26
+            }
+          ]
+        },
+        {
+          "tag": "Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer. • If credit score is < 300 or > 850, the loan is excluded from the WA Updated Credit Score calculation. Current Investor The aggregate unpaid The Current Investor Security UPB is derived from the mortgage balance as reported by the servicer. The Current Security UPB principal balance of the Investor Security UPB reflects any scheduled and unscheduled principal reductions applied to the mortgage.",
+              "page_number": 26
+            }
+          ]
+        },
+        {
+          "tag": "loans as they contribute to",
+          "content": [
+            {
+              "text": "the current balance of the Note: A loan’s Current Investor Security UPB may remain constant from one month to the next for several reasons. security. Possible reasons are outlined in the chart below:",
+              "page_number": 26
+            }
+          ]
+        },
+        {
+          "tag": "Mortgages can experience upward balance corrections. When these",
+          "content": [
+            {
+              "text": "corrections occur, the Current Investor UPB contributing to the Current Pool UPB will remain constant until the collected borrower’s mortgage balance is lower than the Current Investor UPB.",
+              "page_number": 26
+            }
+          ]
+        },
+        {
+          "tag": "26 October 2018",
+          "content": []
+        },
+        {
+          "tag": "Variable Name Description Disclosure Calculation",
+          "content": [
+            {
+              "text": "Current Loan The number of scheduled Current Loan Age = ((Current Security Factor Date (MM/YY) – First Payment Date (MM/YY)) + 1)",
+              "page_number": 27
+            }
+          ]
+        },
+        {
+          "tag": "Age payments from the time the",
+          "content": [
+            {
+              "text": "• Note: To ensure the age measurement commences with the first full month after the note origination month, we add",
+              "page_number": 27
+            }
+          ]
+        },
+        {
+          "tag": "loan was originated or",
+          "content": [
+            {
+              "text": "1.",
+              "page_number": 27
+            }
+          ]
+        },
+        {
+          "tag": "modified up to and including",
+          "content": [
+            {
+              "text": "• If Loan Age > Loan Term, set to prior month Loan Age + 1 the current reporting period. Current The weighted average Current WA Loan Age =",
+              "page_number": 27
+            }
+          ]
+        },
+        {
+          "tag": "Weighted number of scheduled",
+          "content": [
+            {
+              "text": "Average Loan payments from the time the 𝐿𝑜𝑎𝑛 (𝑁) Age loans were originated or ∑ ((𝐿𝑜𝑎𝑛 𝐴𝑔𝑒)∗(𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 27
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "Current WA Loan Age = (Sum ((Loan Age) * (Current Investor Loan UPB))) / (Sum (Current Investor Loan UPB)) • Round to the nearest integer. Current Months For reperforming, modified Current Months to Adjust =",
+              "page_number": 27
+            }
+          ]
+        },
+        {
+          "tag": "to Next Step step-rate loans, the number",
+          "content": [
+            {
+              "text": "(Loan Next Step Rate Adjustment Date (MM/YY) – Current Security Factor Date (MM/YY))",
+              "page_number": 27
+            }
+          ]
+        },
+        {
+          "tag": "Rate Adjustment of months from the current",
+          "content": [
+            {
+              "text": "Date month to the next date on • Round to the nearest integer.",
+              "page_number": 27
+            }
+          ]
+        },
+        {
+          "tag": "which the mortgage interest",
+          "content": [
+            {
+              "text": "rate increases. Current For reperforming, modified Current WA Months to Next Step Rate Adjustment Date =",
+              "page_number": 27
+            }
+          ]
+        },
+        {
+          "tag": "Average Months weighted average number",
+          "content": [
+            {
+              "text": "∑ ((𝑀𝑜𝑛𝑡ℎ𝑠 𝑡𝑜 𝑁𝑒𝑥𝑡 𝑆𝑡𝑒𝑝 𝑅𝑎𝑡𝑒 𝐴𝑑𝑗𝑢𝑠𝑡𝑚𝑒𝑛𝑡 𝐷𝑎𝑡𝑒)∗(𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 27
+            }
+          ]
+        },
+        {
+          "tag": "𝐿𝑜𝑎𝑛 (1)",
+          "content": [
+            {
+              "text": "Rate Adjustment month to the next date on ______________________________________________",
+              "page_number": 27
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "Current WA Months to Next Step Rate Adjustment Date = (Sum ((Loan Months to Next Step Rate Adjustment Date) * (Current Investor Loan UPB))) / (Sum (Current Investor Loan UPB)) • Round to the nearest integer. Origination For reperforming, modified The Origination CLTV ratio will be disclosed as “Not Available,” which will be indicated by a 999, if the ratio is <1% or Combined Loan- fixed-rate and modified >998%.",
+              "page_number": 27
+            }
+          ]
+        },
+        {
+          "tag": "origination by the value of",
+          "content": [
+            {
+              "text": "the property.",
+              "page_number": 27
+            }
+          ]
+        },
+        {
+          "tag": "property value for a",
+          "content": [
+            {
+              "text": "refinance.",
+              "page_number": 27
+            }
+          ]
+        },
+        {
+          "tag": "27 October 2018",
+          "content": []
+        },
+        {
+          "tag": "Variable Name Description Disclosure Calculation",
+          "content": [
+            {
+              "text": "Current For reperforming, modified Current WA Origination CLTV =",
+              "page_number": 28
+            }
+          ]
+        },
+        {
+          "tag": "Average step-rate loans, the 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "Origination weighted average ratio, ∑ ((𝑂𝑟𝑖𝑔𝑖𝑛𝑎𝑡𝑖𝑜𝑛 𝐶𝐿𝑇𝑉)∗(𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 28
+            }
+          ]
+        },
+        {
+          "tag": "∑ 𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵",
+          "content": [
+            {
+              "text": "the property.",
+              "page_number": 28
+            }
+          ]
+        },
+        {
+          "tag": "sales price or the appraised",
+          "content": [
+            {
+              "text": "Current WA Origination CLTV = (Sum ((Origination CLTV Ratio) * (Current Investor Loan UPB))) / (Sum (Current",
+              "page_number": 28
+            }
+          ]
+        },
+        {
+          "tag": "property value for a",
+          "content": [
+            {
+              "text": "• Round to the nearest integer. refinance. • The loan Origination CLTV Ratio is excluded from the WA Origination CLTV calculation if ratio is <1% or >998% Debt-to-Income The ratio obtained by (Borrower Total Monthly Liabilities Amount / Borrower Total Monthly Income Amount) * 100",
+              "page_number": 28
+            }
+          ]
+        },
+        {
+          "tag": "debt expense by the total",
+          "content": [
+            {
+              "text": "• Round to nearest integer • The DTI Ratio will be disclosed as “Not Available,” indicated by 999, if the ratio is < 0% or > 65%.",
+              "page_number": 28
+            }
+          ]
+        },
+        {
+          "tag": "loan was originated or",
+          "content": [
+            {
+              "text": "modified. Current The weighted average ratio Current WA DTI =",
+              "page_number": 28
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA DTI = (Sum ((DTI Ratio) * (Current Investor Loan UPB))) / (Sum (Current Investor Loan UPB)) • Round to the nearest integer • The loan DTI Ratio is excluded from the WA DTI calculation if > 0% and < 65%. Origination For reperforming, modified (Borrower Total Monthly Liabilities Amount / Borrower Total Monthly Income Amount) * 100",
+              "page_number": 28
+            }
+          ]
+        },
+        {
+          "tag": "Debt-to-Income fixed-rate and modified",
+          "content": [
+            {
+              "text": "(DTI) Ratio step-rate loans, the ratio • Round to nearest integer obtained by dividing the • The Origination DTI Ratio will be disclosed as “Not Available,” indicated by 999, if the ratio is < 0% or > 65%.",
+              "page_number": 28
+            }
+          ]
+        },
+        {
+          "tag": "of the borrower at the time",
+          "content": [
+            {
+              "text": "the loan was originated. Current For reperforming, modified Current WA Origination DTI Ratio =",
+              "page_number": 28
+            }
+          ]
+        },
+        {
+          "tag": "Average step-rate loans, the 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "Origination weighted average ratio ∑ ((𝑂𝑟𝑖𝑔𝑖𝑛𝑎𝑡𝑖𝑜𝑛 𝐷𝑇𝐼 𝑅𝑎𝑡𝑖𝑜)∗(𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 28
+            }
+          ]
+        },
+        {
+          "tag": "of the borrower at the time 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "the loan was originated.",
+              "page_number": 28
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "Current WA Origination DTI Ratio = (Sum ((Origination DTI Ratio) * (Current Investor Loan UPB))) / (Sum (Current",
+              "page_number": 28
+            }
+          ]
+        },
+        {
+          "tag": "Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer • The loan Origination DTI is excluded from the WA DTI calculation if the ratio is < 0% or > 65%.",
+              "page_number": 28
+            }
+          ]
+        },
+        {
+          "tag": "28 October 2018",
+          "content": []
+        },
+        {
+          "tag": "Variable Name Description Disclosure Calculation",
+          "content": [
+            {
+              "text": "Estimated Loan- For reinstated, Estimated LTV ratios that are unavailable, below 6% or greater than 300% will be disclosed as “Not Available,” which is to-Value (LTV) reperforming, modified indicated by 999.",
+              "page_number": 29
+            }
+          ]
+        },
+        {
+          "tag": "fixed-rate and modified",
+          "content": [
+            {
+              "text": "step-rate loans, the ratio • Truncate at the 2nd decimal and round UP to the higher integer",
+              "page_number": 29
+            }
+          ]
+        },
+        {
+          "tag": "issuer, at the time of",
+          "content": [
+            {
+              "text": "issuance.",
+              "page_number": 29
+            }
+          ]
+        },
+        {
+          "tag": "Weighted reperforming, modified 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "Average fixed-rate and modified ∑ ((𝐸𝑠𝑡𝑖𝑚𝑎𝑡𝑒𝑑 𝐿𝑇𝑉 𝑅𝑎𝑡𝑖𝑜)∗(𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 29
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "issuance. Current WA Estimated LTV = (Sum ((Loan Estimated LTV Ratio) * (Current Investor Loan UPB))) / (Sum (Current",
+              "page_number": 29
+            }
+          ]
+        },
+        {
+          "tag": "Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer. • If Estimated LTV ratio is <6% or >300%, the loan is excluded from the WA Estimated LTV calculation.",
+              "page_number": 29
+            }
+          ]
+        },
+        {
+          "tag": "(LTV) step-rate loans, the ratio,",
+          "content": [
+            {
+              "text": "Mortgage Loan Amount / (Min (Sales Price, Appraised Value)) * 100",
+              "page_number": 29
+            }
+          ]
+        },
+        {
+          "tag": "origination by the value of",
+          "content": [
+            {
+              "text": "the property. Mortgage Loan Amount /Appraised Value * 100",
+              "page_number": 29
+            }
+          ]
+        },
+        {
+          "tag": "Property value reflects",
+          "content": [
+            {
+              "text": "• Truncate at the 2nd decimal and round UP to the higher integer",
+              "page_number": 29
+            }
+          ]
+        },
+        {
+          "tag": "either the lesser of the",
+          "content": [
+            {
+              "text": "sales price or the appraised • LTV ratios that are unavailable, below 1% or greater than 998% will be disclosed as “Not Available,” indicated by property value for a 999.",
+              "page_number": 29
+            }
+          ]
+        },
+        {
+          "tag": "property value for a",
+          "content": [
+            {
+              "text": "refinance. Current For reperforming, modified Current WA Origination LTV =",
+              "page_number": 29
+            }
+          ]
+        },
+        {
+          "tag": "Average step-rate loans, the 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "Origination weighted average ratio, ∑ ((𝑂𝑟𝑖𝑔𝑖𝑛𝑎𝑡𝑖𝑜𝑛 𝐿𝑇𝑉 𝑅𝑎𝑡𝑖𝑜)∗(𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 29
+            }
+          ]
+        },
+        {
+          "tag": "origination by the values of 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "the properties.",
+              "page_number": 29
+            }
+          ]
+        },
+        {
+          "tag": "property value for a",
+          "content": [
+            {
+              "text": "Current WA Origination LTV = (Sum ((Loan LTV Ratio) * (Current Investor Loan UPB))) / (Sum (Current Investor Loan",
+              "page_number": 29
+            }
+          ]
+        },
+        {
+          "tag": "property value for a",
+          "content": [
+            {
+              "text": "refinance. • Round to the nearest integer. • If the Origination LTV ratio is <1% or >998%, the loan is excluded from the WA Origination LTV calculation.",
+              "page_number": 29
+            }
+          ]
+        },
+        {
+          "tag": "29 October 2018",
+          "content": []
+        },
+        {
+          "tag": "Variable Name Description Disclosure Calculation",
+          "content": [
+            {
+              "text": "Current Average The simple average dollar Current Average Mortgage Loan Amount =",
+              "page_number": 30
+            }
+          ]
+        },
+        {
+          "tag": "stated on the notes at the 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "time the loans were ∑ (𝑀𝑜𝑟𝑡𝑔𝑎𝑔𝑒 𝐿𝑜𝑎𝑛 𝐴𝑚𝑜𝑢𝑛𝑡 𝑟𝑜𝑢𝑛𝑑𝑒𝑑 𝑡𝑜 𝑛𝑒𝑎𝑟𝑠𝑒𝑠𝑡 1000) originated or modified.",
+              "page_number": 30
+            }
+          ]
+        },
+        {
+          "tag": "For reperforming, modified",
+          "content": [
+            {
+              "text": "fixed-rate and modified Total Number of Loans in the Pool",
+              "page_number": 30
+            }
+          ]
+        },
+        {
+          "tag": "bearing and non-interest",
+          "content": [
+            {
+              "text": "bearing amount. Current Average Mortgage Loan Amount = (Sum (Mortgage Loan Amount rounded to nearest 1000)) / (Count (Loans",
+              "page_number": 30
+            }
+          ]
+        },
+        {
+          "tag": "in Pool))",
+          "content": [
+            {
+              "text": "• Round to the nearest thousand. • If the Mortgage Loan Amount is invalid, the loan is excluded from the Average Loan Size calculation. Current The weighted average Current WA Mortgage Loan Amount =",
+              "page_number": 30
+            }
+          ]
+        },
+        {
+          "tag": "Weighted dollar amount of the loans",
+          "content": [
+            {
+              "text": "Average Loan as stated on the notes at 𝐿𝑜𝑎𝑛 (𝑁) Size the time the loans were ∑ ((𝑀𝑜𝑟𝑡𝑔𝑎𝑔𝑒 𝐿𝑜𝑎𝑛 𝐴𝑚𝑜𝑢𝑛𝑡 𝑟𝑜𝑢𝑛𝑑𝑒𝑑 𝑡𝑜 𝑛𝑒𝑎𝑟𝑠𝑒𝑠𝑡 1000)∗(𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵)) originated or modified.",
+              "page_number": 30
+            }
+          ]
+        },
+        {
+          "tag": "fixed-rate and modified",
+          "content": [
+            {
+              "text": "step-rate loans, this value ∑ 𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵",
+              "page_number": 30
+            }
+          ]
+        },
+        {
+          "tag": "bearing amount. OR",
+          "content": [
+            {
+              "text": "Current WA Mortgage Loan Amount = (Sum ((Mortgage Loan Amount rounded to the nearest 1000) * (Current Investor Loan UPB))) / (Sum (Issuance Investor Loan UPB)) • Round to the nearest thousand. • If the Mortgage Loan Amount is invalid, the loan is excluded from the WA Loan Size calculation. Current Average For reperforming, modified Current Average Origination Mortgage Loan Amount =",
+              "page_number": 30
+            }
+          ]
+        },
+        {
+          "tag": "Mortgage Loan step-rate loans, the simple 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "Amount average dollar amount of ∑ (𝑂𝑟𝑖𝑔𝑖𝑛𝑎𝑡𝑖𝑜𝑛 𝑀𝑜𝑟𝑡𝑔𝑎𝑔𝑒 𝐿𝑜𝑎𝑛 𝐴𝑚𝑜𝑢𝑛𝑡 𝑟𝑜𝑢𝑛𝑑𝑒𝑑 𝑡𝑜 𝑛𝑒𝑎𝑟𝑠𝑒𝑠𝑡 1000)",
+              "page_number": 30
+            }
+          ]
+        },
+        {
+          "tag": "This value represents both",
+          "content": [
+            {
+              "text": "the interest bearing and Current Average Origination Mortgage Loan Amount = (Sum (Origination Mortgage Loan Amount rounded to non-interest bearing nearest 1000)) / (Count (Loans in Pool) amount. • Round to the nearest thousand. • If the Origination Mortgage Loan Amount is invalid, the loan is excluded from the Origination Average Loan Size calculation. Current For reperforming, modified Current WA Origination Mortgage Loan Amount =",
+              "page_number": 30
+            }
+          ]
+        },
+        {
+          "tag": "Average step-rate loans, the 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "Origination weighted average dollar ∑ ((𝑂𝑟𝑖𝑔𝑖𝑛𝑎𝑡𝑖𝑛 𝑀𝑜𝑟𝑡𝑔𝑎𝑔𝑒 𝐿𝑜𝑎𝑛 𝐴𝑚𝑜𝑢𝑛𝑡 𝑟𝑜𝑢𝑛𝑑𝑒𝑑 𝑡𝑜 𝑛𝑒𝑎𝑟𝑠𝑒𝑠𝑡 1000)∗(𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 30
+            }
+          ]
+        },
+        {
+          "tag": "𝐿𝑜𝑎𝑛 (1)",
+          "content": [
+            {
+              "text": "Amount security as stated on the ____________________________________________________________________________",
+              "page_number": 30
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "Current WA Origination Mortgage Loan Amount = (Sum ((Origination Mortgage Loan Amount rounded to the nearest 1000) * (Current Investor Loan UPB))) / (Sum (Current Investor Loan UPB)) • Round to the nearest thousand. • If the Origination Mortgage Loan Amount is invalid, the loan is excluded from the WA Origination Loan Size calculation.",
+              "page_number": 30
+            }
+          ]
+        },
+        {
+          "tag": "30 October 2018",
+          "content": []
+        },
+        {
+          "tag": "Variable Name Description Disclosure Calculation",
+          "content": [
+            {
+              "text": "Mortgage Loan The dollar amount of the • Round to the nearest thousand for the life of the loan Amount loan as stated on the note • If Mortgage Loan Amount < $500, set to actual value.",
+              "page_number": 31
+            }
+          ]
+        },
+        {
+          "tag": "at the time the loan was",
+          "content": [
+            {
+              "text": "originated or modified.",
+              "page_number": 31
+            }
+          ]
+        },
+        {
+          "tag": "bearing and non-interest",
+          "content": [
+            {
+              "text": "bearing amount. Origination For reperforming, modified • Round to the nearest thousand for the life of the loan Mortgage Loan fixed-rate and modified • If Mortgage Loan Amount < $500, set to actual value.",
+              "page_number": 31
+            }
+          ]
+        },
+        {
+          "tag": "note at the time the loans",
+          "content": [
+            {
+              "text": "were originated or modified. Loan Term The number of months in Loan Term =",
+              "page_number": 31
+            }
+          ]
+        },
+        {
+          "tag": "which regularly scheduled",
+          "content": [
+            {
+              "text": "borrower payments are (Modified Mortgage Maturity Date (MM/YY) – Modified Mortgage First Payment Date (MM/YY) + 1) due. • Cap = Product Term * 12 • If calculated Loan Term < 1 or > Cap, set Loan Term to Cap value • If Modified Mortgage First Payment Date and Modified Mortgage Maturity Date are not valid, set Loan Term to Cap value. Current The weighted average Current WA Loan Term =",
+              "page_number": 31
+            }
+          ]
+        },
+        {
+          "tag": "Average Loan regularly scheduled 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "Term borrower payments are ∑ ((𝐿𝑜𝑎𝑛 𝑇𝑒𝑟𝑚)∗(𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 31
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "WA Loan Term = (Sum ((Loan Term) * (Current Investor Loan UPB))) / (Sum (Current Investor Loan UPB)) • Round to the nearest integer. Origination Loan For reperforming, modified Origination Loan Term= (Origination Maturity Date (MM/YY) – Origination First Payment Date (MM/YY) + 1)",
+              "page_number": 31
+            }
+          ]
+        },
+        {
+          "tag": "Term fixed-rate and modified",
+          "content": [
+            {
+              "text": "step-rate loans, the number • Cap = Modified PC Product Term * 12 • If calculated Origination Loan Term < 1 set Origination Loan Term to Cap value.",
+              "page_number": 31
+            }
+          ]
+        },
+        {
+          "tag": "of months in which regularly",
+          "content": [
+            {
+              "text": "• If Origination First Payment Date and Origination Maturity Date are not valid, set Origination Loan Term to Cap value.",
+              "page_number": 31
+            }
+          ]
+        },
+        {
+          "tag": "on the note at the time the",
+          "content": [
+            {
+              "text": "loan was originated. Current For reperforming, modified WA Origination Loan Term =",
+              "page_number": 31
+            }
+          ]
+        },
+        {
+          "tag": "Average step-rate loans, the 𝐿𝑜𝑎𝑛 (𝑁)",
+          "content": [
+            {
+              "text": "Origination Loan weighted average number ∑ ((𝑂𝑟𝑖𝑔𝑖𝑛𝑎𝑡𝑖𝑜𝑛 𝐿𝑜𝑎𝑛 𝑇𝑒𝑟𝑚)∗(𝐶𝑢𝑟𝑟𝑒𝑛𝑡 𝐼𝑛𝑣𝑒𝑠𝑡𝑜𝑟 𝐿𝑜𝑎𝑛 𝑈𝑃𝐵))",
+              "page_number": 31
+            }
+          ]
+        },
+        {
+          "tag": "payments are due as stated",
+          "content": [
+            {
+              "text": "on the note at the time the 𝐿𝑜𝑎𝑛 (𝑁) loans were originated.",
+              "page_number": 31
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "Current WA Origination Loan Term = (Sum ((Origination Loan Term) * (Current Investor Loan UPB))) / (Sum (Current",
+              "page_number": 31
+            }
+          ]
+        },
+        {
+          "tag": "Investor Loan UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer.",
+              "page_number": 31
+            }
+          ]
+        },
+        {
+          "tag": "31 October 2018",
+          "content": []
+        },
+        {
+          "tag": "Maturity (RMM) Current Interest Rate",
+          "content": [
+            {
+              "text": "L oan UPB to zero. − Log 1−(Current Investor Loan UPB∗(",
+              "page_number": 32
+            }
+          ]
+        },
+        {
+          "tag": "OR",
+          "content": [
+            {
+              "text": "RMM = - (FUNCTION LOG10 (1- (Current Investor Loan UPB*((Current Interest Rate/1200)/Monthly P&I Payment at Origination)))) / FUNCTION LOG10 (1 + (Current Interest Rate/1200)) • Round up to next integer • If RMM > ((Loan Maturity Date(MM/YY)) – (Current Factor Date(MM/YY))), then set RMM =",
+              "page_number": 32
+            }
+          ]
+        },
+        {
+          "tag": "((Loan Maturity Date(MM/YY)) – (Current Factor Date(MM/YY)))",
+          "content": [
+            {
+              "text": "• RMM Cap = Pool Maturity Date (MM/YY) – Current Factor Date (MM/YY) • If RMM > RMM Cap, then set RMM to Cap value. Current The weighted average Current WA Remaining Maturity =",
+              "page_number": 32
+            }
+          ]
+        },
+        {
+          "tag": "𝐿𝑜𝑎𝑛 (1)",
+          "content": [
+            {
+              "text": "Remaining UPB to zero, at the time the _____________________________________",
+              "page_number": 32
+            }
+          ]
+        },
+        {
+          "tag": "impact of any curtailments. OR",
+          "content": [
+            {
+              "text": "Current WA Remaining Maturity = (Sum ((Loan RMM) * (Current Investor Loan UPB))) / (Sum (Current Investor Loan",
+              "page_number": 32
+            }
+          ]
+        },
+        {
+          "tag": "UPB))",
+          "content": [
+            {
+              "text": "• Round to the nearest integer.",
+              "page_number": 32
+            }
+          ]
+        },
+        {
+          "tag": "32 October 2018",
+          "content": []
+        },
+        {
+          "tag": "Stratification Variables",
+          "content": [
+            {
+              "text": "• Loan-To-Value (LTV) Not Available • Property Type • Origination Channel • Next Step Rate Adjustment Date • CLTV Not Available • Not Paying Principal in First Distribution • Modification Program • Origination LTV Not Available • Debt-To-Income (DTI) Not Available • Property State • Modification Type • Origination CLTV Not Available • Days Delinquent • Seller Name • Modification Information • Origination DTI Not Available • Number of Borrowers • Servicer Name • Number of Modifications • Origination Credit Score Not Available",
+              "page_number": 33
+            },
+            {
+              "text": "• First Time Home Buyer • Mortgage Insurance Coverage • Deferred Unpaid Principal Balance • Origination Loan Purpose • Loan Purpose • Mortgage Insurance Cancellation • Estimated LTV Not Available • Origination Occupancy Status • Number of Units • Government Insured/Guarantee • Updated Credit Score Not Available • Collateral List • Origination Year • Number of Remaining Steps • Number of Steps - At Modification Monthly Modified Fixed Rate PC and Modified Step Rate PC Disclosure Calculations For each Stratification Variable: Number of Stratification Variable Loans OR Count (Stratification Variable Loans)",
+              "page_number": 33
+            }
+          ]
+        },
+        {
+          "tag": "Aggregate Loan Count",
+          "content": [
+            {
+              "text": "For each Stratification Variable: Number of Stratification Variable Loans OR (Count (Stratification Variable Loans))/ (Count Loans in Pool) Percentage Loan Count Total Number of Loans in Pool OR (Count (Stratification Variable Loans)) / (Count (Loans in Pool)) • Round to the one-hundredth decimal place. • Note: The sum of the % of loans for the mortgages within a PC may not add up to 100.00% due to rounding. For each Stratification Variable: (Sum (Stratification Variable Current Investor Loan UPB))",
+              "page_number": 33
+            }
+          ]
+        },
+        {
+          "tag": "Aggregate Investor Loan UPB",
+          "content": [
+            {
+              "text": "For each Stratification Variable: ∑ 𝐿𝑜𝑎𝑛 (𝑁) Stratification Variable Current Investor Loan UPB",
+              "page_number": 33
+            }
+          ]
+        },
+        {
+          "tag": "𝐿𝑜𝑎𝑛 (1)",
+          "content": [
+            {
+              "text": "OR (Sum (Stratification Variable Loan Current Investor UPB)) / (Sum (Current Investor Loan UPB)) * 100 • Round to the one-hundredth decimal place. • Note: The sum of the % of UPB for the mortgages within a PC may not add up to 100.00% due to rounding. For additional information on these data variables, contact Investor Inquiry at (800) 336-3672 or visit www.FreddieMac.com/mbs. This fact sheet is not an offer to sell any Freddie Mac securities. Offers for any given security are made only through applicable offering circulars",
+              "page_number": 33
+            },
+            {
+              "text": "and related supplements, which incorporate Freddie Mac’s Information Statement and related supplements.",
+              "page_number": 33
+            }
+          ]
+        },
+        {
+          "tag": "33 October 2018",
+          "content": []
+        }
+      ],
+      "file_source": "uploads/pc_algorithms.pdf"
+    }
+  ],
+  "filename": "pc_algorithms.pdf",
+  "type": "pdf"
+}
