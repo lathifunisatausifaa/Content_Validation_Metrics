@@ -10,12 +10,30 @@ import { useToast } from "@/hooks/use-toast";
 import { apiRequest, queryClient } from "@/lib/queryClient";
 import { Play, RotateCcw, FileText, HelpCircle, Settings } from "lucide-react";
 
-export default function Home() {
+interface ValidationResult {
+  metrics: {
+    coverage: number;
+    validationScore: number;
+    similarity: number;
+    ocrConfidence: number;
+    wordDifference?: number;
+    totalSections?: number;
+    matchedSections?: number;
+    // Add JSON specific metrics
+    jsonMatchScore?: number;
+    structuralSimilarity?: number;
+    contentSimilarity?: number;
+    matchedFields?: number;
+    totalFields?: number;
+  };
+}
+
+export default function Home() { 
   const [sourceFile, setSourceFile] = useState<File | null>(null);
   const [extractFile, setExtractFile] = useState<File | null>(null);
   const [validationId, setValidationId] = useState<string | null>(null);
   const [url, setUrl] = useState("");
-  const [sourceType, setSourceType] = useState<"file"|"url">("file");
+  const [sourceType, setSourceType] = useState<"file"|"url"|"json">("file");
   const { toast } = useToast();
 
   const startValidation = useMutation({
@@ -44,60 +62,138 @@ export default function Home() {
   });
 
   const { data: status } = useQuery({
-    queryKey: ['/api/validate', validationId, 'status'],
+    queryKey: [sourceType === 'json' ? '/api/validate-json' : '/api/validate', validationId, 'status'],
     enabled: !!validationId,
     refetchInterval: (query) => {
       const data = query.state.data as any;
-      return data?.status === 'processing' ? 2000 : false;
+      // Only poll if processing
+      if (data?.status === 'processing') return 2000;
+      return false;
     },
+    onSuccess: (data) => {
+      // Trigger result fetch only once when completed
+      if (data?.status === 'completed') {
+        queryClient.invalidateQueries({ 
+          queryKey: [sourceType === 'json' ? '/api/validate-json' : '/api/validate', validationId],
+          exact: true 
+        });
+      }
+    }
   });
 
-  const { data: result } = useQuery({
-    queryKey: ['/api/validate', validationId],
+  const { data: result } = useQuery<ValidationResult>({
+    queryKey: [sourceType === 'json' ? '/api/validate-json' : '/api/validate', validationId],
     enabled: !!validationId && status?.status === 'completed',
+    staleTime: Infinity,
+    cacheTime: Infinity,
+    refetchOnWindowFocus: false,
+    retry: false
   });
 
   const handleValidation = () => {
-    if (sourceType === 'file') {
+    if (sourceType === 'json') {
       if (!sourceFile || !extractFile) {
         toast({
           title: "Missing Files",
-          description: "Please upload both source file and extract file before starting validation.",
+          description: "Please upload both JSON files for comparison.",
           variant: "destructive",
         });
         return;
       }
-      startValidation.mutate({ sourceFile, extractFile });
-    } else {
-      if (!url.trim() || !extractFile) {
-        toast({
-          title: "Missing Data",
-          description: "Please enter a URL and upload the extract file before starting validation.",
-          variant: "destructive",
-        });
-        return;
-      }
-      // Build FormData for URL + extractFile
       const formData = new FormData();
-      formData.append('url', url);
-      formData.append('sourceType', 'url');
+      formData.append('sourceFile', sourceFile);
       formData.append('extractFile', extractFile);
-      apiRequest('POST', '/api/validate', formData)
-        .then(res => res.json())
+      formData.append('sourceType', 'json');
+      formData.append('compareMode', 'json'); // Add this flag
+    
+      apiRequest('POST', '/api/validate-json', formData)
+        .then(res => {
+          if (!res.ok) throw new Error('Validation failed');
+          return res.json();
+        })
         .then(data => {
           setValidationId(data.id);
+          // Use a different query key for JSON validation
+          queryClient.invalidateQueries({ 
+            queryKey: ['/api/validate-json', data.id, 'status'],
+            exact: true 
+          });
           toast({
-            title: "Validation Started",
-            description: "Your URL is being processed. This may take a few minutes.",
+            title: "JSON Validation Started",
+            description: "Your JSON files are being compared. This may take a moment.",
           });
         })
         .catch(error => {
           toast({
-            title: "Validation Failed",
-            description: error.message || "An error occurred while starting validation.",
+            title: "Validation Failed", 
+            description: error.message || "An error occurred while comparing JSON files.",
             variant: "destructive",
           });
         });
+    } else {
+      if (sourceType === 'file') {
+        if (!sourceFile || !extractFile) {
+          toast({
+            title: "Missing Files",
+            description: "Please upload both source file and extract file before starting validation.",
+            variant: "destructive",
+          });
+          return;
+        }
+        const formData = new FormData();
+        formData.append('sourceFile', sourceFile);
+        formData.append('extractFile', extractFile);
+        formData.append('sourceType', 'file');
+        
+        apiRequest('POST', '/api/validate', formData)
+          .then(res => res.json())
+          .then(data => {
+            setValidationId(data.id);
+            // Poll for status immediately
+            queryClient.invalidateQueries({ queryKey: ['/api/validate', data.id, 'status'] });
+            toast({
+              title: "Validation Started",
+              description: "Your files are being processed. This may take a few minutes.",
+            });
+          })
+          .catch(error => {
+            toast({
+              title: "Validation Failed", 
+              description: error.message || "An error occurred while starting validation.",
+              variant: "destructive",
+            });
+          });
+      } else {
+        if (!url.trim() || !extractFile) {
+          toast({
+            title: "Missing Data",
+            description: "Please enter a URL and upload the extract file before starting validation.",
+            variant: "destructive",
+          });
+          return;
+        }
+        // Build FormData for URL + extractFile
+        const formData = new FormData();
+        formData.append('url', url);
+        formData.append('sourceType', 'url');
+        formData.append('extractFile', extractFile);
+        apiRequest('POST', '/api/validate', formData)
+          .then(res => res.json())
+          .then(data => {
+            setValidationId(data.id);
+            toast({
+              title: "Validation Started",
+              description: "Your URL is being processed. This may take a few minutes.",
+            });
+          })
+          .catch(error => {
+            toast({
+              title: "Validation Failed",
+              description: error.message || "An error occurred while starting validation.",
+              variant: "destructive",
+            });
+          });
+      }
     }
   };
 
@@ -139,22 +235,47 @@ export default function Home() {
           <div className="space-y-4">
             <div className="flex items-center space-x-4 mb-2">
               <label className="flex items-center space-x-2">
-                <input type="radio" checked={sourceType === "file"} onChange={() => setSourceType("file")} />
-                <span>File</span>
+                <input 
+                  type="radio" 
+                  checked={sourceType === "file"} 
+                  onChange={() => setSourceType("file")} 
+                />
+                <span>PDF/DOCX</span>
               </label>
               <label className="flex items-center space-x-2">
-                <input type="radio" checked={sourceType === "url"} onChange={() => setSourceType("url")} />
+                <input 
+                  type="radio" 
+                  checked={sourceType === "json"} 
+                  onChange={() => setSourceType("json")} 
+                />
+                <span>JSON Compare</span>
+              </label>
+              <label className="flex items-center space-x-2">
+                <input 
+                  type="radio" 
+                  checked={sourceType === "url"} 
+                  onChange={() => setSourceType("url")} 
+                />
                 <span>Web URL</span>
               </label>
             </div>
             {sourceType === "file" ? (
               <FileUpload
-                title="Source File Upload"
-                description="Drop your source file here"
+                title="PDF/DOCX File Upload"
+                description="Drop your source PDF or DOCX file here"
                 acceptedTypes={['PDF', 'DOCX']}
                 file={sourceFile}
                 onFileChange={setSourceFile}
                 accept=".pdf,.docx"
+              />
+            ) : sourceType === "json" ? (
+              <FileUpload
+                title="Tesseract JSON File Upload"
+                description="Drop your Tesseract JSON file here"
+                acceptedTypes={['JSON']}
+                file={sourceFile}
+                onFileChange={setSourceFile}
+                accept=".json"
               />
             ) : (
               <div>
@@ -171,8 +292,8 @@ export default function Home() {
           </div>
           <div className="flex flex-col justify-end">
             <FileUpload
-              title="Extract File Upload"
-              description="Drop your extract file here"
+              title="Unstructured JSON File Upload"
+              description="Drop your Unstructured JSON file here"
               acceptedTypes={['JSON']}
               file={extractFile}
               onFileChange={setExtractFile}
@@ -187,13 +308,16 @@ export default function Home() {
             onClick={handleValidation}
             disabled={
               (sourceType === 'file' && (!sourceFile || !extractFile)) ||
+              (sourceType === 'json' && (!sourceFile || !extractFile)) ||
               (sourceType === 'url' && (!url.trim() || !extractFile)) ||
               startValidation.isPending
             }
             className="bg-primary text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-700 transition-colors flex items-center space-x-2"
           >
             <Play className="h-4 w-4" />
-            <span>Start Validation</span>
+            <span>
+              {sourceType === 'json' ? 'Compare JSON' : 'Start Validation'}
+            </span>
           </Button>
           <Button
             onClick={handleReset}
@@ -214,8 +338,11 @@ export default function Home() {
 
         {/* Results Section */}
         {result && status?.status === 'completed' && (
-          <div className="fade-in">
-            <ValidationMetrics result={result} validationId={validationId!} />
+          <div className="fade-in space-y-6">
+            <ValidationMetrics 
+              metrics={result?.metrics} // Make metrics optional
+              mode={sourceType === 'json' ? 'json' : 'document'} 
+            />
             <DetailedResults result={result} />
           </div>
         )}

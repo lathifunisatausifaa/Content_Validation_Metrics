@@ -114,7 +114,8 @@ export default function OcrExtractor() {
       <div className="max-w-3xl mx-auto px-4 py-10">
         <Card>
           <CardContent className="pt-6 pb-8">
-            <h2 className="text-xl font-bold mb-4">OCR PDF Extractor</h2>
+            <h2 className="text-xl font-bold mb-2">OCR PDF Extractor</h2>
+            <p className="text-sm mb-4 text-muted-foreground italic">Upload the PDF and get the extracted text from tesseract in JSON.</p>
             <div className="mb-4">
               <input
                 type="file"

@@ -12,7 +12,7 @@ interface FileUploadProps {
   accept: string;
 }
 
-export function FileUpload({ title, description, acceptedTypes, file, onFileChange, accept }: FileUploadProps) {
+export function FileUpload({ title, description, acceptedTypes = [], file, onFileChange, accept }: FileUploadProps) {
   const [dragOver, setDragOver] = useState(false);
 
   const handleDragOver = useCallback((e: React.DragEvent) => {

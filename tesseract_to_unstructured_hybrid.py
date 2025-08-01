@@ -39,7 +39,7 @@ except ImportError:
     logging.warning("PyMuPDF not available. PDF processing will be limited.")
 
 logging.basicConfig(level=logging.INFO)
-logger = logging.getLogger(__name__)
+logger = logging.getLogger(__name__) #Sets up logging to display progress and errors.
 
 class TesseractToUnstructuredConverter:
     def __init__(self):

@@ -1,0 +1,29 @@
+# Requirements for Hybrid Search Application
+# Core Python libraries (usually included)
+tkinter  # GUI framework (built-in with Python)
+
+# Natural Language Processing
+nltk>=3.7
+# NLTK will automatically download required corpora:
+# - punkt (tokenizer)
+# - wordnet (synonyms)
+# - stopwords (common words to filter)
+# - omw-1.4 (multilingual wordnet)
+
+# Text processing and similarity
+difflib  # Built-in Python library for sequence matching
+
+# Type hints support
+typing  # Built-in in Python 3.5+
+
+# Threading support
+threading  # Built-in Python library
+
+# JSON processing
+json  # Built-in Python library
+
+# Regular expressions
+re  # Built-in Python library
+
+# Collections
+collections  # Built-in Python library

@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "content_source_id": 1,
+  "chunks": [
+    {
+      "title": "AI-360 PMS",
+      "start_page": 2,
+      "end_page": 2,
+      "content": [
+        {
+          "text": "An AI-powered feedback management system built on AWS. Analyzes employee",
+          "page_number": 2
+        },
+        {
+          "text": "feedback, generates executive summaries, and supports HR performance cycles.",
+          "page_number": 2
+        }
+      ],
+      "file_source": "C:\\Users\\Administrator\\Desktop\\ContentValidationToolkit\\uploads\\ilj9g86LQimLRtV_N0A2m-genai-tesseract.json"
+    }
+  ]
+}

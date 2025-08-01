@@ -379,3 +379,27 @@ The **hybrid approach** represents the optimal balance between:
 This journey demonstrates an important principle in software development: **the best solution is often the one that balances multiple competing requirements**. The hybrid approach doesn't try to be the best at everything - instead, it's good enough at everything while being excellent at the things that matter most for real-world usage.
 
 **Current Status:** `tesseract_to_unstructured_hybrid.py` is our production-ready solution that delivers consistent, high-quality results across diverse document types while maintaining excellent performance and maintainability. 
+
+
+PDFPLUMBER AND PYMUPDF :
+
+
+Performance:
+PyMuPDF is generally faster for general data extraction and rendering.
+Table Extraction:
+pdfplumber offers more advanced and user-friendly features specifically for table extraction, including visual debugging.
+Scope:
+PyMuPDF provides a broader set of functionalities for PDF manipulation, while pdfplumber focuses primarily on text and table extraction.
+Ease of Use:
+pdfplumber is often considered more straightforward for basic text and table extraction, while PyMuPDF may have a steeper learning curve for its more advanced features.
+
+
+
+Stage	| Approach/Technique
+PDF text extraction |	Robust fallback (pdfplumber → fitz → Tesseract)
+TOC detection	| Regex pattern matching
+TOC parsing	| Rule-based heading extraction
+Chunking |	Heading heuristics (ALL CAPS, numbering)
+Page split |	Regex for Page X: markers
+Error handling	| Logging + CLI exit codes
+Output	Structured JSON (Unstructured.io style)

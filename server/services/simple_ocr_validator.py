@@ -425,44 +425,24 @@ class SimpleOCRValidator:
             ocr_text, ocr_quality = self._extract_content(source_file_path)
             ocr_words = self._get_word_count(ocr_text)
             
-            # Generate structured OCR output matching Unstructured.io format
-            structured_ocr = self._generate_structured_output(ocr_text, source_file_path)
-            
-            # Save structured OCR output for comparison
-            ocr_output_path = extract_file_path.replace('.json', '_tesseract_structured.json')
-            try:
-                with open(ocr_output_path, 'w', encoding='utf-8') as f:
-                    json.dump(structured_ocr, f, indent=2, ensure_ascii=False)
-                logger.info(f"Structured OCR output saved to: {ocr_output_path}")
-            except Exception as e:
-                logger.warning(f"Could not save structured OCR output: {e}")
-            
             # Load extracted content
             extracted_text = self._load_extracted_content(extract_file_path)
             extracted_words = self._get_word_count(extracted_text)
             
-            # Also extract text from structured OCR for better comparison
-            structured_ocr_text = self._extract_text_from_structured(structured_ocr)
-            if structured_ocr_text and len(structured_ocr_text) > len(ocr_text):
-                ocr_text = structured_ocr_text
-                ocr_words = self._get_word_count(ocr_text)
+            # Normalize texts for comparison
+            normalized_ocr = self._normalize_text(ocr_text)
+            normalized_extract = self._normalize_text(extracted_text)
             
             # Calculate metrics
             coverage = min((extracted_words / ocr_words * 100) if ocr_words > 0 else 0, 100.0)
-            similarity = self._calculate_similarity(ocr_text, extracted_text)
+            similarity = self._calculate_similarity(normalized_ocr, normalized_extract)
             
             # Identify differences
-            missing_content, extra_content = self._identify_content_differences(ocr_text, extracted_text)
+            missing_content, extra_content = self._identify_content_differences(normalized_ocr, normalized_extract)
             
             # Calculate validation score
             validation_score = self._calculate_validation_score(
                 coverage, similarity, missing_content, extra_content, ocr_quality
-            )
-            
-            # Generate recommendations
-            recommendations = self._generate_recommendations(
-                coverage, similarity, validation_score, missing_content, extra_content,
-                ocr_quality.get('ocr_confidence', 0.0)
             )
             
             return {
@@ -479,13 +459,16 @@ class SimpleOCRValidator:
                     "avgWordsPerPage": round(ocr_quality.get('average_words_per_page', 0), 1),
                     "missingSections": len(missing_content),
                     "extraSections": len(extra_content),
-                    "matchedSections": max(0, len(missing_content) + len(extra_content)),
+                    "matchedSections": len(missing_content) + len(extra_content)
                 },
                 "missingContent": missing_content,
                 "extraContent": extra_content,
-                "recommendations": recommendations,
+                "recommendations": self._generate_recommendations(
+                    coverage, similarity, validation_score,
+                    missing_content, extra_content,
+                    ocr_quality.get('ocr_confidence', 0.0)
+                )
             }
-            
         except Exception as e:
             logger.error(f"Validation failed: {str(e)}")
             return {
@@ -502,11 +485,11 @@ class SimpleOCRValidator:
                     "avgWordsPerPage": 0,
                     "missingSections": 0,
                     "extraSections": 0,
-                    "matchedSections": 0,
+                    "matchedSections": 0
                 },
                 "missingContent": [],
                 "extraContent": [],
-                "recommendations": [f"Validation failed: {str(e)}"],
+                "recommendations": [f"Validation failed: {str(e)}"]
             }
 
 def main():

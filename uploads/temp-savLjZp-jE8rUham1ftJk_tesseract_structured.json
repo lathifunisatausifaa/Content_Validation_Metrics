@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "content_source_id": 4,
+  "chunks": [
+    {
+      "title": "Page 2",
+      "start_page": 2,
+      "end_page": 2,
+      "content": [
+        {
+          "text": "Propel\nWhat is Propel - Proposal Authoring Tool?\nImagine you're part of a team that needs to respond to customer requests with detailed\ndocuments called proposals. These proposals explain who your company is, what your\nstrengths are, what the customer's problem is, and how your company plans to solve it.\nCreating these documents takes a lot of time, especially when you have to start from\nscratch every time.\nThe Proposal Authoring Tool is like your intelligent assistant that helps you write these\nproposals faster and better.\nHow Does It Help?\n1. Reuse What You Already Have\nInstead of starting fresh, you can bring in useful content from:\no Past proposals you've written (in PDF or Word format)\no Your company's website or blog\n2. Pick and Choose the Good Stuff\nThe tool lets you highlight and mark only the parts you want — like a copy-paste,\nbut smarter.\n3. Keep Everything in One Place\nIt gathers all your selected content into a “Workspace” — a digital folder for your\ncurrent proposal.\n4. Get Help Writing\nWith just a short instruction or question, the tool uses AI to draft sections of your\nproposal — such as company introduction, capabilities, or your proposed\nsolution.\n5. Export and Go\nOnce your proposal is ready, you can export it as a professional Word document\n— ready to send to your customer.\nWhy Is It Smart?",
+          "page_number": 2
+        }
+      ],
+      "file_source": "C:\\Users\\Administrator\\Desktop\\ContentValidationToolkit\\uploads\\jq5Ht9kpedaYazLpWhVnm-Proposal Authoring Tool.pdf"
+    },
+    {
+      "title": "Page 3",
+      "start_page": 3,
+      "end_page": 3,
+      "content": [
+        {
+          "text": "• It saves time by reusing and summarizing past work.\n• It helps maintain consistency and quality across all proposals.\n• It ensures that the latest, most relevant content is used — automatically traced\nback to its original source.\nWho Is It For?\nThis tool is built for sales teams, pre-sales consultants, solution architects, or anyone\ninvolved in preparing proposals. Even if you’re not a great writer, the tool gives you a\ngreat starting point — so you can focus on fine-tuning the message, not formatting the\ndocument.\nFeatures\n1. Content Ingestion\n• Sources:\no Upload DOCX/PDF proposals.\no Fetch web content from URLs (company site, blogs, case studies).\n• Parsing:\no Support for intelligent chunking by section headings or semantic breaks.\no Manual marking: UI allows selection and tagging of useful sections.\n2. Content Curation\n• Workspace View:\no All extracted content resides here.\no Users can tag content (e.g., Capability: Cloud, Industry: Retail).\no Maintain source metadata (e.g., file name, URL, section title, date).\n• Tagging Engine:\no Allow freeform and pre-configured tags.\no Enable filters (e.g., show only GenAI-related extracts).",
+          "page_number": 3
+        }
+      ],
+      "file_source": "C:\\Users\\Administrator\\Desktop\\ContentValidationToolkit\\uploads\\jq5Ht9kpedaYazLpWhVnm-Proposal Authoring Tool.pdf"
+    },
+    {
+      "title": "Page 4",
+      "start_page": 4,
+      "end_page": 4,
+      "content": [
+        {
+          "text": "3. Prompt & Content Generation\n• Prompt Window:\no One per section (About Company, Capabilities, etc.).\no MVP: Freeform prompting.\no Future: Predefined prompt templates (e.g., “Summarize solution fit using\nthis input”).\n• Workspace Integration:\no Prompts can pull content from tagged extracts or full workspace.\n• LLM Integration:\no Use Azure OpenAI / Bedrock, with future support for grounding (RAG-like\nbehavior).\n4. Versioning & Traceability\n• Versioning:\no Each export is saved with timestamp/version suffix.\no Ability to list and restore older versions.\n• Attribution:\no Store source links for each reused/generated section.\no Option to embed attribution in exported DOCX (e.g., footnotes or\nappendix).\n5. Export\n• Format:\no DOCX file with structured sections (predefined or user-defined).\no MVP: Use a base template with company logo, headers, footers.\no Future: Client-specific templates.\n6. User and Workspace Management\n• Users: Single-role support in MVP (e.g., “Author”).",
+          "page_number": 4
+        }
+      ],
+      "file_source": "C:\\Users\\Administrator\\Desktop\\ContentValidationToolkit\\uploads\\jq5Ht9kpedaYazLpWhVnm-Proposal Authoring Tool.pdf"
+    },
+    {
+      "title": "Page 5",
+      "start_page": 5,
+      "end_page": 5,
+      "content": [
+        {
+          "text": "• Workspace: Tied to a specific proposal. All curated content, LLM-generated text,\nand metadata are scoped within this.\n• Collaboration (Planned): Future versions may support multi-role, collaborative\nediting.\nFrontend (React-based Web App)\n• Upload Center: Upload docs, enter URLs.\n• Content Extractor UI: Render parsed content, allow section marking & tagging.\n• Workspace Dashboard: Tag, filter, view extracts.\n• Prompt Section Editor: Interact with LLM per section.\n• Export Center: Show generated proposal, version history, export options.\nBackend (Python / FastAPI / Flask)\n• File Parser:\no PDF & DOCX extractors (e.g., pdfminer, docx, or unstructured).\no TOC and semantic chunking logic.\n• Web Scraper:\no Readability-based HTML cleaner (e.g., newspaper3k, BeautifulSoup).\n• Content Store:\no SQLite or lightweight DB for MVP.\no Store workspaces, extracts, tags, source info.\n• Prompt Handler:\no Interface with LLM (e.g., Azure OpenAI, Anthropic via Bedrock).\n• Exporter:\no Compose sections → generate formatted DOCX using python-docx.",
+          "page_number": 5
+        }
+      ],
+      "file_source": "C:\\Users\\Administrator\\Desktop\\ContentValidationToolkit\\uploads\\jq5Ht9kpedaYazLpWhVnm-Proposal Authoring Tool.pdf"
+    }
+  ],
+  "filename": "jq5Ht9kpedaYazLpWhVnm-Proposal Authoring Tool.pdf",
+  "type": "pdf"
+}

@@ -495,3 +495,77 @@ This helps with debugging and understanding what the script is doing.
 ---
 
 This documentation should give you a solid understanding of how both scripts work and how to use them effectively! 
+
+
+=====================================
+Reason for low metrics values:
+
+OCR Confidence Issues (Low OCR Confidence)
+Document Quality Problems:
+Poor image resolution - Blurry, pixelated, or low-DPI scans
+Skewed/rotated pages - Text not aligned horizontally
+Poor contrast - Light text on light background or vice versa
+Noise and artifacts - Scanning artifacts, dust, or compression artifacts
+
+Text Characteristics:
+Small font sizes - Text too small for accurate character recognition
+Unusual fonts - Decorative, handwritten, or non-standard fonts
+Mixed languages - Multiple languages on same page confusing the OCR
+Special characters - Mathematical symbols, accented characters
+
+Physical Document Issues:
+Faded text - Old documents with degraded ink
+Watermarks or backgrounds - Interfering with text recognition
+Tables and complex layouts - Multi-column or structured content
+Similarity Score Issues (Low Similarity)
+Text Processing Differences:
+Formatting loss - Line breaks, spacing, indentation removed during extraction
+Character misrecognition - OCR mistakes (e.g., "rn" read as "m", "cl" as "d")
+Word boundary errors - Spaces incorrectly added/removed
+Case sensitivity - Inconsistent capitalization handling
+Content Structure Changes:
+Reordering - Extracted content in different sequence than original
+Chunking differences - Text split differently between OCR and extraction
+Metadata inclusion - Headers, footers, page numbers affecting comparison
+Validation Score Issues (Composite Score)
+Since validation score uses the formula:
+
+Validation_Score = 0.4 × Similarity + 0.4 × Coverage + 0.2 × OCR_Confidence - Penalties + Bonus
+Low scores occur when:
+Multiple factors are poor - All three components (similarity, coverage, OCR confidence) are low
+Large content penalties - Many missing or extra sections > 200 characters
+Missing bonus criteria - Doesn't meet the threshold (similarity > 0.7 AND coverage > 70%)
+Coverage Issues (Extraction Completeness)
+Extraction Algorithm Limitations:
+Complex layouts - Tables, multi-column text not properly parsed
+Image/graphic regions - Text embedded in images not extracted
+Header/footer filtering - Important content mistakenly filtered out
+Language detection - Non-English content skipped
+Processing Pipeline Issues:
+Format conversion errors - Loss during JSON transformation
+Chunking boundaries - Text split inappropriately
+Filtering rules - Overly aggressive content filtering
+Common Page-Specific Scenarios
+Title Pages/Cover Pages:
+Minimal text content
+Decorative fonts
+Complex layouts
+Low word density
+Technical/Scientific Pages:
+Mathematical formulas
+Special symbols
+Tables and diagrams
+Mixed text-image content
+Forms and Structured Documents:
+Field labels vs. content confusion
+Checkbox/form elements
+Tabular data alignment issues
+Diagnostic Recommendations
+To identify specific issues:
+
+Check OCR confidence first - If < 0.8, focus on document quality
+Analyze missing/extra content - Look for systematic extraction patterns
+Review page complexity - Simple text pages should score higher
+Compare word counts - Large differences indicate extraction issues
+Examine content types - Different document types have different baseline expectations
+The system's recommendation engine already flags these issues and suggests improvements based on the specific metric thresholds.

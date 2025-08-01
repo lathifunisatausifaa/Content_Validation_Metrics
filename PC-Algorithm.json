@@ -8,7 +8,7 @@
       "end_page": 33,
       "content": [
         {
-          "tag": "Update Date: October 2018",
+          "tag": "Update Date: October 2018", 
           "content": [
             {
               "text": "Following are the loan- and pool-level disclosure calculations for single-family fixed-rate and adjustable-rate mortgage (ARM) Participation Certificate (PC) securities. Some of these calculations incorporate assumptions as to permitted mortgage characteristics and variables therein. As a result, in some cases the application of these calculations could result in minor differences between the actual characteristics of a given mortgage and the reported characteristics. Loan and pool-level disclosure is available on Freddie Mac’s Web site at www.FreddieMac.com/mbs.",
@@ -98,7 +98,7 @@
           ]
         },
         {
-          "tag": "(Issuance Investor Loan UPB))",
+          "tag": "(Issuance Investor Loan UPB))",  
           "content": [
             {
               "text": "• Round to the nearest integer. • If credit score is < 300 or > 850, the loan is excluded from the WA Updated Credit Score calculation. Mortgage Margin For adjustable-rate loans, • 77.777 represents “Not Applicable”",
