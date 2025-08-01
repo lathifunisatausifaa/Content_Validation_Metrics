@@ -220,8 +220,7 @@ export default function JsonValidation() {
           <div className="space-y-6">
             {status?.status === 'processing' && (
               <ProcessingStatus 
-                status="Processing your JSON files..."
-                details="Comparing content and calculating validation metrics"
+                status={status}
               />
             )}
 
@@ -229,7 +228,7 @@ export default function JsonValidation() {
               <div>
                 {result ? (
                   <>
-                    <ValidationMetrics metrics={result.metrics} mode="json" />
+                    <ValidationMetrics metrics={result.metrics} mode="json" validationId={validationId || undefined} />
                     <DetailedResults 
                       results={result.detailed_results}
                       extractFilePath={result.extract_file_path}
