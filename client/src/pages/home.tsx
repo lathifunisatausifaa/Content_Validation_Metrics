@@ -1,4 +1,4 @@
-import { useState } from "react";
+import React, { useState } from "react";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { FileUpload } from "@/components/file-upload";
 import { ValidationMetrics } from "@/components/validation-metrics";
@@ -26,6 +26,13 @@ interface ValidationResult {
     matchedFields?: number;
     totalFields?: number;
   };
+}
+
+interface ValidationStatus {
+  status: 'pending' | 'processing' | 'completed' | 'failed';
+  progress?: number;
+  currentStep?: string;
+  error?: string;
 }
 
 export default function Home() { 
@@ -61,31 +68,32 @@ export default function Home() {
     },
   });
 
-  const { data: status } = useQuery({
+  const { data: status } = useQuery<ValidationStatus>({
     queryKey: [sourceType === 'json' ? '/api/validate-json' : '/api/validate', validationId, 'status'],
     enabled: !!validationId,
     refetchInterval: (query) => {
-      const data = query.state.data as any;
+      const data = query.state.data as ValidationStatus | undefined;
       // Only poll if processing
       if (data?.status === 'processing') return 2000;
       return false;
-    },
-    onSuccess: (data) => {
-      // Trigger result fetch only once when completed
-      if (data?.status === 'completed') {
-        queryClient.invalidateQueries({ 
-          queryKey: [sourceType === 'json' ? '/api/validate-json' : '/api/validate', validationId],
-          exact: true 
-        });
-      }
     }
   });
+
+  // Handle status changes
+  React.useEffect(() => {
+    if (status?.status === 'completed') {
+      queryClient.invalidateQueries({ 
+        queryKey: [sourceType === 'json' ? '/api/validate-json' : '/api/validate', validationId],
+        exact: true 
+      });
+    }
+  }, [status?.status, validationId, queryClient]);
 
   const { data: result } = useQuery<ValidationResult>({
     queryKey: [sourceType === 'json' ? '/api/validate-json' : '/api/validate', validationId],
     enabled: !!validationId && status?.status === 'completed',
     staleTime: Infinity,
-    cacheTime: Infinity,
+    gcTime: Infinity,
     refetchOnWindowFocus: false,
     retry: false
   });
@@ -342,6 +350,7 @@ export default function Home() {
             <ValidationMetrics 
               metrics={result?.metrics} // Make metrics optional
               mode={sourceType === 'json' ? 'json' : 'document'} 
+              validationId={validationId || undefined}
             />
             <DetailedResults result={result} />
           </div>

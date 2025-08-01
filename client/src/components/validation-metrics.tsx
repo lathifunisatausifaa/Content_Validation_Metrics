@@ -40,8 +40,13 @@ interface MetricsProps {
     ocrWords?: number;
     extractedWords?: number;
     wordDifference?: number;
-    totalSections?: number;
+    totalPages?: number;
+    pagesWithText?: number;
+    avgWordsPerPage?: number;
+    missingSections?: number;
+    extraSections?: number;
     matchedSections?: number;
+    totalSections?: number;
     jsonMatchScore?: number;
     structuralSimilarity?: number;
     contentSimilarity?: number;
@@ -49,9 +54,10 @@ interface MetricsProps {
     totalFields?: number;
   };
   mode?: 'json' | 'document';
+  validationId?: string;
 }
 
-export function ValidationMetrics({ metrics, mode = 'document' }: MetricsProps) {
+export function ValidationMetrics({ metrics, mode = 'document', validationId }: MetricsProps) {
   // Early return with placeholder if metrics is undefined
   if (!metrics) {
     return (
@@ -75,7 +81,14 @@ export function ValidationMetrics({ metrics, mode = 'document' }: MetricsProps) 
     return `${value.toLocaleString(undefined, { maximumFractionDigits: 1 })}%`;
   };
 
+  const formatDecimal = (value?: number) => {
+    if (typeof value !== 'number') return '0.0';
+    return value.toFixed(1);
+  };
+
   const handleDownloadReport = async () => {
+    if (!validationId) return;
+    
     try {
       const response = await fetch(`/api/validate/${validationId}/report`);
       const blob = await response.blob();
@@ -105,6 +118,49 @@ export function ValidationMetrics({ metrics, mode = 'document' }: MetricsProps) 
     return normalizedScore;
   };
 
+  // Normalize metrics based on mode
+  const getNormalizedMetrics = () => {
+    if (mode === 'json') {
+      // For JSON: coverage as percentage, others as 0-1 scale
+      return {
+        coverage: metrics.coverage || 0,
+        validationScore: metrics.validationScore || 0,
+        similarity: metrics.similarity || 0,
+        structuralSimilarity: metrics.structuralSimilarity || 0,
+        contentSimilarity: metrics.contentSimilarity || 0,
+        jsonMatchScore: metrics.jsonMatchScore || 0,
+        // Add missing properties for TypeScript
+        ocrConfidence: 0,
+        totalPages: 0,
+        pagesWithText: 0,
+        avgWordsPerPage: 0,
+        missingSections: metrics.missingSections || 0,
+        extraSections: metrics.extraSections || 0,
+        matchedSections: metrics.matchedSections || 0
+      };
+    } else {
+      // For document: coverage as percentage, others as 0-1 scale
+      return {
+        coverage: metrics.coverage || 0,
+        validationScore: metrics.validationScore || 0,
+        similarity: metrics.similarity || 0,
+        ocrConfidence: metrics.ocrConfidence || 0,
+        // Add missing properties for TypeScript
+        structuralSimilarity: 0,
+        contentSimilarity: 0,
+        jsonMatchScore: 0,
+        totalPages: metrics.totalPages || 0,
+        pagesWithText: metrics.pagesWithText || 0,
+        avgWordsPerPage: metrics.avgWordsPerPage || 0,
+        missingSections: metrics.missingSections || 0,
+        extraSections: metrics.extraSections || 0,
+        matchedSections: metrics.matchedSections || 0
+      };
+    }
+  };
+
+  const normalizedMetrics = getNormalizedMetrics();
+
   return (
     <Card className="bg-white shadow-lg border border-slate-200 p-6 mb-8">
       <div className="flex items-center justify-between mb-6">
@@ -112,69 +168,71 @@ export function ValidationMetrics({ metrics, mode = 'document' }: MetricsProps) 
           <ChartLine className="text-primary mr-2" />
           {mode === 'json' ? 'JSON Comparison Metrics' : 'Validation Metrics'}
         </h3>
-        <Button
-          onClick={handleDownloadReport}
-          className="bg-emerald-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-emerald-700 transition-colors flex items-center space-x-2"
-        >
-          <Download className="h-4 w-4" />
-          <span>Download Report</span>
-        </Button>
+        {validationId && (
+          <Button
+            onClick={handleDownloadReport}
+            className="bg-emerald-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-emerald-700 transition-colors flex items-center space-x-2"
+          >
+            <Download className="h-4 w-4" />
+            <span>Download Report</span>
+          </Button>
+        )}
       </div>
       
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
-        {/* Coverage Metric */}
+        {/* Coverage Metric - Always as percentage */}
         <div className="metric-card bg-gradient-to-r from-emerald-50 to-emerald-100 border border-emerald-200 rounded-lg p-4 transition-all duration-300 hover:transform hover:-translate-y-1">
           <div className="flex items-center justify-between mb-3">
             <div>
               <p className="text-sm font-medium text-emerald-700">
                 {mode === 'json' ? 'Field Coverage' : 'Coverage'}
               </p>
-              <p className="text-2xl font-bold text-emerald-900">{formatPercent(metrics.coverage)}</p>
+              <p className="text-2xl font-bold text-emerald-900">{formatPercent(normalizedMetrics.coverage)}</p>
             </div>
             <Percent className="text-emerald-500 text-xl" />
           </div>
           <div className="w-full bg-emerald-200 rounded-full h-2.5">
             <div 
-              className={`${getScoreColor(metrics.coverage, 'coverage')} rounded-full h-2.5 transition-all duration-500 ease-out`}
-              style={{ width: `${getScorePercentage(metrics.coverage)}%` }}
+              className={`${getScoreColor(normalizedMetrics.coverage, 'coverage')} rounded-full h-2.5 transition-all duration-500 ease-out`}
+              style={{ width: `${getScorePercentage(normalizedMetrics.coverage)}%` }}
             />
           </div>
         </div>
         
-        {/* Validation Score */}
+        {/* Validation Score - As 0-1 scale */}
         <div className="metric-card bg-gradient-to-r from-blue-50 to-blue-100 border border-blue-200 rounded-lg p-4 transition-all duration-300 hover:transform hover:-translate-y-1">
           <div className="flex items-center justify-between mb-3">
             <div>
               <p className="text-sm font-medium text-blue-700">
                 {mode === 'json' ? 'Overall Score' : 'Validation Score'}
               </p>
-              <p className="text-2xl font-bold text-blue-900">{formatPercent(metrics.validationScore)}</p>
+              <p className="text-2xl font-bold text-blue-900">{formatDecimal(normalizedMetrics.validationScore)}</p>
             </div>
             <Star className="text-blue-500 text-xl" />
           </div>
           <div className="w-full bg-blue-200 rounded-full h-2.5">
             <div 
-              className={`${getScoreColor(metrics.validationScore, 'validation')} rounded-full h-2.5 transition-all duration-500 ease-out`}
-              style={{ width: `${getScorePercentage(metrics.validationScore)}` }}
+              className={`${getScoreColor(normalizedMetrics.validationScore * 100, 'validation')} rounded-full h-2.5 transition-all duration-500 ease-out`}
+              style={{ width: `${getScorePercentage(normalizedMetrics.validationScore * 100)}%` }}
             />
           </div>
         </div>
         
-        {/* Similarity */}
+        {/* Similarity - As 0-1 scale */}
         <div className="metric-card bg-gradient-to-r from-purple-50 to-purple-100 border border-purple-200 rounded-lg p-4 transition-all duration-300 hover:transform hover:-translate-y-1">
           <div className="flex items-center justify-between mb-3">
             <div>
               <p className="text-sm font-medium text-purple-700">
                 {mode === 'json' ? 'Content Match' : 'Similarity'}
               </p>
-              <p className="text-2xl font-bold text-purple-900">{formatPercent(metrics.similarity)}</p>
+              <p className="text-2xl font-bold text-purple-900">{formatDecimal(normalizedMetrics.similarity)}</p>
             </div>
             <Equal className="text-purple-500 text-xl" />
           </div>
           <div className="w-full bg-purple-200 rounded-full h-2.5">
             <div 
-              className={`${getScoreColor(metrics.similarity, 'similarity')} rounded-full h-2.5 transition-all duration-500 ease-out`}
-              style={{ width: `${getScorePercentage(metrics.similarity)}` }}
+              className={`${getScoreColor(normalizedMetrics.similarity * 100, 'similarity')} rounded-full h-2.5 transition-all duration-500 ease-out`}
+              style={{ width: `${getScorePercentage(normalizedMetrics.similarity * 100)}%` }}
             />
           </div>
         </div>
@@ -185,14 +243,14 @@ export function ValidationMetrics({ metrics, mode = 'document' }: MetricsProps) 
             <div className="flex items-center justify-between mb-3">
               <div>
                 <p className="text-sm font-medium text-indigo-700">Structure Match</p>
-                <p className="text-2xl font-bold text-indigo-900">{formatPercent(metrics.structuralSimilarity)}</p>
+                <p className="text-2xl font-bold text-indigo-900">{formatDecimal(normalizedMetrics.structuralSimilarity)}</p>
               </div>
               <FileText className="text-indigo-500 text-xl" />
             </div>
             <div className="w-full bg-indigo-200 rounded-full h-2.5">
               <div 
-                className={`${getScoreColor(metrics.structuralSimilarity, 'confidence')} rounded-full h-2.5 transition-all duration-500 ease-out`}
-                style={{ width: `${getScorePercentage(metrics.structuralSimilarity)}%` }}
+                className={`${getScoreColor(normalizedMetrics.structuralSimilarity * 100, 'confidence')} rounded-full h-2.5 transition-all duration-500 ease-out`}
+                style={{ width: `${getScorePercentage(normalizedMetrics.structuralSimilarity * 100)}%` }}
               />
             </div>
           </div>
@@ -201,20 +259,21 @@ export function ValidationMetrics({ metrics, mode = 'document' }: MetricsProps) 
             <div className="flex items-center justify-between mb-3">
               <div>
                 <p className="text-sm font-medium text-amber-700">OCR Confidence</p>
-                <p className="text-2xl font-bold text-amber-900">{formatPercent(metrics.ocrConfidence)}</p>
+                <p className="text-2xl font-bold text-amber-900">{formatDecimal(normalizedMetrics.ocrConfidence)}</p>
               </div>
               <Eye className="text-amber-500 text-xl" />
             </div>
             <div className="w-full bg-amber-200 rounded-full h-2.5">
               <div 
-                className={`${getScoreColor(metrics.ocrConfidence, 'confidence')} rounded-full h-2.5 transition-all duration-500 ease-out`}
-                style={{ width: `${getScorePercentage(metrics.ocrConfidence)}%` }}
+                className={`${getScoreColor(normalizedMetrics.ocrConfidence * 100, 'confidence')} rounded-full h-2.5 transition-all duration-500 ease-out`}
+                style={{ width: `${getScorePercentage(normalizedMetrics.ocrConfidence * 100)}%` }}
               />
             </div>
           </div>
         )}
       </div>
 
+      {/* Additional Analysis Sections */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {mode === 'document' && (metrics.ocrWords !== undefined || metrics.extractedWords !== undefined) && (
           <div className="bg-slate-50 rounded-lg p-4">
@@ -242,11 +301,11 @@ export function ValidationMetrics({ metrics, mode = 'document' }: MetricsProps) 
             <div className="space-y-2">
               <div className="flex justify-between">
                 <span className="text-sm text-slate-600">Structural Similarity</span>
-                <span className="text-sm font-medium text-slate-900">{formatPercent(metrics.structuralSimilarity)}</span>
+                <span className="text-sm font-medium text-slate-900">{formatDecimal(normalizedMetrics.structuralSimilarity)}</span>
               </div>
               <div className="flex justify-between">
                 <span className="text-sm text-slate-600">Content Similarity</span>
-                <span className="text-sm font-medium text-slate-900">{formatPercent(metrics.contentSimilarity)}</span>
+                <span className="text-sm font-medium text-slate-900">{formatDecimal(normalizedMetrics.contentSimilarity)}</span>
               </div>
               <div className="flex justify-between">
                 <span className="text-sm text-slate-600">Matched Fields</span>
@@ -297,68 +356,9 @@ export function ValidationMetrics({ metrics, mode = 'document' }: MetricsProps) 
         )}
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        {mode === 'json' ? (
-          <>
-            <MetricCard
-              title="Structure Match"
-              value={formatPercent(metrics.structuralSimilarity)}
-              icon="structure"
-              color="blue"
-            />
-            <MetricCard
-              title="Content Match"
-              value={formatPercent(metrics.contentSimilarity)}
-              icon="content"
-              color="green"
-            />
-            <MetricCard
-              title="Fields"
-              value={`${formatNumber(metrics.matchedFields)} / ${formatNumber(metrics.totalFields)}`}
-              subtitle={`Matched: ${formatPercent((metrics.matchedFields || 0) / (metrics.totalFields || 1) * 100)}`}
-              icon="fields"
-              color="purple"
-            />
-            <MetricCard
-              title="Overall Score"
-              value={formatPercent(metrics.jsonMatchScore)}
-              icon="score"
-              color="orange"
-            />
-          </>
-        ) : (
-          <>
-            <MetricCard
-              title="Coverage"
-              value={formatPercent(metrics.coverage)}
-              icon="coverage"
-              color="blue"
-            />
-            <MetricCard
-              title="Validation Score"
-              value={formatPercent(metrics.validationScore)}
-              icon="score"
-              color="green"
-            />
-            <MetricCard
-              title="Similarity"
-              value={formatPercent(metrics.similarity)}
-              icon="similarity"
-              color="purple"
-            />
-            <MetricCard
-              title="OCR Confidence"
-              value={formatPercent(metrics.ocrConfidence)}
-              icon="confidence"
-              color="orange"
-            />
-          </>
-        )}
-      </div>
-
-      {/* Detailed Metrics */}
+      {/* Detailed Metrics - Only for document mode */}
       {mode === 'document' && (
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
           <div className="space-y-2">
             <h3 className="font-medium text-slate-900 mb-3">Word Statistics</h3>
             <div className="flex justify-between">
@@ -388,35 +388,5 @@ export function ValidationMetrics({ metrics, mode = 'document' }: MetricsProps) 
         </div>
       )}
     </Card>
-  );
-}
-
-interface MetricCardProps {
-  title: string;
-  value: string;
-  subtitle?: string;
-  icon?: string;
-  color?: 'blue' | 'green' | 'purple' | 'orange';
-}
-
-function MetricCard({ title, value, subtitle, icon, color = 'blue' }: MetricCardProps) {
-  const colorClasses = {
-    blue: 'bg-blue-50 text-blue-700',
-    green: 'bg-green-50 text-green-700',
-    purple: 'bg-purple-50 text-purple-700',
-    orange: 'bg-orange-50 text-orange-700'
-  };
-
-  return (
-    <div className={`p-4 rounded-lg ${colorClasses[color]}`}>
-      <div className="flex items-center justify-between mb-2">
-        <h3 className="text-sm font-medium">{title}</h3>
-        {icon && <span className="opacity-50">{icon}</span>}
-      </div>
-      <div className="text-2xl font-bold">{value}</div>
-      {subtitle && (
-        <div className="text-sm mt-1 opacity-75">{subtitle}</div>
-      )}
-    </div>
   );
 }

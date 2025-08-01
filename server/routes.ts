@@ -925,22 +925,30 @@ async function processJsonValidation(validationId: string, sourceJsonPath: strin
     
     const result = {
       metrics: {
-        coverage: structuralCoverage * 100,
-        validationScore: overallScore * 100,
-        similarity: contentQuality * 100,
-        ocrConfidence: 100,
-        jsonMatchScore: overallScore * 100,
-        structuralSimilarity: structuralCoverage * 100,
-        contentSimilarity: contentQuality * 100,
+        coverage: structuralCoverage * 100, // Keep as percentage
+        validationScore: overallScore, // 0-1 scale
+        similarity: contentQuality, // 0-1 scale
+        ocrConfidence: 1.0, // 0-1 scale
+        // JSON-specific fields
+        jsonMatchScore: overallScore, // 0-1 scale
+        structuralSimilarity: structuralCoverage, // 0-1 scale
+        contentSimilarity: contentQuality, // 0-1 scale
         matchedFields: Math.round(successfulMatches),
         totalFields: Math.round(totalPossibleMatches),
         missingSections: Math.max(0, Math.round(totalPossibleMatches - successfulMatches)),
         extraSections: Math.max(0, Math.round(extractAnalysis.total - extractAnalysis.matches)),
         matchedSections: Math.round(successfulMatches),
-        precision: precision * 100,
-        recall: recall * 100,
-        f1Score: f1Score * 100,
-        semanticSimilarity: structuralCoverage * 100
+        precision: precision, // 0-1 scale
+        recall: recall, // 0-1 scale
+        f1Score: f1Score, // 0-1 scale
+        semanticSimilarity: structuralCoverage, // 0-1 scale
+        // Document-specific fields (set to 0 for JSON validation)
+        ocrWords: 0,
+        extractedWords: 0,
+        wordDifference: 0,
+        totalPages: 0,
+        pagesWithText: 0,
+        avgWordsPerPage: 0
       },
       detailed_results: {
         matchedKeys: matchedKeys.slice(0, 20),
@@ -954,14 +962,14 @@ async function processJsonValidation(validationId: string, sourceJsonPath: strin
         memoryOptimized: true
       },
       missingContent: unmatchedSource.slice(0, 10).map(key => ({
-        key,
-        value: typeof sourceJson[key] === 'object' ? '[Object]' : String(sourceJson[key]).slice(0, 100),
-        severity: 'medium'
+        text: key,
+        position: 'JSON field',
+        severity: 'medium' as const
       })),
       extraContent: unmatchedExtract.slice(0, 10).map(key => ({
-        key,
-        value: typeof extractJson[key] === 'object' ? '[Object]' : String(extractJson[key]).slice(0, 100),
-        severity: 'low'
+        text: key,
+        position: 'JSON field',
+        severity: 'low' as const
       })),
       recommendations: [
         `Top-level structure: ${(topLevelSimilarity * 100).toFixed(1)}% field alignment`,
